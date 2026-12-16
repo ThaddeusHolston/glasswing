@@ -1,0 +1,4576 @@
+{
+  "engine": "Project Glasswing Crystal Atlas & Geode Scanner v1.0",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "params": 7615616512,
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "delsha_before": "632ad719d95e0abdebee4ba872bf1cc81eac5709030617ea947ee4774adea263",
+  "delsha_after": "632ad719d95e0abdebee4ba872bf1cc81eac5709030617ea947ee4774adea263",
+  "delsha_zero": true,
+  "peak_vram_gb": 17.35,
+  "elapsed_seconds": 120.56,
+  "engine1_12_family_crystal_atlas": [
+    {
+      "id": "C01_Python_Swap_S2",
+      "category": "State/Register",
+      "algebra": "S_2 swap",
+      "n_items": 64,
+      "n_classes": 8,
+      "neural_acc": 1.0,
+      "logit_stats": {
+        "d90": 7,
+        "d95": 7,
+        "d99": 8,
+        "cliff_ratio": 2.667,
+        "cliff_rank": 7,
+        "top8_sv": [
+          99.899,
+          86.151,
+          73.781,
+          71.966,
+          70.259,
+          69.021,
+          66.016,
+          24.754
+        ]
+      },
+      "peak_bottleneck_layer": 18,
+      "peak_bottleneck_d90": 8,
+      "L20_d90": 8,
+      "L20_d95": 16,
+      "L20_cliff": 1.689,
+      "L20_top8_sv": [
+        119.208,
+        70.562,
+        50.214,
+        37.384,
+        33.147,
+        20.932,
+        20.645,
+        18.022
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 32,
+          "d95": 46,
+          "cliff": 1.919,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 31,
+          "d95": 45,
+          "cliff": 1.564,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 2,
+          "d90": 34,
+          "d95": 46,
+          "cliff": 1.796,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 32,
+          "d95": 45,
+          "cliff": 1.756,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 16,
+          "d95": 30,
+          "cliff": 1.772,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 20,
+          "d95": 35,
+          "cliff": 1.453,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 24,
+          "d95": 38,
+          "cliff": 1.472,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 25,
+          "d95": 39,
+          "cliff": 1.397,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 26,
+          "d95": 40,
+          "cliff": 1.313,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 9,
+          "d90": 21,
+          "d95": 34,
+          "cliff": 1.307,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 21,
+          "d95": 35,
+          "cliff": 1.4,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 19,
+          "d95": 32,
+          "cliff": 1.303,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 19,
+          "d95": 33,
+          "cliff": 1.303,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 17,
+          "d95": 30,
+          "cliff": 1.319,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 14,
+          "d90": 15,
+          "d95": 26,
+          "cliff": 1.488,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 15,
+          "d90": 16,
+          "d95": 27,
+          "cliff": 1.442,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 16,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 1.553,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 17,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.659,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 18,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 1.615,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 19,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 1.632,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 20,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 1.689,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 16,
+          "d95": 23,
+          "cliff": 1.447,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 22,
+          "d90": 16,
+          "d95": 23,
+          "cliff": 1.283,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 14,
+          "d95": 22,
+          "cliff": 1.367,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 24,
+          "d90": 14,
+          "d95": 21,
+          "cliff": 1.562,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 25,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.472,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 26,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.386,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 27,
+          "d90": 10,
+          "d95": 18,
+          "cliff": 1.557,
+          "cliff_rank": 7
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 352,
+        "unseen_acc": 1.0,
+        "unseen_n": 16,
+        "dark_matter_pct": 14.266,
+        "logit_cos": 0.92949,
+        "logit_rank_99": 8,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 208,
+            "unseen_acc": 1.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 6.902,
+            "logit_cos": 0.96496,
+            "logit_rank_99": 8
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 352,
+            "unseen_acc": 1.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 14.266,
+            "logit_cos": 0.92949,
+            "logit_rank_99": 8
+          }
+        },
+        "compression_vs_7b_million_x": 21.64
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 3.28
+    },
+    {
+      "id": "C02_Math_Mod7_Z7",
+      "category": "Abelian Group",
+      "algebra": "Z_7 addition",
+      "n_items": 49,
+      "n_classes": 7,
+      "neural_acc": 0.8367,
+      "logit_stats": {
+        "d90": 6,
+        "d95": 7,
+        "d99": 7,
+        "cliff_ratio": 1.205,
+        "cliff_rank": 4,
+        "top8_sv": [
+          51.192,
+          46.844,
+          44.94,
+          40.316,
+          33.465,
+          28.323,
+          27.473
+        ]
+      },
+      "peak_bottleneck_layer": 14,
+      "peak_bottleneck_d90": 8,
+      "L20_d90": 11,
+      "L20_d95": 18,
+      "L20_cliff": 1.677,
+      "L20_top8_sv": [
+        111.989,
+        66.796,
+        54.125,
+        47.531,
+        39.112,
+        35.924,
+        32.808,
+        27.164
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 9,
+          "d95": 17,
+          "cliff": 1.825,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.444,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.385,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.648,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 10,
+          "d95": 18,
+          "cliff": 1.868,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 11,
+          "d95": 20,
+          "cliff": 1.938,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 13,
+          "d95": 23,
+          "cliff": 1.883,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 11,
+          "d95": 20,
+          "cliff": 1.558,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 8,
+          "d90": 11,
+          "d95": 20,
+          "cliff": 1.801,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 9,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.401,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 10,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.6,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.797,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 2.115,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 13,
+          "d95": 20,
+          "cliff": 1.941,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 8,
+          "d95": 15,
+          "cliff": 2.767,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 2.627,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 10,
+          "d95": 17,
+          "cliff": 1.732,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 11,
+          "d95": 19,
+          "cliff": 1.795,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 14,
+          "d95": 22,
+          "cliff": 1.524,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 19,
+          "d90": 12,
+          "d95": 19,
+          "cliff": 1.638,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 20,
+          "d90": 11,
+          "d95": 18,
+          "cliff": 1.677,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 13,
+          "d95": 20,
+          "cliff": 1.365,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 22,
+          "d90": 15,
+          "d95": 22,
+          "cliff": 1.32,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 21,
+          "d95": 28,
+          "cliff": 1.271,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 24,
+          "d90": 24,
+          "d95": 31,
+          "cliff": 1.378,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 25,
+          "d90": 27,
+          "d95": 33,
+          "cliff": 1.341,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 26,
+          "d90": 27,
+          "d95": 34,
+          "cliff": 1.275,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 27,
+          "d90": 27,
+          "d95": 34,
+          "cliff": 1.108,
+          "cliff_rank": 1
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 287,
+        "unseen_acc": 0.0833,
+        "unseen_n": 12,
+        "dark_matter_pct": 8669.205,
+        "logit_cos": 0.07981,
+        "logit_rank_99": 7,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 161,
+            "unseen_acc": 0.0,
+            "unseen_n": 12,
+            "dark_matter_pct": 193.78,
+            "logit_cos": -0.26362,
+            "logit_rank_99": 7
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 287,
+            "unseen_acc": 0.0833,
+            "unseen_n": 12,
+            "dark_matter_pct": 8669.205,
+            "logit_cos": 0.07981,
+            "logit_rank_99": 7
+          }
+        },
+        "compression_vs_7b_million_x": 26.54
+      },
+      "cyclic_fourier_ring": {
+        "L14": {
+          "ring_r2": 0.4678,
+          "best_harmonic": 1
+        },
+        "L18": {
+          "ring_r2": 0.4466,
+          "best_harmonic": 1
+        },
+        "L20": {
+          "ring_r2": 0.4683,
+          "best_harmonic": 1
+        },
+        "L24": {
+          "ring_r2": 0.4119,
+          "best_harmonic": 1
+        }
+      },
+      "elapsed_sec": 1.17
+    },
+    {
+      "id": "C03_Calendar_Days_Z7",
+      "category": "Natural Cycle",
+      "algebra": "Z_7 calendar",
+      "n_items": 49,
+      "n_classes": 7,
+      "neural_acc": 0.9184,
+      "logit_stats": {
+        "d90": 6,
+        "d95": 7,
+        "d99": 7,
+        "cliff_ratio": 1.375,
+        "cliff_rank": 2,
+        "top8_sv": [
+          52.748,
+          48.089,
+          34.963,
+          31.733,
+          26.546,
+          25.453,
+          21.895
+        ]
+      },
+      "peak_bottleneck_layer": 20,
+      "peak_bottleneck_d90": 4,
+      "L20_d90": 4,
+      "L20_d95": 7,
+      "L20_cliff": 2.028,
+      "L20_top8_sv": [
+        178.546,
+        88.034,
+        56.877,
+        45.485,
+        35.594,
+        32.599,
+        22.318,
+        19.232
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 8,
+          "d95": 11,
+          "cliff": 1.514,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 1,
+          "d90": 11,
+          "d95": 16,
+          "cliff": 1.432,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 10,
+          "d95": 15,
+          "cliff": 1.503,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 10,
+          "d95": 16,
+          "cliff": 1.426,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 4,
+          "d90": 8,
+          "d95": 11,
+          "cliff": 1.363,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 5,
+          "d90": 7,
+          "d95": 10,
+          "cliff": 1.71,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 6,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 1.648,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 7,
+          "d90": 6,
+          "d95": 10,
+          "cliff": 1.558,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 5,
+          "d95": 9,
+          "cliff": 1.662,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.916,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.919,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.906,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 12,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 1.82,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 13,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 2.073,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 14,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 2.072,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 15,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.725,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 16,
+          "d90": 6,
+          "d95": 8,
+          "cliff": 1.576,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 17,
+          "d90": 6,
+          "d95": 8,
+          "cliff": 2.048,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 2.041,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 19,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 1.97,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 20,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 2.028,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 7,
+          "d95": 9,
+          "cliff": 1.627,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 22,
+          "d90": 8,
+          "d95": 11,
+          "cliff": 1.415,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 23,
+          "d90": 15,
+          "d95": 20,
+          "cliff": 1.23,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 24,
+          "d90": 18,
+          "d95": 24,
+          "cliff": 1.354,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 25,
+          "d90": 20,
+          "d95": 27,
+          "cliff": 1.249,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 26,
+          "d90": 21,
+          "d95": 28,
+          "cliff": 1.27,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 27,
+          "d90": 21,
+          "d95": 29,
+          "cliff": 1.176,
+          "cliff_rank": 3
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 287,
+        "unseen_acc": 0.0833,
+        "unseen_n": 12,
+        "dark_matter_pct": 6225.008,
+        "logit_cos": -0.07766,
+        "logit_rank_99": 7,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 161,
+            "unseen_acc": 0.0,
+            "unseen_n": 12,
+            "dark_matter_pct": 155.221,
+            "logit_cos": -0.096,
+            "logit_rank_99": 7
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 287,
+            "unseen_acc": 0.0833,
+            "unseen_n": 12,
+            "dark_matter_pct": 6225.008,
+            "logit_cos": -0.07766,
+            "logit_rank_99": 7
+          }
+        },
+        "compression_vs_7b_million_x": 26.54
+      },
+      "cyclic_fourier_ring": {
+        "L14": {
+          "ring_r2": 0.4776,
+          "best_harmonic": 1
+        },
+        "L18": {
+          "ring_r2": 0.6909,
+          "best_harmonic": 1
+        },
+        "L20": {
+          "ring_r2": 0.7394,
+          "best_harmonic": 1
+        },
+        "L24": {
+          "ring_r2": 0.6886,
+          "best_harmonic": 1
+        }
+      },
+      "elapsed_sec": 1.19
+    },
+    {
+      "id": "C04_Months_Clock_Z12",
+      "category": "Natural Cycle",
+      "algebra": "Z_12 clock",
+      "n_items": 72,
+      "n_classes": 12,
+      "neural_acc": 1.0,
+      "logit_stats": {
+        "d90": 9,
+        "d95": 10,
+        "d99": 12,
+        "cliff_ratio": 1.355,
+        "cliff_rank": 2,
+        "top8_sv": [
+          79.717,
+          78.101,
+          57.647,
+          47.917,
+          45.146,
+          38.087,
+          36.108,
+          33.533
+        ]
+      },
+      "peak_bottleneck_layer": 20,
+      "peak_bottleneck_d90": 6,
+      "L20_d90": 6,
+      "L20_d95": 10,
+      "L20_cliff": 2.218,
+      "L20_top8_sv": [
+        133.727,
+        60.285,
+        54.795,
+        42.923,
+        32.271,
+        28.261,
+        24.078,
+        20.631
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 14,
+          "d95": 16,
+          "cliff": 1.204,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 15,
+          "d95": 21,
+          "cliff": 1.347,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 17,
+          "d95": 28,
+          "cliff": 1.224,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 3,
+          "d90": 17,
+          "d95": 31,
+          "cliff": 1.441,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 4,
+          "d90": 16,
+          "d95": 26,
+          "cliff": 1.921,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 5,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.978,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 6,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.763,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 7,
+          "d90": 10,
+          "d95": 17,
+          "cliff": 1.823,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 8,
+          "d90": 7,
+          "d95": 13,
+          "cliff": 2.302,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 8,
+          "d95": 15,
+          "cliff": 2.209,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 2.311,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 10,
+          "d95": 16,
+          "cliff": 1.895,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 10,
+          "d95": 16,
+          "cliff": 1.88,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 9,
+          "d95": 15,
+          "cliff": 1.949,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 9,
+          "d95": 14,
+          "cliff": 1.612,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 10,
+          "d95": 15,
+          "cliff": 1.518,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 9,
+          "d95": 14,
+          "cliff": 1.535,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 10,
+          "d95": 14,
+          "cliff": 1.687,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 7,
+          "d95": 12,
+          "cliff": 1.795,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 19,
+          "d90": 7,
+          "d95": 10,
+          "cliff": 1.954,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 20,
+          "d90": 6,
+          "d95": 10,
+          "cliff": 2.218,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 7,
+          "d95": 10,
+          "cliff": 1.581,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 22,
+          "d90": 10,
+          "d95": 14,
+          "cliff": 1.41,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 23,
+          "d90": 22,
+          "d95": 27,
+          "cliff": 1.084,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 24,
+          "d90": 26,
+          "d95": 36,
+          "cliff": 1.149,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 29,
+          "d95": 42,
+          "cliff": 1.191,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 26,
+          "d90": 31,
+          "d95": 44,
+          "cliff": 1.233,
+          "cliff_rank": 8
+        },
+        {
+          "layer": 27,
+          "d90": 32,
+          "d95": 45,
+          "cliff": 1.115,
+          "cliff_rank": 8
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 564,
+        "unseen_acc": 0.1111,
+        "unseen_n": 18,
+        "dark_matter_pct": 1126.932,
+        "logit_cos": 0.20243,
+        "logit_rank_99": 12,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 384,
+            "unseen_acc": 0.0,
+            "unseen_n": 18,
+            "dark_matter_pct": 152.357,
+            "logit_cos": -0.0418,
+            "logit_rank_99": 12
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 564,
+            "unseen_acc": 0.1111,
+            "unseen_n": 18,
+            "dark_matter_pct": 1126.932,
+            "logit_cos": 0.20243,
+            "logit_rank_99": 12
+          }
+        },
+        "compression_vs_7b_million_x": 13.5
+      },
+      "cyclic_fourier_ring": {
+        "L14": {
+          "ring_r2": 0.8827,
+          "best_harmonic": 1
+        },
+        "L18": {
+          "ring_r2": 0.8731,
+          "best_harmonic": 1
+        },
+        "L20": {
+          "ring_r2": 0.8798,
+          "best_harmonic": 1
+        },
+        "L24": {
+          "ring_r2": 0.2951,
+          "best_harmonic": 1
+        }
+      },
+      "elapsed_sec": 1.43
+    },
+    {
+      "id": "C05_Metric_AbsDiff",
+      "category": "Arithmetic/Metric",
+      "algebra": "1D |a-b|",
+      "n_items": 64,
+      "n_classes": 8,
+      "neural_acc": 1.0,
+      "logit_stats": {
+        "d90": 6,
+        "d95": 6,
+        "d99": 7,
+        "cliff_ratio": 2.526,
+        "cliff_rank": 7,
+        "top8_sv": [
+          103.77,
+          93.121,
+          84.215,
+          78.762,
+          69.944,
+          56.241,
+          41.434,
+          16.404
+        ]
+      },
+      "peak_bottleneck_layer": 20,
+      "peak_bottleneck_d90": 5,
+      "L20_d90": 5,
+      "L20_d95": 9,
+      "L20_cliff": 2.139,
+      "L20_top8_sv": [
+        138.316,
+        99.132,
+        81.934,
+        38.305,
+        26.776,
+        25.056,
+        18.225,
+        16.617
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 7,
+          "d95": 16,
+          "cliff": 2.121,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 1,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.804,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 2,
+          "d90": 14,
+          "d95": 24,
+          "cliff": 1.676,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 1.878,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 2.336,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 2.14,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 14,
+          "d95": 25,
+          "cliff": 2.156,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 15,
+          "d95": 25,
+          "cliff": 1.914,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 15,
+          "d95": 27,
+          "cliff": 1.89,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 15,
+          "d95": 25,
+          "cliff": 1.625,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 16,
+          "d95": 26,
+          "cliff": 1.554,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.442,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.544,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 13,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 1.478,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 10,
+          "d95": 18,
+          "cliff": 1.906,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 11,
+          "d95": 19,
+          "cliff": 1.894,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 11,
+          "d95": 20,
+          "cliff": 1.591,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 11,
+          "d95": 20,
+          "cliff": 1.799,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 2.025,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 19,
+          "d90": 6,
+          "d95": 12,
+          "cliff": 1.912,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 20,
+          "d90": 5,
+          "d95": 9,
+          "cliff": 2.139,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 21,
+          "d90": 9,
+          "d95": 15,
+          "cliff": 1.336,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 22,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.287,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 15,
+          "d95": 22,
+          "cliff": 1.244,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 24,
+          "d90": 16,
+          "d95": 25,
+          "cliff": 1.392,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 25,
+          "d90": 17,
+          "d95": 26,
+          "cliff": 1.384,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 26,
+          "d90": 16,
+          "d95": 26,
+          "cliff": 1.341,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 27,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 1.366,
+          "cliff_rank": 7
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 321,
+        "unseen_acc": 0.6875,
+        "unseen_n": 16,
+        "dark_matter_pct": 162.612,
+        "logit_cos": 0.51962,
+        "logit_rank_99": 7,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 183,
+            "unseen_acc": 0.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 182.567,
+            "logit_cos": -0.37917,
+            "logit_rank_99": 7
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 321,
+            "unseen_acc": 0.6875,
+            "unseen_n": 16,
+            "dark_matter_pct": 162.612,
+            "logit_cos": 0.51962,
+            "logit_rank_99": 7
+          }
+        },
+        "compression_vs_7b_million_x": 23.72
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.24
+    },
+    {
+      "id": "C06_Bitwise_XOR_Z2_3",
+      "category": "Boolean Cube",
+      "algebra": "Z_2^3 XOR",
+      "n_items": 64,
+      "n_classes": 8,
+      "neural_acc": 0.9688,
+      "logit_stats": {
+        "d90": 6,
+        "d95": 7,
+        "d99": 8,
+        "cliff_ratio": 1.204,
+        "cliff_rank": 7,
+        "top8_sv": [
+          80.171,
+          75.287,
+          62.685,
+          58.723,
+          50.104,
+          42.013,
+          37.458,
+          31.106
+        ]
+      },
+      "peak_bottleneck_layer": 15,
+      "peak_bottleneck_d90": 8,
+      "L20_d90": 8,
+      "L20_d95": 15,
+      "L20_cliff": 1.41,
+      "L20_top8_sv": [
+        138.126,
+        97.997,
+        70.363,
+        55.275,
+        47.461,
+        38.556,
+        30.313,
+        26.801
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 8,
+          "d95": 17,
+          "cliff": 1.995,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 1,
+          "d90": 12,
+          "d95": 19,
+          "cliff": 1.437,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.46,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 3,
+          "d90": 13,
+          "d95": 23,
+          "cliff": 1.486,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.591,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 9,
+          "d95": 15,
+          "cliff": 1.705,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 1.767,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 10,
+          "d95": 17,
+          "cliff": 1.719,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 11,
+          "d95": 19,
+          "cliff": 1.694,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.657,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 14,
+          "d95": 24,
+          "cliff": 1.727,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.706,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.803,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 10,
+          "d95": 17,
+          "cliff": 1.804,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 9,
+          "d95": 15,
+          "cliff": 1.842,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 8,
+          "d95": 15,
+          "cliff": 1.813,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 1.71,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 1.643,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 10,
+          "d95": 17,
+          "cliff": 1.723,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 19,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 1.622,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 20,
+          "d90": 8,
+          "d95": 15,
+          "cliff": 1.41,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 11,
+          "d95": 18,
+          "cliff": 1.53,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 22,
+          "d90": 14,
+          "d95": 21,
+          "cliff": 1.415,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 23,
+          "d90": 18,
+          "d95": 26,
+          "cliff": 1.219,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 24,
+          "d90": 22,
+          "d95": 31,
+          "cliff": 1.217,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 26,
+          "d95": 35,
+          "cliff": 1.218,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 26,
+          "d90": 26,
+          "d95": 36,
+          "cliff": 1.275,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 27,
+          "d90": 27,
+          "d95": 37,
+          "cliff": 1.258,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 352,
+        "unseen_acc": 1.0,
+        "unseen_n": 16,
+        "dark_matter_pct": 63.269,
+        "logit_cos": 0.73144,
+        "logit_rank_99": 8,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 208,
+            "unseen_acc": 0.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 168.161,
+            "logit_cos": -0.32891,
+            "logit_rank_99": 8
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 352,
+            "unseen_acc": 1.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 63.269,
+            "logit_cos": 0.73144,
+            "logit_rank_99": 8
+          }
+        },
+        "compression_vs_7b_million_x": 21.64
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.23
+    },
+    {
+      "id": "C07_Compass_Rotate_D4",
+      "category": "Non-Abelian Spatial",
+      "algebra": "D_4 dihedral",
+      "n_items": 64,
+      "n_classes": 4,
+      "neural_acc": 0.3906,
+      "logit_stats": {
+        "d90": 3,
+        "d95": 4,
+        "d99": 4,
+        "cliff_ratio": 2.154,
+        "cliff_rank": 1,
+        "top8_sv": [
+          87.135,
+          40.448,
+          38.604,
+          31.613
+        ]
+      },
+      "peak_bottleneck_layer": 6,
+      "peak_bottleneck_d90": 4,
+      "L20_d90": 12,
+      "L20_d95": 18,
+      "L20_cliff": 1.297,
+      "L20_top8_sv": [
+        149.086,
+        125.169,
+        107.149,
+        100.528,
+        77.521,
+        61.163,
+        54.321,
+        49.108
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 2,
+          "d95": 3,
+          "cliff": 2.273,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 3,
+          "d95": 4,
+          "cliff": 2.391,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 2,
+          "d90": 3,
+          "d95": 5,
+          "cliff": 2.321,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 4,
+          "d95": 5,
+          "cliff": 2.342,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.177,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.463,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.659,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.546,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.459,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 2.58,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 2.67,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 2.552,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 2.542,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 2.215,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 5,
+          "d95": 7,
+          "cliff": 1.795,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.788,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 6,
+          "d95": 9,
+          "cliff": 1.649,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 8,
+          "d95": 11,
+          "cliff": 1.613,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 9,
+          "d95": 13,
+          "cliff": 1.508,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 19,
+          "d90": 10,
+          "d95": 15,
+          "cliff": 1.368,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 20,
+          "d90": 12,
+          "d95": 18,
+          "cliff": 1.297,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 21,
+          "d90": 13,
+          "d95": 20,
+          "cliff": 1.322,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 22,
+          "d90": 15,
+          "d95": 21,
+          "cliff": 1.371,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 23,
+          "d90": 15,
+          "d95": 22,
+          "cliff": 1.287,
+          "cliff_rank": 6
+        },
+        {
+          "layer": 24,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.238,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 16,
+          "d95": 23,
+          "cliff": 1.348,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 26,
+          "d90": 16,
+          "d95": 23,
+          "cliff": 1.3,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 27,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.504,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "nonabelian_mat3x3",
+        "scalars": 240,
+        "unseen_acc": 0.3125,
+        "unseen_n": 16,
+        "dark_matter_pct": 77.485,
+        "logit_cos": 0.67779,
+        "logit_rank_99": 4,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 104,
+            "unseen_acc": 0.4375,
+            "unseen_n": 16,
+            "dark_matter_pct": 106.801,
+            "logit_cos": 0.35047,
+            "logit_rank_99": 4
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 200,
+            "unseen_acc": 0.625,
+            "unseen_n": 16,
+            "dark_matter_pct": 206.777,
+            "logit_cos": 0.592,
+            "logit_rank_99": 4
+          },
+          "nonabelian_mat3x3": {
+            "family": "nonabelian_mat3x3",
+            "scalars": 240,
+            "unseen_acc": 0.3125,
+            "unseen_n": 16,
+            "dark_matter_pct": 77.485,
+            "logit_cos": 0.67779,
+            "logit_rank_99": 4
+          }
+        },
+        "compression_vs_7b_million_x": 31.73
+      },
+      "cyclic_fourier_ring": {
+        "L14": {
+          "ring_r2": 0.6678,
+          "best_harmonic": 1
+        },
+        "L18": {
+          "ring_r2": 0.5378,
+          "best_harmonic": 1
+        },
+        "L20": {
+          "ring_r2": 0.5096,
+          "best_harmonic": 1
+        },
+        "L24": {
+          "ring_r2": 0.6519,
+          "best_harmonic": 2
+        }
+      },
+      "elapsed_sec": 2.36
+    },
+    {
+      "id": "C08_Cup_Shuffle_S3",
+      "category": "Non-Abelian Group",
+      "algebra": "S_3 permutation",
+      "n_items": 36,
+      "n_classes": 3,
+      "neural_acc": 0.7222,
+      "logit_stats": {
+        "d90": 2,
+        "d95": 3,
+        "d99": 3,
+        "cliff_ratio": 2.499,
+        "cliff_rank": 2,
+        "top8_sv": [
+          48.512,
+          45.592,
+          18.247
+        ]
+      },
+      "peak_bottleneck_layer": 6,
+      "peak_bottleneck_d90": 2,
+      "L20_d90": 5,
+      "L20_d95": 8,
+      "L20_cliff": 1.906,
+      "L20_top8_sv": [
+        125.494,
+        82.57,
+        69.938,
+        56.527,
+        49.363,
+        25.901,
+        20.912,
+        16.879
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 5.741,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 1,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 6.291,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 7.274,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 3,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 7.114,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 4,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 6.104,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 5,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 6.879,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 6,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 6.183,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 7,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 5.88,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 8,
+          "d90": 2,
+          "d95": 2,
+          "cliff": 5.993,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 9,
+          "d90": 2,
+          "d95": 3,
+          "cliff": 4.138,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 10,
+          "d90": 2,
+          "d95": 3,
+          "cliff": 3.802,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 11,
+          "d90": 2,
+          "d95": 4,
+          "cliff": 3.641,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 12,
+          "d90": 2,
+          "d95": 4,
+          "cliff": 3.606,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 13,
+          "d90": 2,
+          "d95": 4,
+          "cliff": 3.487,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 14,
+          "d90": 3,
+          "d95": 5,
+          "cliff": 2.453,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 15,
+          "d90": 3,
+          "d95": 5,
+          "cliff": 2.522,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 16,
+          "d90": 4,
+          "d95": 6,
+          "cliff": 2.631,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 17,
+          "d90": 4,
+          "d95": 7,
+          "cliff": 1.939,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 18,
+          "d90": 6,
+          "d95": 9,
+          "cliff": 1.553,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 19,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.934,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 20,
+          "d90": 5,
+          "d95": 8,
+          "cliff": 1.906,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 21,
+          "d90": 6,
+          "d95": 9,
+          "cliff": 1.79,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 22,
+          "d90": 8,
+          "d95": 12,
+          "cliff": 1.343,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 8,
+          "d95": 13,
+          "cliff": 1.402,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 24,
+          "d90": 9,
+          "d95": 13,
+          "cliff": 1.347,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 9,
+          "d95": 13,
+          "cliff": 1.315,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 26,
+          "d90": 9,
+          "d95": 13,
+          "cliff": 1.325,
+          "cliff_rank": 9
+        },
+        {
+          "layer": 27,
+          "d90": 8,
+          "d95": 12,
+          "cliff": 1.507,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "nonabelian_mat3x3",
+        "scalars": 150,
+        "unseen_acc": 0.4444,
+        "unseen_n": 9,
+        "dark_matter_pct": 64.762,
+        "logit_cos": 0.62628,
+        "logit_rank_99": 3,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 51,
+            "unseen_acc": 0.1111,
+            "unseen_n": 9,
+            "dark_matter_pct": 148.915,
+            "logit_cos": -0.0633,
+            "logit_rank_99": 3
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 141,
+            "unseen_acc": 0.2222,
+            "unseen_n": 9,
+            "dark_matter_pct": 100.434,
+            "logit_cos": 0.35641,
+            "logit_rank_99": 3
+          },
+          "nonabelian_mat3x3": {
+            "family": "nonabelian_mat3x3",
+            "scalars": 150,
+            "unseen_acc": 0.4444,
+            "unseen_n": 9,
+            "dark_matter_pct": 64.762,
+            "logit_cos": 0.62628,
+            "logit_rank_99": 3
+          }
+        },
+        "compression_vs_7b_million_x": 50.77
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.9
+    },
+    {
+      "id": "C09_Order_Compare_Poset",
+      "category": "Order/Poset",
+      "algebra": "1D total order",
+      "n_items": 64,
+      "n_classes": 3,
+      "neural_acc": 1.0,
+      "logit_stats": {
+        "d90": 2,
+        "d95": 2,
+        "d99": 2,
+        "cliff_ratio": 8.116,
+        "cliff_rank": 2,
+        "top8_sv": [
+          110.726,
+          86.763,
+          10.691
+        ]
+      },
+      "peak_bottleneck_layer": 20,
+      "peak_bottleneck_d90": 5,
+      "L20_d90": 5,
+      "L20_d95": 9,
+      "L20_cliff": 2.093,
+      "L20_top8_sv": [
+        222.001,
+        205.349,
+        125.998,
+        60.202,
+        50.789,
+        48.178,
+        37.273,
+        34.262
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 7,
+          "d95": 15,
+          "cliff": 2.041,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.677,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 2,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.684,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 14,
+          "d95": 23,
+          "cliff": 1.474,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 16,
+          "d95": 25,
+          "cliff": 1.412,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 14,
+          "d95": 21,
+          "cliff": 1.596,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 6,
+          "d90": 16,
+          "d95": 25,
+          "cliff": 1.61,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 7,
+          "d90": 16,
+          "d95": 26,
+          "cliff": 1.676,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 8,
+          "d90": 17,
+          "d95": 28,
+          "cliff": 1.609,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 9,
+          "d90": 18,
+          "d95": 28,
+          "cliff": 1.516,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 10,
+          "d90": 18,
+          "d95": 29,
+          "cliff": 1.464,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 11,
+          "d90": 18,
+          "d95": 28,
+          "cliff": 1.329,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 17,
+          "d95": 28,
+          "cliff": 1.337,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 16,
+          "d95": 25,
+          "cliff": 1.397,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 14,
+          "d95": 24,
+          "cliff": 1.678,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 15,
+          "d90": 15,
+          "d95": 25,
+          "cliff": 1.655,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 16,
+          "d90": 11,
+          "d95": 19,
+          "cliff": 1.61,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 17,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.502,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 18,
+          "d90": 8,
+          "d95": 12,
+          "cliff": 1.642,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 19,
+          "d90": 6,
+          "d95": 10,
+          "cliff": 1.908,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 20,
+          "d90": 5,
+          "d95": 9,
+          "cliff": 2.093,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 21,
+          "d90": 5,
+          "d95": 10,
+          "cliff": 1.872,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 22,
+          "d90": 6,
+          "d95": 12,
+          "cliff": 1.872,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 1.943,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 24,
+          "d90": 8,
+          "d95": 16,
+          "cliff": 1.99,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 6,
+          "d95": 13,
+          "cliff": 2.405,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 26,
+          "d90": 6,
+          "d95": 12,
+          "cliff": 2.332,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 27,
+          "d90": 4,
+          "d95": 9,
+          "cliff": 3.183,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 151,
+        "unseen_acc": 0.25,
+        "unseen_n": 16,
+        "dark_matter_pct": 267.272,
+        "logit_cos": -0.11025,
+        "logit_rank_99": 2,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 43,
+            "unseen_acc": 0.5625,
+            "unseen_n": 16,
+            "dark_matter_pct": 107.828,
+            "logit_cos": 0.23874,
+            "logit_rank_99": 2
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 151,
+            "unseen_acc": 0.25,
+            "unseen_n": 16,
+            "dark_matter_pct": 267.272,
+            "logit_cos": -0.11025,
+            "logit_rank_99": 2
+          }
+        },
+        "compression_vs_7b_million_x": 50.43
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.29
+    },
+    {
+      "id": "C10_Polarity_Negation_Z2",
+      "category": "Linguistic Logic",
+      "algebra": "Z_2 reflection",
+      "n_items": 48,
+      "n_classes": 2,
+      "neural_acc": 0.7083,
+      "logit_stats": {
+        "d90": 1,
+        "d95": 1,
+        "d99": 2,
+        "cliff_ratio": 4.445,
+        "cliff_rank": 1,
+        "top8_sv": [
+          62.596,
+          14.082
+        ]
+      },
+      "peak_bottleneck_layer": 10,
+      "peak_bottleneck_d90": 5,
+      "L20_d90": 13,
+      "L20_d95": 21,
+      "L20_cliff": 2.803,
+      "L20_top8_sv": [
+        117.801,
+        107.295,
+        38.284,
+        35.128,
+        30.5,
+        27.593,
+        25.608,
+        24.23
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 7,
+          "d95": 10,
+          "cliff": 1.989,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 2.23,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 2,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 2.059,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 2.304,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 7,
+          "d95": 10,
+          "cliff": 2.525,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 2.352,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 6,
+          "d90": 8,
+          "d95": 12,
+          "cliff": 2.719,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 8,
+          "d95": 12,
+          "cliff": 2.848,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 7,
+          "d95": 11,
+          "cliff": 3.239,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 6,
+          "d95": 10,
+          "cliff": 3.691,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 5,
+          "d95": 10,
+          "cliff": 4.008,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 5,
+          "d95": 10,
+          "cliff": 4.321,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 12,
+          "d90": 5,
+          "d95": 10,
+          "cliff": 4.118,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 13,
+          "d90": 6,
+          "d95": 11,
+          "cliff": 3.38,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 14,
+          "d90": 5,
+          "d95": 10,
+          "cliff": 3.248,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 15,
+          "d90": 6,
+          "d95": 11,
+          "cliff": 3.106,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 16,
+          "d90": 8,
+          "d95": 14,
+          "cliff": 2.242,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 12,
+          "d95": 18,
+          "cliff": 1.905,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 18,
+          "d90": 12,
+          "d95": 19,
+          "cliff": 1.826,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 19,
+          "d90": 13,
+          "d95": 20,
+          "cliff": 2.603,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 20,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 2.803,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 21,
+          "d90": 14,
+          "d95": 21,
+          "cliff": 2.781,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 22,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 2.557,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 23,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 2.535,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 24,
+          "d90": 11,
+          "d95": 18,
+          "cliff": 2.448,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 25,
+          "d90": 10,
+          "d95": 18,
+          "cliff": 2.44,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 26,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 2.369,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 27,
+          "d90": 9,
+          "d95": 16,
+          "cliff": 2.531,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 112,
+        "unseen_acc": 0.5833,
+        "unseen_n": 12,
+        "dark_matter_pct": 61.281,
+        "logit_cos": 0.65165,
+        "logit_rank_99": 2,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 40,
+            "unseen_acc": 0.8333,
+            "unseen_n": 12,
+            "dark_matter_pct": 11.444,
+            "logit_cos": 0.96044,
+            "logit_rank_99": 2
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 112,
+            "unseen_acc": 0.5833,
+            "unseen_n": 12,
+            "dark_matter_pct": 61.281,
+            "logit_cos": 0.65165,
+            "logit_rank_99": 2
+          }
+        },
+        "compression_vs_7b_million_x": 68.0
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.11
+    },
+    {
+      "id": "C11_Grammar_Aux_Z2xZ2",
+      "category": "Syntax Lattice",
+      "algebra": "Z_2 x Z_2 morph",
+      "n_items": 64,
+      "n_classes": 4,
+      "neural_acc": 0.9844,
+      "logit_stats": {
+        "d90": 2,
+        "d95": 3,
+        "d99": 4,
+        "cliff_ratio": 2.732,
+        "cliff_rank": 2,
+        "top8_sv": [
+          121.174,
+          83.453,
+          30.543,
+          17.737
+        ]
+      },
+      "peak_bottleneck_layer": 6,
+      "peak_bottleneck_d90": 11,
+      "L20_d90": 15,
+      "L20_d95": 23,
+      "L20_cliff": 1.247,
+      "L20_top8_sv": [
+        97.631,
+        78.302,
+        64.931,
+        55.747,
+        53.065,
+        44.29,
+        40.963,
+        37.257
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 10,
+          "d95": 13,
+          "cliff": 1.303,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 1,
+          "d90": 11,
+          "d95": 15,
+          "cliff": 1.212,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 2,
+          "d90": 11,
+          "d95": 15,
+          "cliff": 1.381,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 11,
+          "d95": 15,
+          "cliff": 1.539,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 4,
+          "d90": 11,
+          "d95": 16,
+          "cliff": 1.365,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 5,
+          "d90": 11,
+          "d95": 15,
+          "cliff": 1.376,
+          "cliff_rank": 11
+        },
+        {
+          "layer": 6,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.333,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 7,
+          "d90": 11,
+          "d95": 16,
+          "cliff": 1.382,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 8,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.449,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 9,
+          "d90": 12,
+          "d95": 19,
+          "cliff": 1.364,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 10,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.315,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 11,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.406,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 12,
+          "d90": 12,
+          "d95": 20,
+          "cliff": 1.431,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 13,
+          "d90": 12,
+          "d95": 19,
+          "cliff": 1.375,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 14,
+          "d90": 12,
+          "d95": 21,
+          "cliff": 1.19,
+          "cliff_rank": 7
+        },
+        {
+          "layer": 15,
+          "d90": 13,
+          "d95": 22,
+          "cliff": 1.267,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 16,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.804,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 13,
+          "d95": 20,
+          "cliff": 1.471,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.337,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 19,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.407,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 20,
+          "d90": 15,
+          "d95": 23,
+          "cliff": 1.247,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 14,
+          "d95": 22,
+          "cliff": 1.272,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 22,
+          "d90": 14,
+          "d95": 22,
+          "cliff": 1.287,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 23,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.471,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 24,
+          "d90": 13,
+          "d95": 21,
+          "cliff": 1.562,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 25,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.727,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 26,
+          "d90": 11,
+          "d95": 17,
+          "cliff": 1.603,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 27,
+          "d90": 9,
+          "d95": 15,
+          "cliff": 2.032,
+          "cliff_rank": 2
+        }
+      ],
+      "zero_weight_crystal": {
+        "family": "bilinear",
+        "scalars": 171,
+        "unseen_acc": 1.0,
+        "unseen_n": 16,
+        "dark_matter_pct": 6.3,
+        "logit_cos": 0.96853,
+        "logit_rank_99": 3,
+        "all_arms": {
+          "additive": {
+            "family": "additive",
+            "scalars": 79,
+            "unseen_acc": 1.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 16.204,
+            "logit_cos": 0.91579,
+            "logit_rank_99": 3
+          },
+          "bilinear": {
+            "family": "bilinear",
+            "scalars": 171,
+            "unseen_acc": 1.0,
+            "unseen_n": 16,
+            "dark_matter_pct": 6.3,
+            "logit_cos": 0.96853,
+            "logit_rank_99": 3
+          }
+        },
+        "compression_vs_7b_million_x": 44.54
+      },
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 1.35
+    },
+    {
+      "id": "C12_Factual_Lookup_Ctrl",
+      "category": "Memorized Control",
+      "algebra": "Arbitrary dict",
+      "n_items": 32,
+      "n_classes": 32,
+      "neural_acc": 0.9062,
+      "logit_stats": {
+        "d90": 18,
+        "d95": 22,
+        "d99": 28,
+        "cliff_ratio": 1.321,
+        "cliff_rank": 1,
+        "top8_sv": [
+          54.874,
+          41.533,
+          40.145,
+          36.29,
+          33.724,
+          32.315,
+          31.086,
+          29.755
+        ]
+      },
+      "peak_bottleneck_layer": 18,
+      "peak_bottleneck_d90": 17,
+      "L20_d90": 17,
+      "L20_d95": 22,
+      "L20_cliff": 1.307,
+      "L20_top8_sv": [
+        28.788,
+        22.026,
+        20.927,
+        17.172,
+        14.132,
+        12.581,
+        11.368,
+        10.349
+      ],
+      "layer_profile": [
+        {
+          "layer": 0,
+          "d90": 22,
+          "d95": 26,
+          "cliff": 1.251,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 1,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.139,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 2,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.204,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 3,
+          "d90": 21,
+          "d95": 25,
+          "cliff": 1.122,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 4,
+          "d90": 21,
+          "d95": 25,
+          "cliff": 1.25,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 5,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.157,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 6,
+          "d90": 21,
+          "d95": 25,
+          "cliff": 1.151,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 7,
+          "d90": 21,
+          "d95": 25,
+          "cliff": 1.26,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 8,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.358,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 9,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.233,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 10,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.223,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 11,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.218,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 12,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.234,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 13,
+          "d90": 20,
+          "d95": 25,
+          "cliff": 1.391,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 14,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.214,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 15,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.243,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 16,
+          "d90": 19,
+          "d95": 24,
+          "cliff": 1.334,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 17,
+          "d90": 19,
+          "d95": 23,
+          "cliff": 1.322,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 18,
+          "d90": 17,
+          "d95": 22,
+          "cliff": 1.425,
+          "cliff_rank": 2
+        },
+        {
+          "layer": 19,
+          "d90": 18,
+          "d95": 22,
+          "cliff": 1.261,
+          "cliff_rank": 3
+        },
+        {
+          "layer": 20,
+          "d90": 17,
+          "d95": 22,
+          "cliff": 1.307,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 21,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.416,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 22,
+          "d90": 20,
+          "d95": 24,
+          "cliff": 1.271,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 23,
+          "d90": 24,
+          "d95": 27,
+          "cliff": 1.138,
+          "cliff_rank": 1
+        },
+        {
+          "layer": 24,
+          "d90": 25,
+          "d95": 28,
+          "cliff": 1.095,
+          "cliff_rank": 4
+        },
+        {
+          "layer": 25,
+          "d90": 26,
+          "d95": 28,
+          "cliff": 1.068,
+          "cliff_rank": 5
+        },
+        {
+          "layer": 26,
+          "d90": 26,
+          "d95": 29,
+          "cliff": 1.051,
+          "cliff_rank": 6
+        },
+        {
+          "layer": 27,
+          "d90": 25,
+          "d95": 28,
+          "cliff": 1.082,
+          "cliff_rank": 3
+        }
+      ],
+      "zero_weight_crystal": null,
+      "cyclic_fourier_ring": null,
+      "elapsed_sec": 0.28
+    }
+  ],
+  "engine2_cross_crystal_isomorphism": {
+    "grassmann_L20_top8d": {
+      "C01_Python_Swap_S2": {
+        "C01_Python_Swap_S2": 1.0,
+        "C02_Math_Mod7_Z7": 0.0498,
+        "C03_Calendar_Days_Z7": 0.0387,
+        "C04_Months_Clock_Z12": 0.0254,
+        "C05_Metric_AbsDiff": 0.0454,
+        "C06_Bitwise_XOR_Z2_3": 0.0613,
+        "C07_Compass_Rotate_D4": 0.0509,
+        "C08_Cup_Shuffle_S3": 0.0443,
+        "C09_Order_Compare_Poset": 0.0615,
+        "C10_Polarity_Negation_Z2": 0.0363,
+        "C11_Grammar_Aux_Z2xZ2": 0.0083,
+        "C12_Factual_Lookup_Ctrl": 0.0117
+      },
+      "C02_Math_Mod7_Z7": {
+        "C01_Python_Swap_S2": 0.0498,
+        "C02_Math_Mod7_Z7": 1.0,
+        "C03_Calendar_Days_Z7": 0.0515,
+        "C04_Months_Clock_Z12": 0.0421,
+        "C05_Metric_AbsDiff": 0.1503,
+        "C06_Bitwise_XOR_Z2_3": 0.2364,
+        "C07_Compass_Rotate_D4": 0.0377,
+        "C08_Cup_Shuffle_S3": 0.0219,
+        "C09_Order_Compare_Poset": 0.0384,
+        "C10_Polarity_Negation_Z2": 0.0145,
+        "C11_Grammar_Aux_Z2xZ2": 0.0052,
+        "C12_Factual_Lookup_Ctrl": 0.0106
+      },
+      "C03_Calendar_Days_Z7": {
+        "C01_Python_Swap_S2": 0.0387,
+        "C02_Math_Mod7_Z7": 0.0515,
+        "C03_Calendar_Days_Z7": 1.0,
+        "C04_Months_Clock_Z12": 0.3667,
+        "C05_Metric_AbsDiff": 0.0272,
+        "C06_Bitwise_XOR_Z2_3": 0.0517,
+        "C07_Compass_Rotate_D4": 0.0918,
+        "C08_Cup_Shuffle_S3": 0.0424,
+        "C09_Order_Compare_Poset": 0.0245,
+        "C10_Polarity_Negation_Z2": 0.0214,
+        "C11_Grammar_Aux_Z2xZ2": 0.0075,
+        "C12_Factual_Lookup_Ctrl": 0.0186
+      },
+      "C04_Months_Clock_Z12": {
+        "C01_Python_Swap_S2": 0.0254,
+        "C02_Math_Mod7_Z7": 0.0421,
+        "C03_Calendar_Days_Z7": 0.3667,
+        "C04_Months_Clock_Z12": 1.0,
+        "C05_Metric_AbsDiff": 0.0222,
+        "C06_Bitwise_XOR_Z2_3": 0.032,
+        "C07_Compass_Rotate_D4": 0.0664,
+        "C08_Cup_Shuffle_S3": 0.0286,
+        "C09_Order_Compare_Poset": 0.0185,
+        "C10_Polarity_Negation_Z2": 0.0191,
+        "C11_Grammar_Aux_Z2xZ2": 0.0048,
+        "C12_Factual_Lookup_Ctrl": 0.0197
+      },
+      "C05_Metric_AbsDiff": {
+        "C01_Python_Swap_S2": 0.0454,
+        "C02_Math_Mod7_Z7": 0.1503,
+        "C03_Calendar_Days_Z7": 0.0272,
+        "C04_Months_Clock_Z12": 0.0222,
+        "C05_Metric_AbsDiff": 1.0,
+        "C06_Bitwise_XOR_Z2_3": 0.2135,
+        "C07_Compass_Rotate_D4": 0.0163,
+        "C08_Cup_Shuffle_S3": 0.013,
+        "C09_Order_Compare_Poset": 0.0718,
+        "C10_Polarity_Negation_Z2": 0.0098,
+        "C11_Grammar_Aux_Z2xZ2": 0.0084,
+        "C12_Factual_Lookup_Ctrl": 0.0102
+      },
+      "C06_Bitwise_XOR_Z2_3": {
+        "C01_Python_Swap_S2": 0.0613,
+        "C02_Math_Mod7_Z7": 0.2364,
+        "C03_Calendar_Days_Z7": 0.0517,
+        "C04_Months_Clock_Z12": 0.032,
+        "C05_Metric_AbsDiff": 0.2135,
+        "C06_Bitwise_XOR_Z2_3": 1.0,
+        "C07_Compass_Rotate_D4": 0.0389,
+        "C08_Cup_Shuffle_S3": 0.0278,
+        "C09_Order_Compare_Poset": 0.0728,
+        "C10_Polarity_Negation_Z2": 0.0206,
+        "C11_Grammar_Aux_Z2xZ2": 0.0069,
+        "C12_Factual_Lookup_Ctrl": 0.015
+      },
+      "C07_Compass_Rotate_D4": {
+        "C01_Python_Swap_S2": 0.0509,
+        "C02_Math_Mod7_Z7": 0.0377,
+        "C03_Calendar_Days_Z7": 0.0918,
+        "C04_Months_Clock_Z12": 0.0664,
+        "C05_Metric_AbsDiff": 0.0163,
+        "C06_Bitwise_XOR_Z2_3": 0.0389,
+        "C07_Compass_Rotate_D4": 1.0,
+        "C08_Cup_Shuffle_S3": 0.0554,
+        "C09_Order_Compare_Poset": 0.0312,
+        "C10_Polarity_Negation_Z2": 0.0471,
+        "C11_Grammar_Aux_Z2xZ2": 0.0105,
+        "C12_Factual_Lookup_Ctrl": 0.0182
+      },
+      "C08_Cup_Shuffle_S3": {
+        "C01_Python_Swap_S2": 0.0443,
+        "C02_Math_Mod7_Z7": 0.0219,
+        "C03_Calendar_Days_Z7": 0.0424,
+        "C04_Months_Clock_Z12": 0.0286,
+        "C05_Metric_AbsDiff": 0.013,
+        "C06_Bitwise_XOR_Z2_3": 0.0278,
+        "C07_Compass_Rotate_D4": 0.0554,
+        "C08_Cup_Shuffle_S3": 1.0,
+        "C09_Order_Compare_Poset": 0.0269,
+        "C10_Polarity_Negation_Z2": 0.0494,
+        "C11_Grammar_Aux_Z2xZ2": 0.0136,
+        "C12_Factual_Lookup_Ctrl": 0.021
+      },
+      "C09_Order_Compare_Poset": {
+        "C01_Python_Swap_S2": 0.0615,
+        "C02_Math_Mod7_Z7": 0.0384,
+        "C03_Calendar_Days_Z7": 0.0245,
+        "C04_Months_Clock_Z12": 0.0185,
+        "C05_Metric_AbsDiff": 0.0718,
+        "C06_Bitwise_XOR_Z2_3": 0.0728,
+        "C07_Compass_Rotate_D4": 0.0312,
+        "C08_Cup_Shuffle_S3": 0.0269,
+        "C09_Order_Compare_Poset": 1.0,
+        "C10_Polarity_Negation_Z2": 0.0442,
+        "C11_Grammar_Aux_Z2xZ2": 0.0183,
+        "C12_Factual_Lookup_Ctrl": 0.0121
+      },
+      "C10_Polarity_Negation_Z2": {
+        "C01_Python_Swap_S2": 0.0363,
+        "C02_Math_Mod7_Z7": 0.0145,
+        "C03_Calendar_Days_Z7": 0.0214,
+        "C04_Months_Clock_Z12": 0.0191,
+        "C05_Metric_AbsDiff": 0.0098,
+        "C06_Bitwise_XOR_Z2_3": 0.0206,
+        "C07_Compass_Rotate_D4": 0.0471,
+        "C08_Cup_Shuffle_S3": 0.0494,
+        "C09_Order_Compare_Poset": 0.0442,
+        "C10_Polarity_Negation_Z2": 1.0,
+        "C11_Grammar_Aux_Z2xZ2": 0.0204,
+        "C12_Factual_Lookup_Ctrl": 0.0243
+      },
+      "C11_Grammar_Aux_Z2xZ2": {
+        "C01_Python_Swap_S2": 0.0083,
+        "C02_Math_Mod7_Z7": 0.0052,
+        "C03_Calendar_Days_Z7": 0.0075,
+        "C04_Months_Clock_Z12": 0.0048,
+        "C05_Metric_AbsDiff": 0.0084,
+        "C06_Bitwise_XOR_Z2_3": 0.0069,
+        "C07_Compass_Rotate_D4": 0.0105,
+        "C08_Cup_Shuffle_S3": 0.0136,
+        "C09_Order_Compare_Poset": 0.0183,
+        "C10_Polarity_Negation_Z2": 0.0204,
+        "C11_Grammar_Aux_Z2xZ2": 1.0,
+        "C12_Factual_Lookup_Ctrl": 0.0093
+      },
+      "C12_Factual_Lookup_Ctrl": {
+        "C01_Python_Swap_S2": 0.0117,
+        "C02_Math_Mod7_Z7": 0.0106,
+        "C03_Calendar_Days_Z7": 0.0186,
+        "C04_Months_Clock_Z12": 0.0197,
+        "C05_Metric_AbsDiff": 0.0102,
+        "C06_Bitwise_XOR_Z2_3": 0.015,
+        "C07_Compass_Rotate_D4": 0.0182,
+        "C08_Cup_Shuffle_S3": 0.021,
+        "C09_Order_Compare_Poset": 0.0121,
+        "C10_Polarity_Negation_Z2": 0.0243,
+        "C11_Grammar_Aux_Z2xZ2": 0.0093,
+        "C12_Factual_Lookup_Ctrl": 1.0
+      }
+    },
+    "top10_most_aligned_pairs_L20": [
+      [
+        0.3667,
+        "C03_Calendar_Days_Z7",
+        "C04_Months_Clock_Z12"
+      ],
+      [
+        0.2364,
+        "C02_Math_Mod7_Z7",
+        "C06_Bitwise_XOR_Z2_3"
+      ],
+      [
+        0.2135,
+        "C05_Metric_AbsDiff",
+        "C06_Bitwise_XOR_Z2_3"
+      ],
+      [
+        0.1503,
+        "C02_Math_Mod7_Z7",
+        "C05_Metric_AbsDiff"
+      ],
+      [
+        0.0918,
+        "C03_Calendar_Days_Z7",
+        "C07_Compass_Rotate_D4"
+      ],
+      [
+        0.0728,
+        "C06_Bitwise_XOR_Z2_3",
+        "C09_Order_Compare_Poset"
+      ],
+      [
+        0.0718,
+        "C05_Metric_AbsDiff",
+        "C09_Order_Compare_Poset"
+      ],
+      [
+        0.0664,
+        "C04_Months_Clock_Z12",
+        "C07_Compass_Rotate_D4"
+      ],
+      [
+        0.0615,
+        "C01_Python_Swap_S2",
+        "C09_Order_Compare_Poset"
+      ],
+      [
+        0.0613,
+        "C01_Python_Swap_S2",
+        "C06_Bitwise_XOR_Z2_3"
+      ]
+    ],
+    "top6_most_orthogonal_pairs_L20": [
+      [
+        0.0084,
+        "C05_Metric_AbsDiff",
+        "C11_Grammar_Aux_Z2xZ2"
+      ],
+      [
+        0.0083,
+        "C01_Python_Swap_S2",
+        "C11_Grammar_Aux_Z2xZ2"
+      ],
+      [
+        0.0075,
+        "C03_Calendar_Days_Z7",
+        "C11_Grammar_Aux_Z2xZ2"
+      ],
+      [
+        0.0069,
+        "C06_Bitwise_XOR_Z2_3",
+        "C11_Grammar_Aux_Z2xZ2"
+      ],
+      [
+        0.0052,
+        "C02_Math_Mod7_Z7",
+        "C11_Grammar_Aux_Z2xZ2"
+      ],
+      [
+        0.0048,
+        "C04_Months_Clock_Z12",
+        "C11_Grammar_Aux_Z2xZ2"
+      ]
+    ],
+    "z7_math_vs_calendar_isomorphism_by_layer": [
+      {
+        "layer": 0,
+        "linear_cka": 0.54807,
+        "grassmann_6d": 0.1238,
+        "math_to_calendar_zero_shot_acc": 0.0816,
+        "calendar_to_math_zero_shot_acc": 0.0612,
+        "centroid_gram_isomorphism_cos": 0.83654
+      },
+      {
+        "layer": 1,
+        "linear_cka": 0.71065,
+        "grassmann_6d": 0.1857,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.102,
+        "centroid_gram_isomorphism_cos": 0.81418
+      },
+      {
+        "layer": 2,
+        "linear_cka": 0.7196,
+        "grassmann_6d": 0.0964,
+        "math_to_calendar_zero_shot_acc": 0.1633,
+        "calendar_to_math_zero_shot_acc": 0.1429,
+        "centroid_gram_isomorphism_cos": 0.80473
+      },
+      {
+        "layer": 3,
+        "linear_cka": 0.7526,
+        "grassmann_6d": 0.1396,
+        "math_to_calendar_zero_shot_acc": 0.1429,
+        "calendar_to_math_zero_shot_acc": 0.1429,
+        "centroid_gram_isomorphism_cos": 0.85407
+      },
+      {
+        "layer": 4,
+        "linear_cka": 0.61813,
+        "grassmann_6d": 0.1304,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1429,
+        "centroid_gram_isomorphism_cos": 0.85724
+      },
+      {
+        "layer": 5,
+        "linear_cka": 0.58213,
+        "grassmann_6d": 0.1231,
+        "math_to_calendar_zero_shot_acc": 0.2041,
+        "calendar_to_math_zero_shot_acc": 0.1429,
+        "centroid_gram_isomorphism_cos": 0.92547
+      },
+      {
+        "layer": 6,
+        "linear_cka": 0.55775,
+        "grassmann_6d": 0.0991,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.92974
+      },
+      {
+        "layer": 7,
+        "linear_cka": 0.39104,
+        "grassmann_6d": 0.0608,
+        "math_to_calendar_zero_shot_acc": 0.1429,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.94613
+      },
+      {
+        "layer": 8,
+        "linear_cka": 0.33556,
+        "grassmann_6d": 0.0575,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.92179
+      },
+      {
+        "layer": 9,
+        "linear_cka": 0.31766,
+        "grassmann_6d": 0.0622,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1633,
+        "centroid_gram_isomorphism_cos": 0.85858
+      },
+      {
+        "layer": 10,
+        "linear_cka": 0.31579,
+        "grassmann_6d": 0.0747,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.82524
+      },
+      {
+        "layer": 11,
+        "linear_cka": 0.42138,
+        "grassmann_6d": 0.0686,
+        "math_to_calendar_zero_shot_acc": 0.1633,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.7825
+      },
+      {
+        "layer": 12,
+        "linear_cka": 0.44531,
+        "grassmann_6d": 0.0685,
+        "math_to_calendar_zero_shot_acc": 0.1633,
+        "calendar_to_math_zero_shot_acc": 0.1837,
+        "centroid_gram_isomorphism_cos": 0.74129
+      },
+      {
+        "layer": 13,
+        "linear_cka": 0.46721,
+        "grassmann_6d": 0.0502,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.1837,
+        "centroid_gram_isomorphism_cos": 0.81459
+      },
+      {
+        "layer": 14,
+        "linear_cka": 0.45823,
+        "grassmann_6d": 0.0683,
+        "math_to_calendar_zero_shot_acc": 0.102,
+        "calendar_to_math_zero_shot_acc": 0.1633,
+        "centroid_gram_isomorphism_cos": 0.76206
+      },
+      {
+        "layer": 15,
+        "linear_cka": 0.50455,
+        "grassmann_6d": 0.0652,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.102,
+        "centroid_gram_isomorphism_cos": 0.79178
+      },
+      {
+        "layer": 16,
+        "linear_cka": 0.62748,
+        "grassmann_6d": 0.0312,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.102,
+        "centroid_gram_isomorphism_cos": 0.84449
+      },
+      {
+        "layer": 17,
+        "linear_cka": 0.65403,
+        "grassmann_6d": 0.0368,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.102,
+        "centroid_gram_isomorphism_cos": 0.83683
+      },
+      {
+        "layer": 18,
+        "linear_cka": 0.51975,
+        "grassmann_6d": 0.0493,
+        "math_to_calendar_zero_shot_acc": 0.1224,
+        "calendar_to_math_zero_shot_acc": 0.1633,
+        "centroid_gram_isomorphism_cos": 0.80776
+      },
+      {
+        "layer": 19,
+        "linear_cka": 0.49815,
+        "grassmann_6d": 0.0661,
+        "math_to_calendar_zero_shot_acc": 0.1633,
+        "calendar_to_math_zero_shot_acc": 0.0612,
+        "centroid_gram_isomorphism_cos": 0.75327
+      },
+      {
+        "layer": 20,
+        "linear_cka": 0.51101,
+        "grassmann_6d": 0.0567,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.82114
+      },
+      {
+        "layer": 21,
+        "linear_cka": 0.45679,
+        "grassmann_6d": 0.0411,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.1224,
+        "centroid_gram_isomorphism_cos": 0.41826
+      },
+      {
+        "layer": 22,
+        "linear_cka": 0.48538,
+        "grassmann_6d": 0.138,
+        "math_to_calendar_zero_shot_acc": 0.1837,
+        "calendar_to_math_zero_shot_acc": 0.2449,
+        "centroid_gram_isomorphism_cos": 0.53348
+      },
+      {
+        "layer": 23,
+        "linear_cka": 0.59235,
+        "grassmann_6d": 0.1536,
+        "math_to_calendar_zero_shot_acc": 0.0,
+        "calendar_to_math_zero_shot_acc": 0.0,
+        "centroid_gram_isomorphism_cos": 0.83608
+      },
+      {
+        "layer": 24,
+        "linear_cka": 0.58558,
+        "grassmann_6d": 0.0877,
+        "math_to_calendar_zero_shot_acc": 0.0,
+        "calendar_to_math_zero_shot_acc": 0.0,
+        "centroid_gram_isomorphism_cos": 0.84691
+      },
+      {
+        "layer": 25,
+        "linear_cka": 0.59497,
+        "grassmann_6d": 0.0927,
+        "math_to_calendar_zero_shot_acc": 0.0,
+        "calendar_to_math_zero_shot_acc": 0.0,
+        "centroid_gram_isomorphism_cos": 0.84556
+      },
+      {
+        "layer": 26,
+        "linear_cka": 0.62109,
+        "grassmann_6d": 0.0824,
+        "math_to_calendar_zero_shot_acc": 0.0,
+        "calendar_to_math_zero_shot_acc": 0.0,
+        "centroid_gram_isomorphism_cos": 0.84805
+      },
+      {
+        "layer": 27,
+        "linear_cka": 0.64941,
+        "grassmann_6d": 0.1044,
+        "math_to_calendar_zero_shot_acc": 0.0,
+        "calendar_to_math_zero_shot_acc": 0.0,
+        "centroid_gram_isomorphism_cos": 0.84828
+      }
+    ],
+    "z7_peak_layer": 3,
+    "z7_peak_summary": {
+      "layer": 3,
+      "linear_cka": 0.7526,
+      "grassmann_6d": 0.1396,
+      "math_to_calendar_zero_shot_acc": 0.1429,
+      "calendar_to_math_zero_shot_acc": 0.1429,
+      "centroid_gram_isomorphism_cos": 0.85407
+    }
+  },
+  "engine3_blind_weight_xray_784_heads": {
+    "total_heads_scanned": 784,
+    "layer_mean_eff_rank": [
+      93.77,
+      99.74,
+      106.35,
+      109.72,
+      106.82,
+      105.97,
+      101.38,
+      111.55,
+      108.35,
+      112.39,
+      109.58,
+      112.01,
+      113.18,
+      110.82,
+      109.26,
+      106.44,
+      108.46,
+      110.16,
+      108.82,
+      110.1,
+      110.16,
+      108.28,
+      106.96,
+      110.42,
+      105.66,
+      106.97,
+      107.04,
+      90.85
+    ],
+    "layer_mean_rotational_frac": [
+      0.238,
+      0.1177,
+      0.0885,
+      0.0629,
+      0.0586,
+      0.1219,
+      0.116,
+      0.0138,
+      0.0427,
+      0.0206,
+      0.0982,
+      0.0741,
+      0.0822,
+      0.09,
+      0.0536,
+      0.0684,
+      0.1418,
+      0.0576,
+      0.085,
+      0.0321,
+      0.0653,
+      0.0355,
+      0.021,
+      0.0329,
+      0.0227,
+      0.0858,
+      0.0737,
+      0.0591
+    ],
+    "top12_lowest_rank_heads": [
+      {
+        "r90_of_128": 74,
+        "eff_rank": 15.84,
+        "top_sv_cliff": 3.262,
+        "dom_eig_mag": 0.1472,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.1775,
+        "copy_vs_anticopy_score": 0.3988,
+        "head": "L0.H1",
+        "layer": 0,
+        "head_idx": 1,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 84,
+        "eff_rank": 18.2,
+        "top_sv_cliff": 2.595,
+        "dom_eig_mag": 0.1105,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.314,
+        "copy_vs_anticopy_score": 0.0549,
+        "head": "L0.H25",
+        "layer": 0,
+        "head_idx": 25,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 84,
+        "eff_rank": 18.22,
+        "top_sv_cliff": 2.609,
+        "dom_eig_mag": 0.1015,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.1401,
+        "copy_vs_anticopy_score": 0.6388,
+        "head": "L0.H27",
+        "layer": 0,
+        "head_idx": 27,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 56,
+        "eff_rank": 19.22,
+        "top_sv_cliff": 2.019,
+        "dom_eig_mag": 3.9882,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0139,
+        "copy_vs_anticopy_score": -0.2143,
+        "head": "L27.H9",
+        "layer": 27,
+        "head_idx": 9,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 75,
+        "eff_rank": 19.55,
+        "top_sv_cliff": 3.222,
+        "dom_eig_mag": 0.1783,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.205,
+        "copy_vs_anticopy_score": -0.2058,
+        "head": "L0.H5",
+        "layer": 0,
+        "head_idx": 5,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 50,
+        "eff_rank": 22.98,
+        "top_sv_cliff": 1.826,
+        "dom_eig_mag": 3.8216,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0049,
+        "copy_vs_anticopy_score": -0.9903,
+        "head": "L27.H10",
+        "layer": 27,
+        "head_idx": 10,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 50,
+        "eff_rank": 23.01,
+        "top_sv_cliff": 1.828,
+        "dom_eig_mag": 3.7834,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0057,
+        "copy_vs_anticopy_score": -0.9896,
+        "head": "L27.H13",
+        "layer": 27,
+        "head_idx": 13,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 55,
+        "eff_rank": 25.57,
+        "top_sv_cliff": 2.08,
+        "dom_eig_mag": 3.6609,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0099,
+        "copy_vs_anticopy_score": -0.9921,
+        "head": "L27.H12",
+        "layer": 27,
+        "head_idx": 12,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 67,
+        "eff_rank": 32.77,
+        "top_sv_cliff": 2.186,
+        "dom_eig_mag": 4.0065,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0111,
+        "copy_vs_anticopy_score": -0.9784,
+        "head": "L27.H11",
+        "layer": 27,
+        "head_idx": 11,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 66,
+        "eff_rank": 33.85,
+        "top_sv_cliff": 2.479,
+        "dom_eig_mag": 3.972,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": 0.2739,
+        "head": "L27.H8",
+        "layer": 27,
+        "head_idx": 8,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 73,
+        "eff_rank": 35.9,
+        "top_sv_cliff": 2.39,
+        "dom_eig_mag": 3.839,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.014,
+        "copy_vs_anticopy_score": -0.8427,
+        "head": "L27.H7",
+        "layer": 27,
+        "head_idx": 7,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 87,
+        "eff_rank": 38.42,
+        "top_sv_cliff": 1.584,
+        "dom_eig_mag": 0.0814,
+        "dom_eig_angle_deg": -28.3,
+        "rotational_energy_frac": 0.4084,
+        "copy_vs_anticopy_score": -0.1317,
+        "head": "L0.H26",
+        "layer": 0,
+        "head_idx": 26,
+        "kv_group": 3
+      }
+    ],
+    "top12_sharpest_cliff_heads": [
+      {
+        "r90_of_128": 99,
+        "eff_rank": 70.97,
+        "top_sv_cliff": 4.302,
+        "dom_eig_mag": 0.8116,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0002,
+        "copy_vs_anticopy_score": -0.9999,
+        "head": "L16.H26",
+        "layer": 16,
+        "head_idx": 26,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 75.42,
+        "top_sv_cliff": 3.933,
+        "dom_eig_mag": 1.0795,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L9.H16",
+        "layer": 9,
+        "head_idx": 16,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 82.54,
+        "top_sv_cliff": 3.504,
+        "dom_eig_mag": 0.9099,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L14.H25",
+        "layer": 14,
+        "head_idx": 25,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 105,
+        "eff_rank": 86.08,
+        "top_sv_cliff": 3.469,
+        "dom_eig_mag": 0.9726,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -0.9999,
+        "head": "L18.H7",
+        "layer": 18,
+        "head_idx": 7,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 74,
+        "eff_rank": 15.84,
+        "top_sv_cliff": 3.262,
+        "dom_eig_mag": 0.1472,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.1775,
+        "copy_vs_anticopy_score": 0.3988,
+        "head": "L0.H1",
+        "layer": 0,
+        "head_idx": 1,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 75,
+        "eff_rank": 19.55,
+        "top_sv_cliff": 3.222,
+        "dom_eig_mag": 0.1783,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.205,
+        "copy_vs_anticopy_score": -0.2058,
+        "head": "L0.H5",
+        "layer": 0,
+        "head_idx": 5,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 103,
+        "eff_rank": 102.39,
+        "top_sv_cliff": 2.997,
+        "dom_eig_mag": 1.1664,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0003,
+        "copy_vs_anticopy_score": -0.9998,
+        "head": "L20.H2",
+        "layer": 20,
+        "head_idx": 2,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 100.05,
+        "top_sv_cliff": 2.937,
+        "dom_eig_mag": 1.559,
+        "dom_eig_angle_deg": 179.9,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L19.H0",
+        "layer": 19,
+        "head_idx": 0,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 105,
+        "eff_rank": 97.44,
+        "top_sv_cliff": 2.884,
+        "dom_eig_mag": 0.9222,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L12.H0",
+        "layer": 12,
+        "head_idx": 0,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 102.35,
+        "top_sv_cliff": 2.695,
+        "dom_eig_mag": 0.7418,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0003,
+        "copy_vs_anticopy_score": -0.9999,
+        "head": "L17.H4",
+        "layer": 17,
+        "head_idx": 4,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 84,
+        "eff_rank": 18.22,
+        "top_sv_cliff": 2.609,
+        "dom_eig_mag": 0.1015,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.1401,
+        "copy_vs_anticopy_score": 0.6388,
+        "head": "L0.H27",
+        "layer": 0,
+        "head_idx": 27,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 84,
+        "eff_rank": 18.2,
+        "top_sv_cliff": 2.595,
+        "dom_eig_mag": 0.1105,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.314,
+        "copy_vs_anticopy_score": 0.0549,
+        "head": "L0.H25",
+        "layer": 0,
+        "head_idx": 25,
+        "kv_group": 3
+      }
+    ],
+    "top12_most_rotational_heads": [
+      {
+        "r90_of_128": 101,
+        "eff_rank": 114.98,
+        "top_sv_cliff": 1.024,
+        "dom_eig_mag": 0.7052,
+        "dom_eig_angle_deg": -92.0,
+        "rotational_energy_frac": 0.9952,
+        "copy_vs_anticopy_score": 0.0342,
+        "head": "L13.H3",
+        "layer": 13,
+        "head_idx": 3,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 103,
+        "eff_rank": 116.69,
+        "top_sv_cliff": 1.037,
+        "dom_eig_mag": 0.5582,
+        "dom_eig_angle_deg": -94.1,
+        "rotational_energy_frac": 0.9938,
+        "copy_vs_anticopy_score": -0.0703,
+        "head": "L10.H7",
+        "layer": 10,
+        "head_idx": 7,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 116.97,
+        "top_sv_cliff": 1.015,
+        "dom_eig_mag": 0.4252,
+        "dom_eig_angle_deg": -103.2,
+        "rotational_energy_frac": 0.9822,
+        "copy_vs_anticopy_score": -0.0883,
+        "head": "L12.H5",
+        "layer": 12,
+        "head_idx": 5,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 97,
+        "eff_rank": 110.97,
+        "top_sv_cliff": 1.044,
+        "dom_eig_mag": 0.7192,
+        "dom_eig_angle_deg": -100.2,
+        "rotational_energy_frac": 0.9696,
+        "copy_vs_anticopy_score": -0.1422,
+        "head": "L14.H24",
+        "layer": 14,
+        "head_idx": 24,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 99,
+        "eff_rank": 111.94,
+        "top_sv_cliff": 1.051,
+        "dom_eig_mag": 0.5677,
+        "dom_eig_angle_deg": -104.2,
+        "rotational_energy_frac": 0.968,
+        "copy_vs_anticopy_score": -0.0699,
+        "head": "L16.H17",
+        "layer": 16,
+        "head_idx": 17,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 97,
+        "eff_rank": 109.02,
+        "top_sv_cliff": 1.029,
+        "dom_eig_mag": 0.4734,
+        "dom_eig_angle_deg": -74.7,
+        "rotational_energy_frac": 0.9326,
+        "copy_vs_anticopy_score": -0.0744,
+        "head": "L18.H12",
+        "layer": 18,
+        "head_idx": 12,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 116.92,
+        "top_sv_cliff": 1.02,
+        "dom_eig_mag": 0.4234,
+        "dom_eig_angle_deg": -100.8,
+        "rotational_energy_frac": 0.9293,
+        "copy_vs_anticopy_score": -0.2355,
+        "head": "L16.H16",
+        "layer": 16,
+        "head_idx": 16,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 115.07,
+        "top_sv_cliff": 1.028,
+        "dom_eig_mag": 0.4094,
+        "dom_eig_angle_deg": -108.1,
+        "rotational_energy_frac": 0.8884,
+        "copy_vs_anticopy_score": -0.321,
+        "head": "L16.H18",
+        "layer": 16,
+        "head_idx": 18,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 98,
+        "eff_rank": 110.12,
+        "top_sv_cliff": 1.047,
+        "dom_eig_mag": 0.5474,
+        "dom_eig_angle_deg": -89.2,
+        "rotational_energy_frac": 0.7479,
+        "copy_vs_anticopy_score": 0.4925,
+        "head": "L11.H3",
+        "layer": 11,
+        "head_idx": 3,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 100,
+        "eff_rank": 114.85,
+        "top_sv_cliff": 1.028,
+        "dom_eig_mag": 0.7637,
+        "dom_eig_angle_deg": -112.8,
+        "rotational_energy_frac": 0.7397,
+        "copy_vs_anticopy_score": 0.1326,
+        "head": "L18.H6",
+        "layer": 18,
+        "head_idx": 6,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 103,
+        "eff_rank": 110.81,
+        "top_sv_cliff": 1.205,
+        "dom_eig_mag": 0.068,
+        "dom_eig_angle_deg": -92.3,
+        "rotational_energy_frac": 0.7051,
+        "copy_vs_anticopy_score": -0.3376,
+        "head": "L0.H4",
+        "layer": 0,
+        "head_idx": 4,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 106,
+        "eff_rank": 121.34,
+        "top_sv_cliff": 1.179,
+        "dom_eig_mag": 0.4876,
+        "dom_eig_angle_deg": 61.6,
+        "rotational_energy_frac": 0.6858,
+        "copy_vs_anticopy_score": 0.5541,
+        "head": "L21.H26",
+        "layer": 21,
+        "head_idx": 26,
+        "kv_group": 3
+      }
+    ],
+    "top10_strongest_copy_heads": [
+      {
+        "r90_of_128": 100,
+        "eff_rank": 113.18,
+        "top_sv_cliff": 1.054,
+        "dom_eig_mag": 0.5918,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L15.H6",
+        "layer": 15,
+        "head_idx": 6,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 86,
+        "eff_rank": 95.14,
+        "top_sv_cliff": 1.055,
+        "dom_eig_mag": 1.8412,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L19.H3",
+        "layer": 19,
+        "head_idx": 3,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 107,
+        "eff_rank": 122.73,
+        "top_sv_cliff": 1.022,
+        "dom_eig_mag": 1.3009,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L21.H5",
+        "layer": 21,
+        "head_idx": 5,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 99,
+        "eff_rank": 106.71,
+        "top_sv_cliff": 1.045,
+        "dom_eig_mag": 0.7707,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L21.H18",
+        "layer": 21,
+        "head_idx": 18,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 85,
+        "eff_rank": 72.4,
+        "top_sv_cliff": 1.11,
+        "dom_eig_mag": 2.9765,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L23.H22",
+        "layer": 23,
+        "head_idx": 22,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 91,
+        "eff_rank": 91.49,
+        "top_sv_cliff": 1.102,
+        "dom_eig_mag": 2.2885,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L23.H23",
+        "layer": 23,
+        "head_idx": 23,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 96,
+        "eff_rank": 101.45,
+        "top_sv_cliff": 1.2,
+        "dom_eig_mag": 2.5984,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L24.H4",
+        "layer": 24,
+        "head_idx": 4,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 96,
+        "eff_rank": 100.31,
+        "top_sv_cliff": 1.088,
+        "dom_eig_mag": 3.4441,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L25.H2",
+        "layer": 25,
+        "head_idx": 2,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 93,
+        "eff_rank": 96.57,
+        "top_sv_cliff": 1.138,
+        "dom_eig_mag": 3.9606,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L25.H3",
+        "layer": 25,
+        "head_idx": 3,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 96,
+        "eff_rank": 105.9,
+        "top_sv_cliff": 1.1,
+        "dom_eig_mag": 2.3938,
+        "dom_eig_angle_deg": 0.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": 1.0,
+        "head": "L25.H5",
+        "layer": 25,
+        "head_idx": 5,
+        "kv_group": 0
+      }
+    ],
+    "top10_strongest_anticopy_heads": [
+      {
+        "r90_of_128": 103,
+        "eff_rank": 116.5,
+        "top_sv_cliff": 1.352,
+        "dom_eig_mag": 0.9165,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L8.H6",
+        "layer": 8,
+        "head_idx": 6,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 90,
+        "eff_rank": 96.95,
+        "top_sv_cliff": 1.316,
+        "dom_eig_mag": 0.9795,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L8.H22",
+        "layer": 8,
+        "head_idx": 22,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 107,
+        "eff_rank": 123.24,
+        "top_sv_cliff": 1.019,
+        "dom_eig_mag": 1.1603,
+        "dom_eig_angle_deg": 179.2,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L9.H5",
+        "layer": 9,
+        "head_idx": 5,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 105,
+        "eff_rank": 121.51,
+        "top_sv_cliff": 1.075,
+        "dom_eig_mag": 1.0436,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L9.H13",
+        "layer": 9,
+        "head_idx": 13,
+        "kv_group": 1
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 75.42,
+        "top_sv_cliff": 3.933,
+        "dom_eig_mag": 1.0795,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L9.H16",
+        "layer": 9,
+        "head_idx": 16,
+        "kv_group": 2
+      },
+      {
+        "r90_of_128": 105,
+        "eff_rank": 120.77,
+        "top_sv_cliff": 1.012,
+        "dom_eig_mag": 1.1536,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L9.H27",
+        "layer": 9,
+        "head_idx": 27,
+        "kv_group": 3
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 112.54,
+        "top_sv_cliff": 1.182,
+        "dom_eig_mag": 1.3291,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L10.H1",
+        "layer": 10,
+        "head_idx": 1,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 105,
+        "eff_rank": 97.44,
+        "top_sv_cliff": 2.884,
+        "dom_eig_mag": 0.9222,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L12.H0",
+        "layer": 12,
+        "head_idx": 0,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 97,
+        "eff_rank": 111.54,
+        "top_sv_cliff": 1.098,
+        "dom_eig_mag": 0.8622,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L14.H3",
+        "layer": 14,
+        "head_idx": 3,
+        "kv_group": 0
+      },
+      {
+        "r90_of_128": 102,
+        "eff_rank": 82.54,
+        "top_sv_cliff": 3.504,
+        "dom_eig_mag": 0.9099,
+        "dom_eig_angle_deg": 180.0,
+        "rotational_energy_frac": 0.0001,
+        "copy_vs_anticopy_score": -1.0,
+        "head": "L14.H25",
+        "layer": 14,
+        "head_idx": 25,
+        "kv_group": 3
+      }
+    ]
+  }
+}

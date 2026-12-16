@@ -1,0 +1,6 @@
+Engine: Boltz-2 (MIT Open-Source Biomolecular Co-Folding & Affinity Prediction)
+License: MIT License (commercial-safe open-source code and weights, MIT Jameel Clinic / Recursion)
+Repository: https://github.com/jwohlwend/boltz
+Selected By: User explicit request ("Independent 3D Physics Validation in Boltz-2 (MIT AlphaFold-3 Class Co-Folding, ~$0.10 on Modal)")
+Timestamp: 2026-12-16T12:55:00-05:00
+Target Specimen: Human Cardiac PKP2 (Plakophilin-2, UniProt Q99959, AlphaFold DB AF-Q99959-F1, ClinVar ARVC variants)

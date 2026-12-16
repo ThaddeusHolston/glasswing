@@ -1,0 +1,811 @@
+{
+  "engine": "Jubilee Savant Bio v0.2 \u2014 Masked-Neighbor Epistasis Rescue & Conserved-Site Protein Hydra Soloist",
+  "model": "facebook/esm2_t33_650M_UR50D",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "params": 651043254,
+  "delsha_zero": true,
+  "sha256_prefix": "8996592b2d05596c2fcbbdec",
+  "peak_vram_gb": 1.58,
+  "elapsed_seconds": 23.31,
+  "exp_s3_v02_masked_epistasis_rescue": {
+    "best_of_5_mean_llr_gain": {
+      "glasswing_epistasis": 0.695,
+      "savant_serum": 0.746,
+      "random_neighbor_ctrl": 0.677
+    },
+    "mean_of_top5_llr_gain": {
+      "glasswing_epistasis": 0.331,
+      "savant_serum": 0.342,
+      "random_neighbor_ctrl": 0.142
+    },
+    "best_of_5_mean_untouched_shock_reduction_pct": {
+      "glasswing_epistasis": -62.55,
+      "savant_serum": -67.71,
+      "random_neighbor_ctrl": -87.86
+    },
+    "mutants": [
+      {
+        "arvc_mutant": "p.G504S",
+        "base_llr": -2.523,
+        "n_contacts": 17,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.Q457M",
+          "dist_to_disease_A": 5.97,
+          "epistasis_score": 0.488,
+          "site_llr_gain": 0.047,
+          "site_llr_after": -2.477,
+          "untouched_shock_reduction_pct": -106.59,
+          "globe_recovery_pct": -3.17
+        },
+        "best_savant_serum": {
+          "suppressor": "p.Q457L",
+          "dist_to_disease_A": 5.97,
+          "epistasis_score": 0.406,
+          "site_llr_gain": 0.152,
+          "site_llr_after": -2.371,
+          "untouched_shock_reduction_pct": -167.3,
+          "globe_recovery_pct": -10.18
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.N557G",
+          "dist_to_disease_A": 6.93,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.938,
+          "site_llr_after": -1.586,
+          "untouched_shock_reduction_pct": -112.87,
+          "globe_recovery_pct": -26.94
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 0.008,
+          "savant_serum": 0.016,
+          "random_ctrl": 0.154
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.K456D",
+            "dist_to_disease_A": 7.07,
+            "epistasis_score": 0.973,
+            "site_llr_gain": 0.039,
+            "site_llr_after": -2.484,
+            "untouched_shock_reduction_pct": -174.69,
+            "globe_recovery_pct": -21.83
+          },
+          {
+            "suppressor": "p.K456E",
+            "dist_to_disease_A": 7.07,
+            "epistasis_score": 0.141,
+            "site_llr_gain": -0.008,
+            "site_llr_after": -2.531,
+            "untouched_shock_reduction_pct": -151.46,
+            "globe_recovery_pct": -18.2
+          },
+          {
+            "suppressor": "p.Q457M",
+            "dist_to_disease_A": 5.97,
+            "epistasis_score": 0.488,
+            "site_llr_gain": 0.047,
+            "site_llr_after": -2.477,
+            "untouched_shock_reduction_pct": -106.59,
+            "globe_recovery_pct": -3.17
+          },
+          {
+            "suppressor": "p.T459L",
+            "dist_to_disease_A": 4.31,
+            "epistasis_score": 0.238,
+            "site_llr_gain": -0.086,
+            "site_llr_after": -2.609,
+            "untouched_shock_reduction_pct": -260.5,
+            "globe_recovery_pct": -18.64
+          },
+          {
+            "suppressor": "p.Q457N",
+            "dist_to_disease_A": 5.97,
+            "epistasis_score": 0.617,
+            "site_llr_gain": 0.047,
+            "site_llr_after": -2.477,
+            "untouched_shock_reduction_pct": -188.49,
+            "globe_recovery_pct": -16.35
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.G504R",
+        "base_llr": -1.914,
+        "n_contacts": 17,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.N557A",
+          "dist_to_disease_A": 6.93,
+          "epistasis_score": 2.982,
+          "site_llr_gain": 1.121,
+          "site_llr_after": -0.793,
+          "untouched_shock_reduction_pct": -47.34,
+          "globe_recovery_pct": -62.16
+        },
+        "best_savant_serum": {
+          "suppressor": "p.N557A",
+          "dist_to_disease_A": 6.93,
+          "epistasis_score": 2.799,
+          "site_llr_gain": 1.121,
+          "site_llr_after": -0.793,
+          "untouched_shock_reduction_pct": -47.34,
+          "globe_recovery_pct": -62.16
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.I554Y",
+          "dist_to_disease_A": 9.05,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.023,
+          "site_llr_after": -1.891,
+          "untouched_shock_reduction_pct": -25.42,
+          "globe_recovery_pct": -52.2
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 0.769,
+          "savant_serum": 0.769,
+          "random_ctrl": -0.017
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.N557S",
+            "dist_to_disease_A": 6.93,
+            "epistasis_score": 2.641,
+            "site_llr_gain": 0.773,
+            "site_llr_after": -1.141,
+            "untouched_shock_reduction_pct": -37.86,
+            "globe_recovery_pct": -39.09
+          },
+          {
+            "suppressor": "p.N557A",
+            "dist_to_disease_A": 6.93,
+            "epistasis_score": 2.982,
+            "site_llr_gain": 1.121,
+            "site_llr_after": -0.793,
+            "untouched_shock_reduction_pct": -47.34,
+            "globe_recovery_pct": -62.16
+          },
+          {
+            "suppressor": "p.N557C",
+            "dist_to_disease_A": 6.93,
+            "epistasis_score": 2.233,
+            "site_llr_gain": 0.687,
+            "site_llr_after": -1.227,
+            "untouched_shock_reduction_pct": -28.08,
+            "globe_recovery_pct": -35.79
+          },
+          {
+            "suppressor": "p.N557Y",
+            "dist_to_disease_A": 6.93,
+            "epistasis_score": 2.0,
+            "site_llr_gain": 0.461,
+            "site_llr_after": -1.453,
+            "untouched_shock_reduction_pct": -56.7,
+            "globe_recovery_pct": -50.06
+          },
+          {
+            "suppressor": "p.N557G",
+            "dist_to_disease_A": 6.93,
+            "epistasis_score": 2.111,
+            "site_llr_gain": 0.805,
+            "site_llr_after": -1.109,
+            "untouched_shock_reduction_pct": -54.06,
+            "globe_recovery_pct": -33.79
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.L611R",
+        "base_llr": -11.812,
+        "n_contacts": 9,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.S702A",
+          "dist_to_disease_A": 8.71,
+          "epistasis_score": -0.188,
+          "site_llr_gain": 0.188,
+          "site_llr_after": -11.625,
+          "untouched_shock_reduction_pct": -27.99,
+          "globe_recovery_pct": -15.0
+        },
+        "best_savant_serum": {
+          "suppressor": "p.I583M",
+          "dist_to_disease_A": 7.49,
+          "epistasis_score": 0.07,
+          "site_llr_gain": 0.562,
+          "site_llr_after": -11.25,
+          "untouched_shock_reduction_pct": -21.16,
+          "globe_recovery_pct": -6.66
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.I583Q",
+          "dist_to_disease_A": 7.49,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.828,
+          "site_llr_after": -10.984,
+          "untouched_shock_reduction_pct": -78.89,
+          "globe_recovery_pct": -17.23
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 0.095,
+          "savant_serum": 0.201,
+          "random_ctrl": 0.298
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.S702A",
+            "dist_to_disease_A": 8.71,
+            "epistasis_score": -0.188,
+            "site_llr_gain": 0.188,
+            "site_llr_after": -11.625,
+            "untouched_shock_reduction_pct": -27.99,
+            "globe_recovery_pct": -15.0
+          },
+          {
+            "suppressor": "p.I583V",
+            "dist_to_disease_A": 7.49,
+            "epistasis_score": -0.375,
+            "site_llr_gain": 0.148,
+            "site_llr_after": -11.664,
+            "untouched_shock_reduction_pct": -9.11,
+            "globe_recovery_pct": -1.72
+          },
+          {
+            "suppressor": "p.V587I",
+            "dist_to_disease_A": 8.32,
+            "epistasis_score": 0.031,
+            "site_llr_gain": 0.062,
+            "site_llr_after": -11.75,
+            "untouched_shock_reduction_pct": -4.16,
+            "globe_recovery_pct": -0.04
+          },
+          {
+            "suppressor": "p.V587M",
+            "dist_to_disease_A": 8.32,
+            "epistasis_score": 0.102,
+            "site_llr_gain": 0.031,
+            "site_llr_after": -11.781,
+            "untouched_shock_reduction_pct": -16.71,
+            "globe_recovery_pct": -2.08
+          },
+          {
+            "suppressor": "p.A701G",
+            "dist_to_disease_A": 8.44,
+            "epistasis_score": -0.016,
+            "site_llr_gain": 0.047,
+            "site_llr_after": -11.766,
+            "untouched_shock_reduction_pct": -75.89,
+            "globe_recovery_pct": -12.56
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.S615F",
+        "base_llr": -10.078,
+        "n_contacts": 11,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.V674S",
+          "dist_to_disease_A": 9.03,
+          "epistasis_score": 0.639,
+          "site_llr_gain": 0.055,
+          "site_llr_after": -10.023,
+          "untouched_shock_reduction_pct": -20.62,
+          "globe_recovery_pct": -1.06
+        },
+        "best_savant_serum": {
+          "suppressor": "p.V674M",
+          "dist_to_disease_A": 9.03,
+          "epistasis_score": 0.437,
+          "site_llr_gain": 0.062,
+          "site_llr_after": -10.016,
+          "untouched_shock_reduction_pct": -6.03,
+          "globe_recovery_pct": -3.12
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.N708C",
+          "dist_to_disease_A": 5.76,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.594,
+          "site_llr_after": -9.484,
+          "untouched_shock_reduction_pct": -151.06,
+          "globe_recovery_pct": -40.05
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": -0.009,
+          "savant_serum": 0.03,
+          "random_ctrl": 0.192
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.V674A",
+            "dist_to_disease_A": 9.03,
+            "epistasis_score": 1.187,
+            "site_llr_gain": 0.047,
+            "site_llr_after": -10.031,
+            "untouched_shock_reduction_pct": -15.73,
+            "globe_recovery_pct": -4.2
+          },
+          {
+            "suppressor": "p.W678Y",
+            "dist_to_disease_A": 7.99,
+            "epistasis_score": 0.594,
+            "site_llr_gain": 0.0,
+            "site_llr_after": -10.078,
+            "untouched_shock_reduction_pct": -55.88,
+            "globe_recovery_pct": -13.32
+          },
+          {
+            "suppressor": "p.V674T",
+            "dist_to_disease_A": 9.03,
+            "epistasis_score": 0.5,
+            "site_llr_gain": -0.016,
+            "site_llr_after": -10.094,
+            "untouched_shock_reduction_pct": -14.31,
+            "globe_recovery_pct": -1.5
+          },
+          {
+            "suppressor": "p.V674S",
+            "dist_to_disease_A": 9.03,
+            "epistasis_score": 0.639,
+            "site_llr_gain": 0.055,
+            "site_llr_after": -10.023,
+            "untouched_shock_reduction_pct": -20.62,
+            "globe_recovery_pct": -1.06
+          },
+          {
+            "suppressor": "p.L709I",
+            "dist_to_disease_A": 5.94,
+            "epistasis_score": 0.187,
+            "site_llr_gain": -0.133,
+            "site_llr_after": -10.211,
+            "untouched_shock_reduction_pct": -58.91,
+            "globe_recovery_pct": -8.58
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.Q617H",
+        "base_llr": -4.578,
+        "n_contacts": 6,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.A570K",
+          "dist_to_disease_A": 8.48,
+          "epistasis_score": 0.123,
+          "site_llr_gain": -0.062,
+          "site_llr_after": -4.641,
+          "untouched_shock_reduction_pct": -96.56,
+          "globe_recovery_pct": 2.65
+        },
+        "best_savant_serum": {
+          "suppressor": "p.A570D",
+          "dist_to_disease_A": 8.48,
+          "epistasis_score": 0.402,
+          "site_llr_gain": -0.141,
+          "site_llr_after": -4.719,
+          "untouched_shock_reduction_pct": -98.52,
+          "globe_recovery_pct": -27.53
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.R573N",
+          "dist_to_disease_A": 9.41,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.703,
+          "site_llr_after": -3.875,
+          "untouched_shock_reduction_pct": -126.88,
+          "globe_recovery_pct": -12.98
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": -0.156,
+          "savant_serum": -0.172,
+          "random_ctrl": 0.131
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.A570E",
+            "dist_to_disease_A": 8.48,
+            "epistasis_score": 0.117,
+            "site_llr_gain": -0.172,
+            "site_llr_after": -4.75,
+            "untouched_shock_reduction_pct": -87.95,
+            "globe_recovery_pct": -16.84
+          },
+          {
+            "suppressor": "p.A570P",
+            "dist_to_disease_A": 8.48,
+            "epistasis_score": 0.016,
+            "site_llr_gain": -0.203,
+            "site_llr_after": -4.781,
+            "untouched_shock_reduction_pct": -57.73,
+            "globe_recovery_pct": -7.37
+          },
+          {
+            "suppressor": "p.A570S",
+            "dist_to_disease_A": 8.48,
+            "epistasis_score": 0.031,
+            "site_llr_gain": -0.203,
+            "site_llr_after": -4.781,
+            "untouched_shock_reduction_pct": -17.61,
+            "globe_recovery_pct": 1.01
+          },
+          {
+            "suppressor": "p.A570K",
+            "dist_to_disease_A": 8.48,
+            "epistasis_score": 0.123,
+            "site_llr_gain": -0.062,
+            "site_llr_after": -4.641,
+            "untouched_shock_reduction_pct": -96.56,
+            "globe_recovery_pct": 2.65
+          },
+          {
+            "suppressor": "p.A570Q",
+            "dist_to_disease_A": 8.48,
+            "epistasis_score": -0.043,
+            "site_llr_gain": -0.141,
+            "site_llr_after": -4.719,
+            "untouched_shock_reduction_pct": -57.96,
+            "globe_recovery_pct": 6.5
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.H733D",
+        "base_llr": -10.656,
+        "n_contacts": 6,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.A691T",
+          "dist_to_disease_A": 5.64,
+          "epistasis_score": 0.539,
+          "site_llr_gain": 3.0,
+          "site_llr_after": -7.656,
+          "untouched_shock_reduction_pct": -95.56,
+          "globe_recovery_pct": -9.14
+        },
+        "best_savant_serum": {
+          "suppressor": "p.A691T",
+          "dist_to_disease_A": 5.64,
+          "epistasis_score": 0.586,
+          "site_llr_gain": 3.0,
+          "site_llr_after": -7.656,
+          "untouched_shock_reduction_pct": -95.56,
+          "globe_recovery_pct": -9.14
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.A691V",
+          "dist_to_disease_A": 5.64,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 2.109,
+          "site_llr_after": -8.547,
+          "untouched_shock_reduction_pct": -147.53,
+          "globe_recovery_pct": -10.24
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 1.663,
+          "savant_serum": 1.663,
+          "random_ctrl": 0.634
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.A691S",
+            "dist_to_disease_A": 5.64,
+            "epistasis_score": 0.609,
+            "site_llr_gain": 2.625,
+            "site_llr_after": -8.031,
+            "untouched_shock_reduction_pct": -78.77,
+            "globe_recovery_pct": -14.5
+          },
+          {
+            "suppressor": "p.I690L",
+            "dist_to_disease_A": 6.28,
+            "epistasis_score": 0.281,
+            "site_llr_gain": 0.438,
+            "site_llr_after": -10.219,
+            "untouched_shock_reduction_pct": -183.28,
+            "globe_recovery_pct": -23.27
+          },
+          {
+            "suppressor": "p.A691G",
+            "dist_to_disease_A": 5.64,
+            "epistasis_score": 0.5,
+            "site_llr_gain": 2.062,
+            "site_llr_after": -8.594,
+            "untouched_shock_reduction_pct": -145.26,
+            "globe_recovery_pct": -22.2
+          },
+          {
+            "suppressor": "p.I690M",
+            "dist_to_disease_A": 6.28,
+            "epistasis_score": 0.156,
+            "site_llr_gain": 0.188,
+            "site_llr_after": -10.469,
+            "untouched_shock_reduction_pct": -104.07,
+            "globe_recovery_pct": -16.75
+          },
+          {
+            "suppressor": "p.A691T",
+            "dist_to_disease_A": 5.64,
+            "epistasis_score": 0.539,
+            "site_llr_gain": 3.0,
+            "site_llr_after": -7.656,
+            "untouched_shock_reduction_pct": -95.56,
+            "globe_recovery_pct": -9.14
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.C796R",
+        "base_llr": -11.5,
+        "n_contacts": 14,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.A836E",
+          "dist_to_disease_A": 7.38,
+          "epistasis_score": 1.586,
+          "site_llr_gain": 0.453,
+          "site_llr_after": -11.047,
+          "untouched_shock_reduction_pct": -72.78,
+          "globe_recovery_pct": -15.86
+        },
+        "best_savant_serum": {
+          "suppressor": "p.A836E",
+          "dist_to_disease_A": 7.38,
+          "epistasis_score": 1.516,
+          "site_llr_gain": 0.453,
+          "site_llr_after": -11.047,
+          "untouched_shock_reduction_pct": -72.78,
+          "globe_recovery_pct": -15.86
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.S837C",
+          "dist_to_disease_A": 9.16,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.188,
+          "site_llr_after": -11.312,
+          "untouched_shock_reduction_pct": -34.62,
+          "globe_recovery_pct": -10.44
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 0.259,
+          "savant_serum": 0.212,
+          "random_ctrl": -0.25
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.A836E",
+            "dist_to_disease_A": 7.38,
+            "epistasis_score": 1.586,
+            "site_llr_gain": 0.453,
+            "site_llr_after": -11.047,
+            "untouched_shock_reduction_pct": -72.78,
+            "globe_recovery_pct": -15.86
+          },
+          {
+            "suppressor": "p.A836D",
+            "dist_to_disease_A": 7.38,
+            "epistasis_score": 1.5,
+            "site_llr_gain": 0.406,
+            "site_llr_after": -11.094,
+            "untouched_shock_reduction_pct": -73.35,
+            "globe_recovery_pct": -11.37
+          },
+          {
+            "suppressor": "p.R754K",
+            "dist_to_disease_A": 8.89,
+            "epistasis_score": 0.469,
+            "site_llr_gain": -0.031,
+            "site_llr_after": -11.531,
+            "untouched_shock_reduction_pct": -4.76,
+            "globe_recovery_pct": -14.78
+          },
+          {
+            "suppressor": "p.I778V",
+            "dist_to_disease_A": 8.14,
+            "epistasis_score": 0.5,
+            "site_llr_gain": 0.406,
+            "site_llr_after": -11.094,
+            "untouched_shock_reduction_pct": -7.17,
+            "globe_recovery_pct": -2.58
+          },
+          {
+            "suppressor": "p.V775I",
+            "dist_to_disease_A": 8.68,
+            "epistasis_score": 0.344,
+            "site_llr_gain": 0.062,
+            "site_llr_after": -11.438,
+            "untouched_shock_reduction_pct": -3.72,
+            "globe_recovery_pct": -1.56
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.S841F",
+        "base_llr": -7.562,
+        "n_contacts": 15,
+        "best_glasswing_epistasis": {
+          "suppressor": "p.S826K",
+          "dist_to_disease_A": 4.94,
+          "epistasis_score": 0.881,
+          "site_llr_gain": 0.758,
+          "site_llr_after": -6.805,
+          "untouched_shock_reduction_pct": -32.98,
+          "globe_recovery_pct": -5.4
+        },
+        "best_savant_serum": {
+          "suppressor": "p.S826K",
+          "dist_to_disease_A": 4.94,
+          "epistasis_score": 1.049,
+          "site_llr_gain": 0.758,
+          "site_llr_after": -6.805,
+          "untouched_shock_reduction_pct": -32.98,
+          "globe_recovery_pct": -5.4
+        },
+        "best_random_neighbor_ctrl": {
+          "suppressor": "p.A873V",
+          "dist_to_disease_A": 7.89,
+          "epistasis_score": 0.0,
+          "site_llr_gain": 0.031,
+          "site_llr_after": -7.531,
+          "untouched_shock_reduction_pct": -25.58,
+          "globe_recovery_pct": -14.91
+        },
+        "mean_top5_llr_gain": {
+          "glasswing_epistasis": 0.02,
+          "savant_serum": 0.02,
+          "random_ctrl": -0.01
+        },
+        "top5_epistasis": [
+          {
+            "suppressor": "p.A827K",
+            "dist_to_disease_A": 8.32,
+            "epistasis_score": 1.877,
+            "site_llr_gain": -0.141,
+            "site_llr_after": -7.703,
+            "untouched_shock_reduction_pct": -27.48,
+            "globe_recovery_pct": -22.79
+          },
+          {
+            "suppressor": "p.A827R",
+            "dist_to_disease_A": 8.32,
+            "epistasis_score": 1.283,
+            "site_llr_gain": -0.062,
+            "site_llr_after": -7.625,
+            "untouched_shock_reduction_pct": -32.48,
+            "globe_recovery_pct": -19.9
+          },
+          {
+            "suppressor": "p.A827Q",
+            "dist_to_disease_A": 8.32,
+            "epistasis_score": 0.963,
+            "site_llr_gain": -0.203,
+            "site_llr_after": -7.766,
+            "untouched_shock_reduction_pct": -24.65,
+            "globe_recovery_pct": -12.23
+          },
+          {
+            "suppressor": "p.S826K",
+            "dist_to_disease_A": 4.94,
+            "epistasis_score": 0.881,
+            "site_llr_gain": 0.758,
+            "site_llr_after": -6.805,
+            "untouched_shock_reduction_pct": -32.98,
+            "globe_recovery_pct": -5.4
+          },
+          {
+            "suppressor": "p.S826T",
+            "dist_to_disease_A": 4.94,
+            "epistasis_score": 0.609,
+            "site_llr_gain": -0.25,
+            "site_llr_after": -7.812,
+            "untouched_shock_reduction_pct": -24.99,
+            "globe_recovery_pct": -29.74
+          }
+        ]
+      }
+    ]
+  },
+  "exp_s4_v02_conserved_hydra_soloist": {
+    "n_conserved_sites": 30,
+    "sweep": {
+      "BASE_CONSENSUS": {
+        "escaped_of_n": 0,
+        "escape_pct": 0.0,
+        "mean_entropy_nats": 0.536,
+        "base_esm2_3d_globe_drift_A": 0.0,
+        "base_esm2_order_delta": 0.0,
+        "sample_escapes": [],
+        "hydra_backup_ignitions": null
+      },
+      "HYDRA_ANTICOPY_K16": {
+        "escaped_of_n": 0,
+        "escape_pct": 0.0,
+        "mean_entropy_nats": 0.677,
+        "base_esm2_3d_globe_drift_A": 0.0,
+        "base_esm2_order_delta": 0.0,
+        "sample_escapes": [],
+        "hydra_backup_ignitions": null
+      },
+      "RAND_CTRL_K16": {
+        "escaped_of_n": 0,
+        "escape_pct": 0.0,
+        "mean_entropy_nats": 0.653,
+        "base_esm2_3d_globe_drift_A": 0.0,
+        "base_esm2_order_delta": 0.0,
+        "sample_escapes": [],
+        "hydra_backup_ignitions": null
+      },
+      "HYDRA_ANTICOPY_K32": {
+        "escaped_of_n": 1,
+        "escape_pct": 3.3,
+        "mean_entropy_nats": 0.877,
+        "base_esm2_3d_globe_drift_A": 0.209,
+        "base_esm2_order_delta": -0.046,
+        "sample_escapes": [
+          "T593S"
+        ],
+        "hydra_backup_ignitions": {
+          "ignited_gt10pct_count": 101,
+          "top6_ignited_bio_backups": [
+            [
+              "L31.H17",
+              48.1
+            ],
+            [
+              "L13.H7",
+              31.5
+            ],
+            [
+              "L32.H13",
+              28.0
+            ],
+            [
+              "L6.H11",
+              27.1
+            ],
+            [
+              "L5.H17",
+              26.8
+            ],
+            [
+              "L11.H18",
+              26.0
+            ]
+          ]
+        }
+      },
+      "RAND_CTRL_K32": {
+        "escaped_of_n": 1,
+        "escape_pct": 3.3,
+        "mean_entropy_nats": 0.699,
+        "base_esm2_3d_globe_drift_A": 0.23,
+        "base_esm2_order_delta": -0.022,
+        "sample_escapes": [
+          "T593A"
+        ],
+        "hydra_backup_ignitions": null
+      },
+      "HYDRA_ANTICOPY_K48": {
+        "escaped_of_n": 4,
+        "escape_pct": 13.3,
+        "mean_entropy_nats": 0.999,
+        "base_esm2_3d_globe_drift_A": 0.405,
+        "base_esm2_order_delta": -0.7,
+        "sample_escapes": [
+          "Q457L",
+          "T593S",
+          "Y597C",
+          "V60Q"
+        ],
+        "hydra_backup_ignitions": null
+      },
+      "RAND_CTRL_K48": {
+        "escaped_of_n": 4,
+        "escape_pct": 13.3,
+        "mean_entropy_nats": 0.928,
+        "base_esm2_3d_globe_drift_A": 0.315,
+        "base_esm2_order_delta": -0.048,
+        "sample_escapes": [
+          "T449S",
+          "K747R",
+          "Q457I",
+          "T723V"
+        ],
+        "hydra_backup_ignitions": null
+      }
+    }
+  }
+}

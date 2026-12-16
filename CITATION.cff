@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use Project Glasswing, the Lean 4 formal proofs, or the five-paradigm Neural Crystallography datasets in your research, please cite this artifact."
+type: software
+title: "Project Glasswing: Neural Crystallography Across Five Paradigms (25M to 763B)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+authors:
+  - family-names: "Holston"
+    given-names: "Thaddeus"
+    affiliation: "Jellyball LLC d/b/a Jubilee Cert"
+keywords:
+  - "Neural Crystallography"
+  - "Project Glasswing"
+  - "Mechanistic Interpretability"
+  - "Formal Verification"
+  - "Lean 4"
+  - "AI Safety"
+  - "Deceptive Alignment"
+  - "Protein Language Models"
+  - "State-Space Models"
+  - "Next-Concept Modeling"
+abstract: >-
+  Project Glasswing introduces a non-destructive (DelSHA == 0), formally
+  verified framework for Neural Crystallography across five distinct neural
+  paradigms spanning 25M to 763B parameters: causal autoregressive transformers
+  (GPT-2 124M, SmolLM2-135M, Qwen2.5-7B/32B, DeepSeek-R1-Distill-32B, and
+  DeepSeek-V4.1-Flash-1214 763B MoE), bidirectional protein transformers plus
+  all-atom 3D diffusion (ESM-2 650M/3B + Boltz-2 v2.2.1 on human cardiac PKP2),
+  pure 0%-attention state-space models (Falcon-Mamba-7B), 10%-attention hybrids
+  (Granite-4.0-h-micro), and non-autoregressive parallel coarse-to-fine models
+  (Stanford Next-Concept Modeling). Includes 40+ Lean 4 theorems, reproducible
+  CPU/GPU experiment scripts, SHA-256 verified JSON receipts, all-atom Boltz-2
+  mmCIF structures, and standalone interactive visualizers.

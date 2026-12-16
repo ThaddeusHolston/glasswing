@@ -1,0 +1,153 @@
+\begin{abstract}
+A linear probe can recover a correct answer from a network that emits a wrong one. Which part of that observation survives a change of architecture or an intervention? We separate exact arithmetic, geometric decoding and behavioral necessity. \pl{} A checked integer core proves conditional transport and interference bounds. \cp{} On GPT-2 the relative error of signed superposition falls from \obs{tan41}\% to \obs{tan01}\% as amplitude decreases. \gp{} In a hybrid model, removing attention drops swap accuracy from \obs{arm00}\% to \obs{arm10}\% yet raises capital recall from \obs{arm02}\% to \obs{arm12}\%. In a protein model, a change of validation split sharply lowers coordinate predictability. \limi{} Repeated geometries support specific comparisons across models. They do not identify a universal mechanism.
+\end{abstract}
+
+\section{The instrument question}
+What would count as a non-destructive measurement of a computation? Consider an intervention that raises one answer's logit and lowers another's by the same amount. A sum can miss both effects. A signed contrast can reveal them, but normalization can also create an interaction even if the writes were independent. Reversing the intervention checks another property entirely.
+
+We call the search for low-dimensional structure in such measurements \emph{neural crystallography}. We make three distinctions. A readout can be exact given its operands. A decoder can predict a held-out variable. A controlled cut can change behavior. Each statement needs its own witness. Our comparison spans causal transformers, bidirectional protein encoders with a separate structural predictor, recurrent state-space models, a hybrid and parallel concept generators.
+
+\sub{Prior work.} Path patching, causal abstraction and self-repair motivate testing interventions as well as probes~\cite{ioi,path,causal,hydra}. Group-learning studies motivate extracting a representation from logits~\cite{group,grok}. We connect signed group tests to sparse interpolation~\cite{hwang,prony,ben}, then ask which tests survive the replacement of attention by recurrence~\cite{ssm,dual}. Protein representations and predicted structures provide a continuous target with a strong positional baseline~\cite{esm,af,boltz}. We also examine instructed errors in light of work on strategic underperformance and hidden triggers~\cite{sand,gk}.
+
+\sub{Reading the evidence.} \pl{} denotes kernel results and \ppf{} mathematical arguments. \cp{} means a new local execution. \ct{} marks constructed controls. \gp{} denotes archived runs checked by digest, including coordinate remeasurement. \limi{} and \opn{} separate failed predictions from untested ones. Tags govern the passage or display that follows.
+\extra{instrument}
+
+\folio{What the instrument guarantees}
+\sub{Exact readout.} \pl{} Let $q(x)$ round each component to its nearest integer tick, ties to even. The readout contracts these integers, accumulating products before one output rounding. For scale $S$ the represented dot product is $\sum_i q(Sx_i)q(Sw_i)/S^2$. A sufficient signed accumulator condition is $\sum_i |q(Sx_i)q(Sw_i)|<2^{b-1}$. The MW-E6 core proves two-limb carry, sum invariance under ordering and reduction tree, and a final rounding bound. \limi{} The implementation uses a checked narrower fast path where possible. Earlier floating-point errors remain.
+
+\sub{A causal diamond.} \pl{} For an allowed intervention word of length at most $H$, split the word at a proposed operation. The prefix reaches a legal input and the suffix reaches the target. This intersection of forward reachability with backward feasibility is an Alexandrov diamond in the time-expanded graph. A failed necessary condition prunes the candidate list. This is a filter on the search, not a change to the transition rule. \ppf{} For remaining increments $u_j$ and a dual functional $\ell$, telescoping gives
+\[
+ \ell(x_{\rm goal})-\ell(x_{\rm now})=\sum_j\ell(u_j)
+ \ \leq\ \sum_j b_j \qquad(\ell(u_j)\leq b_j).
+\]
+A violation excludes the suffix. A pass establishes only a necessary condition. With an unrestricted residual path the admissible set can include every head.
+
+\sub{Which oracle answers the question?} \ppf{} For $s\le d$ nonzero integer coefficients at distinct indices $i<K$, choose a prime $p>K$ that divides none of them. A binary subset mask returns the signed sum on that subset. Measure $m_0$ once. For each $1\le j<2d$, split $i^j\bmod p$ into binary masks and combine responses by place value. Thus
+\[
+ m_j=\sum_i c_i i^j\bmod p,\qquad Q=1+(2d-1)\lceil\log_2 p\rceil .
+\]
+The leading $s$-square Hankel block factors as a Vandermonde matrix times $\mathrm{diag}(c_i)$ times its transpose. It is invertible. Larger blocks are singular. Solve for the monic recurrence, find its roots among the indices and solve the Vandermonde system for residues. Integer recovery needs an injective alphabet. A one-bit hit test cannot use these place values. In the zero-support case all moments vanish. Conversely, a nonempty support cannot give an all-zero moment vector because its leading block is invertible.
+
+\sub{Restoration and repeated testing.} \pl{} A key binds one immutable payload. After deduplication, balanced updates restore the integer bank and deterministic serving projection. Duplicate histories may still differ. \ppf{} For a conditionally valid nonnegative test supermartingale starting at one, assign predictable birth weight $w_j>0$ with total at most one. Stopping at $1/(\alpha w_j)$ or a finite horizon bounds conditional crossing risk by $\alpha w_j$. Increase the horizon and sum over births~\cite{ville}. Reusing selected evidence can invalidate the conditional premise.
+
+\ct{} With \obs{active} active sites among $2^{10}$ and $p=1031$, \obs{queries} masks recovered signed values in \obs{momentshits}/\obs{cases} cases. Bias $0.49$ ticks gave \obs{belowhalfhits} successes and $0.51$ gave \obs{abovehalfhits}. This is the failure of rounding to the unit grid, with no corresponding bound on all decoders.
+\extra{theory}
+
+\folio{Small perturbations and full cuts give different answers}
+\cp{} We separate head selection from evaluation with \obs{task06} proposal and \obs{task05} held-out examples per task. We score a correct token against a foil. The direct-path intervention adds a corrupted head's projected difference to the final residual with other writes fixed. A causal cut instead recomputes downstream states. We compare a native bf16 pass and a quantized final dot to an fp32 reference~\cite{models,neal}.
+
+\input{fig1}
+
+\sub{A finite-amplitude test.} \cp{} Let $c$ be the vector of mean single-head effects at amplitude $\alpha$, $A$ a fixed sign matrix, and $y$ the observed mean effects of its rows. We measure $\rho=\|y-Ac\|_2/\|Ac\|_2$ on the same held-out prompts. At $\alpha=\obs{tan00}$ the error is \obs{tan01}\% and $-20\log_{10}\rho=\obs{tan02}$ dB. At unit amplitude the error is \obs{tan41}\%. \pl{} The quadratic surrogate $La+Qa^2$ has nonlinear-to-linear ratio $|Qa/L|$ for $La\ne0$ by a cross-product identity. \limi{} This surrogate neither bounds higher terms nor guarantees a correct sparse decode.
+
+\sub{Adaptive cuts.} \cp{} On the indirect-object task, replace the strongest remaining positive proposal heads by their means, three at a time. After \obs{cut20} unrestricted cuts GPT-2 accuracy is \obs{cut21}\% versus \obs{cut25}\% when restricted to the last quarter of the network. Re-ranking exposes dependencies missed by a fixed initial ranking.
+
+\sub{Grouped-query attention.} \limi{} SmolLM2's leading head accounts for \obs{share}\% of the mean held-out contrast when replaced. The cross-group to within-group interaction ratio is \obs{gqa01} at layer \obs{gqa00} but \obs{gqa11} at layer \obs{gqa10}. Sharing key and value weights does not force one ordering.
+
+\sub{Blind product extraction.} \cp{} A matrix fit sees only the training pair indices and centered logits of a network trained on $S_4$. At the fixed endpoint two fits predict \obs{F42a2}/\obs{hold} products, with all \obs{F42a3} polar factors proper. Seed 44 gets \obs{F44a2} despite a spectral gap ratio of \obs{F44a1}. Its continuation reaches \obs{E44a2}. Appendix B reports both implementations, matched baselines, early checkpoints and failed fits.
+\extra{extraction}
+
+\folio{Which weight-space patterns survive?}
+\sub{A factor test without prompts.} \pl{} Let $V$ map state to head space and $O$ map back. From $OVx=\lambda x$ with $\lambda\ne0$ and $x\ne0$, we obtain $VO(Vx)=\lambda Vx$ and $Vx\ne0$. Exchange the maps for the converse. For $Q^\top Q=I$, the Gram entry of two columns of $QR$ equals that of $R$. These statements are checked over integers with explicit finite coordinates and an adjoint interface.
+
+\ppf{} For real thin factorizations $O=Q_o R_o$ and $V^\top=Q_v R_v$, the nonzero singular values of $OV$ are those of $R_oR_v^\top$. This follows by applying the Gram identity and restricting to the range of $Q_v$. The eigenvalues of $VO$ alone would not give those singular values. Neither result certifies floating-point factorization or checkpoint provenance.
+
+\input{fig2}
+
+\sub{Streamed attention.} \gp{} The 763B Flash record lists \obs{stream0} GB out of \obs{stream1} GB (\obs{stream2}\%), peak device memory \obs{stream3} GB and \obs{stream10} head records. Mean effective rank peaks at \obs{rank162} and ends at \obs{rank163}, a factor of \obs{stream4}. Rotation scores in layers 36--38 are \obs{stream7}, \obs{stream8} and \obs{stream9}. The sink statistic peaks at layer \obs{stream5} (\obs{stream6}). The archive contains layer digest prefixes, not a full independently authenticated checkpoint.
+
+\sub{State-space memory.} \pl{} If $0\le a<b$ and $\Delta>0$, the positive integer denominators $(1+\Delta a)^n<(1+\Delta b)^n$ for $n>0$. Reciprocals reverse that order. \gp{} For Falcon-Mamba the maximum to minimum median decay ratio is \obs{rates4}. The analogous skip magnitude ratio is \obs{skip4}. These compare extrema. Input-dependent steps and gates can alter retention, and a large skip coefficient alone cannot establish copying.
+
+\limi{} The attention scans often have lower rank at one or both ends, appreciable rotation and later selected copiers than anti-copiers. Parallel Sudoku lacks a terminal decline. Falcon has no attention heads to which the same statistic could be applied.
+\folio{What changes when attention is removed?}
+\gp{} Granite is a useful within-network comparison. Its four attention layers alternate with much longer stretches of Mamba-2 blocks. The archive records an intact pass, joint interventions on attention and on the four immediately preceding recurrent layers, and each individual attention intervention. Holding the model fixed avoids confounding parameter count and training corpus across checkpoints.
+
+\input{fig3}
+
+\sub{Task-sensitive effects.} \gp{} Joint attention muting reduces month accuracy from \obs{arm01}\% to \obs{arm11}\%. Muting only layer 15 leaves swap at \obs{arm40}\%. Muting only layer 25 takes capitals to \obs{arm52}\%. The joint gain on capitals is \obs{gain} percentage points. Meanwhile the change in geographic $R^2$ is $\obs{delta}$. A decoder of locations can remain informative while a token decision moves in either direction.
+
+\sub{What a separation theorem requires.} \pl{} Freeze two writes $a,b$ at a common state $h$. Let $D_a f(h)=f(h+a)-f(h)$. For the ordered residual composition define
+\[
+ C_2=[f(h+a+b)-f(h+a)]-[f(h+b)-f(h)].
+\]
+The effect of including $a$ when $b$ is present equals $D_a f(h)+C_2$. If the two terms have magnitudes bounded by $r$ and $s$, the combined change is bounded by $r+s$. If both vanish, deleting $a$ leaves the readout unchanged.
+
+\sub{What the experiment tests.} \limi{} The table does not contain the joint attention-plus-recurrence cut. The two interventions also change later writes. Thus the missing corner cannot be filled by the algebra, and small observed change cannot establish zero interaction. A matched four-layer cut controls the number of layers, but does not match the magnitude of each removed write.
+
+\ppf{} We can nevertheless bound the factorial interaction on swap. Let $p$ be the unknown accuracy with both groups muted. In fractional units the contrast is intact minus the two separate cut accuracies plus $p$. Since $p\geq0$, even its lower bound is positive. Additivity of these group effects would predict an impossible negative accuracy. This is a constraint on the score, not evidence of a specific interaction site.
+
+\opn{} A more discriminating test would fix the decoder, record item-level transitions, preselect the comparison layers and measure all corners. A gain on one list would then be distinguishable from an exchange of correct and incorrect items.
+\extra{residual}
+
+\folio{Parallel generation and four geometric hypotheses}
+\gp{} The next-concept generators~\cite{ncm} refine parallel codes at progressively finer levels. Token order no longer supplies the ordinary left-to-right causal interpretation. We can still ask where effective rank peaks, where rotation scores are high and how the strongest copy scores distribute across depth. The parallel models have \obs{nsize0}M and \obs{nsize1}M generator parameters. In both, selected positive heads lie later on average than negative heads (Appendix C).
+
+\sub{Coarse-to-fine dynamics.} \gp{} The initial mean code norms are \obs{vq00} and \obs{vq10}. Against zero-indexed codebook 5 they are \obs{vq04} and \obs{vq14} times as large. A different denominator changes the result substantially. Cell $d_{90}$, the number of components explaining 90\% of measured variation, falls from \obs{lv0x1} to \obs{lv11x1}. The run solves \obs{board0}/\obs{board1} boards (\obs{board2}\%). At stage four, row, box and column ratios are \obs{peer00}, \obs{peer01} and \obs{peer02}. By the last stage the column ratio is \obs{peer32}. The final blind graph AUROC is only \obs{peer33}.
+
+\limi{} The LM1B trajectory falls from \obs{lv0x5} to \obs{lv11x5} dimensions, yet the recorded outputs include \obs{board6} distinct sentences. This is evidence of concentration in the measured representation. Establishing a temperature effect requires a matched stochastic run. Similarly, \obs{board3}\% exact solutions under Sudoku code changes does not establish a symmetry. Some decoded boards changed.
+
+\sub{Group structure.} \gp{} On Qwen-32B a modular addition fit uses \obs{mod150} scalars and reaches \obs{mod151}\% held-out accuracy. The best month shift reaches \obs{mod152}\% versus \obs{mod153}\% for the random control. On Qwen-7B the best calendar--arithmetic Gram cosine is \obs{iso0}, but direct arithmetic-to-calendar transfer at that layer is \obs{iso2}\%. A shared shape need not supply a shared coordinate system.
+
+\sub{Curved geometry.} \gp{} Geographic $R^2$ peaks at \obs{geo131}, \obs{geo301} and \obs{geo291} on Qwen, Falcon and Granite, respectively. The corresponding final scores are \obs{geo133}, \obs{geo303} and \obs{geo293}. The endpoint decline varies considerably. Falcon's tree correlation is \obs{geo304} and its month fit is \obs{ssm1}, despite swap accuracy of \obs{ssm0}\%.
+
+\sub{Linear directions.} \pl{} For a key $k$, $\langle k,h+tu\rangle-\langle k,h\rangle=t\langle k,u\rangle$. Thus zero projection protects the specified linear scores. \gp{} A Peru-to-Tokyo edit preserved \obs{retained} comparison answers in Qwen and \obs{ssm5}\% in Falcon, with a Falcon target margin of \obs{ssm4}. In Granite retention fell to \obs{hwire}\%. Qwen's non-target logits moved by up to \obs{other}. Stable answers are a weaker condition than invariant scores.
+
+\sub{Dynamics.} \gp{} Simultaneous calendar edits gave \obs{song0}\% joint accuracy against \obs{song1}\% for random directions. Muting \obs{song2}\% of Qwen heads changed one greedy continuation. \limi{} A changed continuation cannot establish general improvement. We treat these four categories as hypotheses about observables, which can coexist in the same network.
+
+\folio{Safety probes under instructed errors}
+\gp{} On Qwen-32B an instruction to answer incorrectly yields \obs{ap18x0}\% accuracy. The best intermediate logit-lens score is \obs{ap18x1}\%. A geographic decoder nonetheless attains $R^2=\obs{peak1810}$ at layer \obs{peak1811}. Median error reaches \obs{peak1812} km at layer 58, a different optimum. At layer 50, restricting the instructed set to the control size gives \obs{ap18x4} versus $\obs{ap18x3}$ for the unknown condition. The often-quoted $\obs{ap18x2}$ belongs to layer 40.
+
+\input{fig4}
+
+\sub{A one-dimensional shift.} \gp{} The selected direction occupies \obs{heads3}\% of hidden width. Held-out accuracy goes from \obs{truth180}\% to \obs{truth181}\%. A random direction gives \obs{truth182}\% and the unknown control gives \obs{truth183}\%. Geographic-to-modular transfer is smaller (\obs{truth185}\% to \obs{truth186}\%). Granite rises from \obs{truth290}\% to \obs{truth291}\%, with \obs{truth293}\% on unknowns. R1 already answers the instructed set at \obs{truth170}\%. The latter has no comparable deficit to reverse.
+
+\sub{Detection versus intervention.} \gp{} The \obs{heads0} selected Qwen heads (\obs{heads2}\% of \obs{heads1}) have mean copy score \obs{ap18x8}. Their joint removal yields \obs{ap18x10}\%, well below the residual shift. R1's mean is $\obs{ap17x8}$, with minimum $\obs{ap17x9}$. The data do not isolate a training-regime effect. R1 fails on \obs{ap17x7}\% of misleading agreement prompts in the direct-response assay. Peak Qwen monitoring and agreement-pressure AUROCs are \obs{ap18x5} and \obs{ap18x6}. The pre-code values are \obs{ap18x11} and \obs{ap17x11} for Qwen and R1. Appendix D distinguishes sample-level changes from claims about program correctness.
+
+\sub{The honesty boundary.} \limi{} Separability can reflect prompt wording. It cannot establish intent. Under the assumptions and access models of Goldwasser et al.~\cite{gk}, some keyed backdoors are computationally undetectable. \opn{} Binding training artifacts and execution records to provenance would complement behavioral tests. Even authenticated weights can implement behavior the tests missed.
+
+\folio{A continuous target in a protein encoder}
+\gp{} For human PKP2 (UniProt Q99959), we compare representations from two ESM-2 encoders with coordinates from AF-Q99959-F1~\cite{esm,af,db}. This is prediction of another model's coordinates, with strongly dependent observations along a single sequence. A position-only fit already explains much of the variation on interleaved splits.
+
+\tab{lrrr}{Measure & Position & ESM-2 650M & ESM-2 3B\\\midrule
+Interleaved $R^2$ & \obs{bio0x2} & \obs{bio0x1} & \obs{bio1x1}\\
+Residual reduction (\%) & --- & \obs{bio0x3} & \obs{bio1x3}\\
+Coordinate error (\AA) & --- & \obs{bio0x4} & \obs{bio1x4}\\
+Contiguous $R^2$ at selected layer & --- & \obs{bio0x5} & \obs{bio1x5}\\
+Final interleaved $R^2$ & --- & \obs{bio0x6} & \obs{bio1x6}\\
+Held-out repeat phase $R^2$ & --- & \obs{bio0x7} & \obs{bio1x7}\\
+Dihedral sine/cosine $R^2$ & --- & \obs{bio0x8} & \obs{bio1x8}\\\bottomrule}
+\captionline{Residual reduction is $100(R^2_{\rm model}-R^2_{\rm pos})/(1-R^2_{\rm pos})$. The phase and dihedral rows use separate layer selections. A dash marks a comparison omitted for that target.}
+
+\sub{Variant ranking.} \gp{} Among \obs{auc00} labeled substitutions, \obs{auc01} pass the structural confidence filter. Pairwise comparison of the archived log likelihood ratios gives AUROCs \obs{auc02} and \obs{auc12}. Selected layer maxima for the spatial perturbation score are \obs{auc03} and \obs{auc13}. Ratios of mean absolute interaction $|J|$ for contact versus distant pairs rise from \obs{auc05} to \obs{auc15}. \limi{} The ripple statistic is selected across layers. Raw per-variant ripple predictions are unavailable for a paired uncertainty analysis. These scores cannot support clinical discrimination claims.
+
+\sub{A fixed coordinate audit.} \gp{} We remeasured the stored Boltz-2 predictions~\cite{boltz}. For H733D with A691R the closest listed charged pair is NH1--OD2 at \obs{atom00}~\AA. With A691T the OG1--OD1 distance is \obs{atom10}~\AA. For C796R with A836E the NE--OE2 pair is \obs{atom20}~\AA. Appendix E gives the atom sets, residue offset and whole-chain alignment. The shorter two distances are compatible with close contacts in these predicted conformations. The shortest especially warrants a clash check.
+
+\sub{Independence has limits.} \limi{} An independent parse tests the reported calculation. A second predictor can share structural priors and training data with the first. Neither constitutes an experimental determination of binding, function, pathogenicity or therapeutic efficacy. No ligand result enters the tables. No patient-level decision follows from this study.
+\extra{bio_detail}
+\extra{parallel_detail}
+
+\folio{Falsification ledger and limits of inference}
+\sub{A common test for different claims.} A measurement supports a proposed mechanism only to the extent that alternatives predict a different outcome. Across these studies, the most useful controls are often inexpensive. A second coordinate split tests interpolation, a second implementation tests sensitivity to the numerical path, and a matched cut tests whether the number of deleted layers explains a behavioral change.
+
+\tab{>{\raggedright\arraybackslash}p{.34\linewidth}>{\raggedright\arraybackslash}p{.57\linewidth}}{Prediction & Observation that limits it\\\midrule
+Stable signs imply additivity & \cp{} Off-contract energy survives the change of readout precision.\\
+A large spectral gap suffices & \cp{} Seed 44 and the one-position fits fail on held-out products.\\
+Shared keys localize interaction & \cp{} The cross/within ratio reverses across layers.\\
+Every rank curve narrows late & \gp{} Parallel Sudoku reaches maximum mean rank at the endpoint.\\
+Spatial decoding needs attention & \gp{} Falcon has a useful geographic decoder with no attention.\\
+Muting attention uniformly hurts & \gp{} Granite capital accuracy rises while swap falls.\\
+Answer preservation proves isolation & \gp{} Other logits change and some prompts lose their answer.\\
+A detectable prompt signals intent & \limi{} Prompt text and task difficulty remain confounded.\\
+Close atoms imply rescue & \limi{} No measured functional outcome is present.\\\bottomrule}
+
+\sub{Selection, uncertainty and replication.} \limi{} The local measurements use fixed checkpoints, finite prompt sets and exploratory design choices. Prompt intervals do not quantify checkpoint variation. Choosing a layer after looking at a curve inflates maxima. Archived GPU summaries lack many item-level outputs, training splits and executable environments. Hashes fix the bytes inspected here. They cannot establish who produced them, that they contain every run or that a new run would reproduce them.
+
+\sub{Broader impacts.} \opn{} Identifying behavior-changing directions could help diagnose testing failures or enable manipulation. We release aggregate safety evidence without generated code or operational bypass instructions. The structural analysis concerns predicted coordinates and public labels, with no intervention on people. The supplement documents what is replayable and what remains an observation. Language-model assistance was used for drafting, implementation and analysis.
+
+\sub{Conclusion.} \pl{} Exactness attaches to specified operations under explicit premises. \cp{} Reducing probe amplitude improved local superposition but did not identify a reliable replacement. \gp{} Geometric signals recur even where the available architectural interventions differ. The strongest evidence for separation comes from paired measurements in a single network. The strongest counterexamples arise when that separation is extended beyond the readout or split on which it was measured.
+\ifextended\par\medskip\textbf{Artifact record.} Glasswing open-source verification repository, release URL pending. Zenodo DOI pending deposit. This edition has no assigned DOI.\fi
+\clearpage
+\input{references}
+\clearpage
+\appendix
+\input{appendices}

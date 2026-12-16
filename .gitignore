@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Lean 4
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Model weights & caches (never commit checkpoints)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+hf_cache/
+boltz_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

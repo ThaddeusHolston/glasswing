@@ -1,0 +1,6 @@
+Model & Codebase: Stanford HazyResearch / Together AI — Next-Concept Modeling (NCM, arXiv:2610.14162)
+Code License: MIT License (https://github.com/HazyResearch/ncm)
+Checkpoints: https://huggingface.co/hazyresearch/ncm-checkpoints (sudoku/hard, lm1b/small)
+Datasets: https://huggingface.co/datasets/hazyresearch/ncm-datasets (sudoku/hard)
+Purpose: 4th-Paradigm Non-Autoregressive Parallel Coarse-to-Fine Neural Crystallography (DelSHA == 0)
+Timestamp: 2026-12-16T13:37:00-05:00

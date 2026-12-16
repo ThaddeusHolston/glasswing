@@ -1,0 +1,542 @@
+{
+  "engine": "Jubilee Savant Bio v0.1 \u2014 Deterministic Bio-Piano on ESM-2 & Human Cardiac PKP2 (Q99959)",
+  "model": "facebook/esm2_t33_650M_UR50D",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "params": 651043254,
+  "delsha_zero": true,
+  "sha256_prefix": "8996592b2d05596c2fcbbdec",
+  "peak_vram_gb": 3.84,
+  "elapsed_seconds": 13.96,
+  "exp1_molecular_truth_serum_pkp2_arvc": {
+    "shock_layer": 16,
+    "mean_best_suppressor_ddG_rescue": 0.642,
+    "mean_random_3d_contact_ctrl_ddG": 0.454,
+    "mutations": [
+      {
+        "arvc_mutation": "p.L611R",
+        "base_llr": -11.812,
+        "base_contact_shock": 8.554,
+        "drug_pocket_top3_residues": [
+          "L586(7.8A,sh=14.73)",
+          "I583(7.5A,sh=9.95)",
+          "V587(8.3A,sh=9.39)"
+        ],
+        "drug_pocket_xyz_A": [
+          -6.12,
+          -7.59,
+          -11.71
+        ],
+        "top3_savant_suppressors": [
+          {
+            "site_1based": 583,
+            "site_0": 582,
+            "wt": "I",
+            "sup_aa": "V",
+            "sup_name": "I583V",
+            "dist_A": 7.49,
+            "savant_score": -0.865,
+            "epistatic_surge": -0.15,
+            "savant_logp": -0.641,
+            "ddG_epistatic_rescue": 0.148,
+            "shockwave_damping_pct": -12.49,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 587,
+            "site_0": 586,
+            "wt": "V",
+            "sup_aa": "I",
+            "sup_name": "V587I",
+            "dist_A": 8.32,
+            "savant_score": -3.709,
+            "epistatic_surge": 0.061,
+            "savant_logp": -3.8,
+            "ddG_epistatic_rescue": 0.062,
+            "shockwave_damping_pct": -7.87,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 701,
+            "site_0": 700,
+            "wt": "A",
+            "sup_aa": "G",
+            "sup_name": "A701G",
+            "dist_A": 8.44,
+            "savant_score": -5.121,
+            "epistatic_surge": -0.031,
+            "savant_logp": -5.074,
+            "ddG_epistatic_rescue": 0.047,
+            "shockwave_damping_pct": -54.02,
+            "mechanism": "ALLOSTERIC PACKING"
+          }
+        ],
+        "best_suppressor": {
+          "site_1based": 583,
+          "site_0": 582,
+          "wt": "I",
+          "sup_aa": "V",
+          "sup_name": "I583V",
+          "dist_A": 7.49,
+          "savant_score": -0.865,
+          "epistatic_surge": -0.15,
+          "savant_logp": -0.641,
+          "ddG_epistatic_rescue": 0.148,
+          "shockwave_damping_pct": -12.49,
+          "mechanism": "ALLOSTERIC PACKING"
+        },
+        "random_contact_ctrl_mean_ddG": 0.263,
+        "random_contact_ctrl_mean_damping_pct": -71.25
+      },
+      {
+        "arvc_mutation": "p.C796R",
+        "base_llr": -11.5,
+        "base_contact_shock": 13.358,
+        "drug_pocket_top3_residues": [
+          "A840(5.5A,sh=26.89)",
+          "I822(7.9A,sh=11.79)",
+          "A836(7.4A,sh=11.77)"
+        ],
+        "drug_pocket_xyz_A": [
+          -17.76,
+          8.59,
+          22.28
+        ],
+        "top3_savant_suppressors": [
+          {
+            "site_1based": 778,
+            "site_0": 777,
+            "wt": "I",
+            "sup_aa": "V",
+            "sup_name": "I778V",
+            "dist_A": 8.14,
+            "savant_score": -1.114,
+            "epistatic_surge": 0.695,
+            "savant_logp": -2.157,
+            "ddG_epistatic_rescue": 0.406,
+            "shockwave_damping_pct": -1.57,
+            "mechanism": "STERIC-CAVITY RELIEF!"
+          },
+          {
+            "site_1based": 822,
+            "site_0": 821,
+            "wt": "I",
+            "sup_aa": "L",
+            "sup_name": "I822L",
+            "dist_A": 7.86,
+            "savant_score": -1.63,
+            "epistatic_surge": -0.078,
+            "savant_logp": -1.513,
+            "ddG_epistatic_rescue": -0.5,
+            "shockwave_damping_pct": -4.91,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 836,
+            "site_0": 835,
+            "wt": "A",
+            "sup_aa": "V",
+            "sup_name": "A836V",
+            "dist_A": 7.38,
+            "savant_score": -1.64,
+            "epistatic_surge": 0.158,
+            "savant_logp": -1.877,
+            "ddG_epistatic_rescue": 0.219,
+            "shockwave_damping_pct": -51.16,
+            "mechanism": "ALLOSTERIC PACKING"
+          }
+        ],
+        "best_suppressor": {
+          "site_1based": 778,
+          "site_0": 777,
+          "wt": "I",
+          "sup_aa": "V",
+          "sup_name": "I778V",
+          "dist_A": 8.14,
+          "savant_score": -1.114,
+          "epistatic_surge": 0.695,
+          "savant_logp": -2.157,
+          "ddG_epistatic_rescue": 0.406,
+          "shockwave_damping_pct": -1.57,
+          "mechanism": "STERIC-CAVITY RELIEF!"
+        },
+        "random_contact_ctrl_mean_ddG": 0.273,
+        "random_contact_ctrl_mean_damping_pct": -68.41
+      },
+      {
+        "arvc_mutation": "p.H733D",
+        "base_llr": -10.656,
+        "base_contact_shock": 4.675,
+        "drug_pocket_top3_residues": [
+          "A691(5.6A,sh=5.17)",
+          "L687(6.7A,sh=5.13)",
+          "I690(6.3A,sh=4.67)"
+        ],
+        "drug_pocket_xyz_A": [
+          -6.07,
+          -11.21,
+          5.34
+        ],
+        "top3_savant_suppressors": [
+          {
+            "site_1based": 690,
+            "site_0": 689,
+            "wt": "I",
+            "sup_aa": "L",
+            "sup_name": "I690L",
+            "dist_A": 6.28,
+            "savant_score": -1.221,
+            "epistatic_surge": 0.212,
+            "savant_logp": -1.54,
+            "ddG_epistatic_rescue": 0.438,
+            "shockwave_damping_pct": -245.07,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 691,
+            "site_0": 690,
+            "wt": "A",
+            "sup_aa": "S",
+            "sup_name": "A691S",
+            "dist_A": 5.64,
+            "savant_score": -2.779,
+            "epistatic_surge": 0.589,
+            "savant_logp": -3.662,
+            "ddG_epistatic_rescue": 2.625,
+            "shockwave_damping_pct": -111.7,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 688,
+            "site_0": 687,
+            "wt": "S",
+            "sup_aa": "A",
+            "sup_name": "S688A",
+            "dist_A": 8.42,
+            "savant_score": -4.966,
+            "epistatic_surge": 0.124,
+            "savant_logp": -5.152,
+            "ddG_epistatic_rescue": 0.125,
+            "shockwave_damping_pct": -84.82,
+            "mechanism": "ALLOSTERIC PACKING"
+          }
+        ],
+        "best_suppressor": {
+          "site_1based": 691,
+          "site_0": 690,
+          "wt": "A",
+          "sup_aa": "S",
+          "sup_name": "A691S",
+          "dist_A": 5.64,
+          "savant_score": -2.779,
+          "epistatic_surge": 0.589,
+          "savant_logp": -3.662,
+          "ddG_epistatic_rescue": 2.625,
+          "shockwave_damping_pct": -111.7,
+          "mechanism": "ALLOSTERIC PACKING"
+        },
+        "random_contact_ctrl_mean_ddG": 1.526,
+        "random_contact_ctrl_mean_damping_pct": -387.81
+      },
+      {
+        "arvc_mutation": "p.S615F",
+        "base_llr": -10.078,
+        "base_contact_shock": 9.026,
+        "drug_pocket_top3_residues": [
+          "L706(8.1A,sh=11.2)",
+          "L677(6.3A,sh=9.66)",
+          "W678(8.0A,sh=8.76)"
+        ],
+        "drug_pocket_xyz_A": [
+          -14.74,
+          -5.69,
+          -4.22
+        ],
+        "top3_savant_suppressors": [
+          {
+            "site_1based": 709,
+            "site_0": 708,
+            "wt": "L",
+            "sup_aa": "I",
+            "sup_name": "L709I",
+            "dist_A": 5.94,
+            "savant_score": -2.992,
+            "epistatic_surge": 0.18,
+            "savant_logp": -3.262,
+            "ddG_epistatic_rescue": -0.133,
+            "shockwave_damping_pct": -85.6,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 678,
+            "site_0": 677,
+            "wt": "W",
+            "sup_aa": "Y",
+            "sup_name": "W678Y",
+            "dist_A": 7.99,
+            "savant_score": -3.114,
+            "epistatic_surge": 0.523,
+            "savant_logp": -3.899,
+            "ddG_epistatic_rescue": 0.0,
+            "shockwave_damping_pct": -62.06,
+            "mechanism": "STERIC-CAVITY RELIEF!"
+          },
+          {
+            "site_1based": 706,
+            "site_0": 705,
+            "wt": "L",
+            "sup_aa": "M",
+            "sup_name": "L706M",
+            "dist_A": 8.15,
+            "savant_score": -4.89,
+            "epistatic_surge": -0.001,
+            "savant_logp": -4.888,
+            "ddG_epistatic_rescue": -0.078,
+            "shockwave_damping_pct": -36.23,
+            "mechanism": "ALLOSTERIC PACKING"
+          }
+        ],
+        "best_suppressor": {
+          "site_1based": 678,
+          "site_0": 677,
+          "wt": "W",
+          "sup_aa": "Y",
+          "sup_name": "W678Y",
+          "dist_A": 7.99,
+          "savant_score": -3.114,
+          "epistatic_surge": 0.523,
+          "savant_logp": -3.899,
+          "ddG_epistatic_rescue": 0.0,
+          "shockwave_damping_pct": -62.06,
+          "mechanism": "STERIC-CAVITY RELIEF!"
+        },
+        "random_contact_ctrl_mean_ddG": 0.081,
+        "random_contact_ctrl_mean_damping_pct": -138.96
+      },
+      {
+        "arvc_mutation": "p.S841F",
+        "base_llr": -7.562,
+        "base_contact_shock": 11.705,
+        "drug_pocket_top3_residues": [
+          "Y876(7.2A,sh=14.26)",
+          "A875(6.0A,sh=13.04)",
+          "T872(4.5A,sh=12.02)"
+        ],
+        "drug_pocket_xyz_A": [
+          -26.96,
+          13.47,
+          20.87
+        ],
+        "top3_savant_suppressors": [
+          {
+            "site_1based": 871,
+            "site_0": 870,
+            "wt": "R",
+            "sup_aa": "K",
+            "sup_name": "R871K",
+            "dist_A": 6.82,
+            "savant_score": -1.438,
+            "epistatic_surge": 0.449,
+            "savant_logp": -2.112,
+            "ddG_epistatic_rescue": 0.031,
+            "shockwave_damping_pct": -8.12,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 826,
+            "site_0": 825,
+            "wt": "S",
+            "sup_aa": "T",
+            "sup_name": "S826T",
+            "dist_A": 4.94,
+            "savant_score": -1.474,
+            "epistatic_surge": 0.452,
+            "savant_logp": -2.152,
+            "ddG_epistatic_rescue": -0.25,
+            "shockwave_damping_pct": -18.9,
+            "mechanism": "ALLOSTERIC PACKING"
+          },
+          {
+            "site_1based": 876,
+            "site_0": 875,
+            "wt": "Y",
+            "sup_aa": "F",
+            "sup_name": "Y876F",
+            "dist_A": 7.17,
+            "savant_score": -4.44,
+            "epistatic_surge": -0.155,
+            "savant_logp": -4.208,
+            "ddG_epistatic_rescue": 0.031,
+            "shockwave_damping_pct": -19.42,
+            "mechanism": "ALLOSTERIC PACKING"
+          }
+        ],
+        "best_suppressor": {
+          "site_1based": 871,
+          "site_0": 870,
+          "wt": "R",
+          "sup_aa": "K",
+          "sup_name": "R871K",
+          "dist_A": 6.82,
+          "savant_score": -1.438,
+          "epistatic_surge": 0.449,
+          "savant_logp": -2.112,
+          "ddG_epistatic_rescue": 0.031,
+          "shockwave_damping_pct": -8.12,
+          "mechanism": "ALLOSTERIC PACKING"
+        },
+        "random_contact_ctrl_mean_ddG": 0.125,
+        "random_contact_ctrl_mean_damping_pct": -37.84
+      }
+    ]
+  },
+  "exp2_so2_arm_clock_gear_turning": {
+    "gear_layer": 18,
+    "read_layer": 28,
+    "train_repeats": "ARM 1..6",
+    "unseen_repeats": "ARM 7..8 (85 residues)",
+    "torus_6d_r2_train": 0.2835,
+    "baseline_unseen_phase_err_deg": 10.86,
+    "turns": [
+      {
+        "shift_deg": 45.0,
+        "observed_mean_shift_deg": 32.3,
+        "err_to_target_deg": 10.02,
+        "err_to_orig_deg": 39.95,
+        "closer_to_target_pct": 89.4,
+        "aa_profile_cos_shift_toward_target": 0.0453,
+        "random_6d_ctrl_obs_shift_deg": -0.1,
+        "random_6d_ctrl_closer_pct": 16.5,
+        "random_6d_ctrl_err_to_target_deg": 37.49
+      },
+      {
+        "shift_deg": 90.0,
+        "observed_mean_shift_deg": 75.2,
+        "err_to_target_deg": 12.12,
+        "err_to_orig_deg": 82.79,
+        "closer_to_target_pct": 97.6,
+        "aa_profile_cos_shift_toward_target": 0.1007,
+        "random_6d_ctrl_obs_shift_deg": -0.2,
+        "random_6d_ctrl_closer_pct": 1.2,
+        "random_6d_ctrl_err_to_target_deg": 82.63
+      },
+      {
+        "shift_deg": 180.0,
+        "observed_mean_shift_deg": 162.3,
+        "err_to_target_deg": 19.45,
+        "err_to_orig_deg": 160.55,
+        "closer_to_target_pct": 96.5,
+        "aa_profile_cos_shift_toward_target": 0.0583,
+        "random_6d_ctrl_obs_shift_deg": -0.2,
+        "random_6d_ctrl_closer_pct": 0.0,
+        "random_6d_ctrl_err_to_target_deg": 168.98
+      },
+      {
+        "shift_deg": -90.0,
+        "observed_mean_shift_deg": -90.2,
+        "err_to_target_deg": 17.54,
+        "err_to_orig_deg": 81.8,
+        "closer_to_target_pct": 91.8,
+        "aa_profile_cos_shift_toward_target": 0.1098,
+        "random_6d_ctrl_obs_shift_deg": -0.3,
+        "random_6d_ctrl_closer_pct": 0.0,
+        "random_6d_ctrl_err_to_target_deg": 97.31
+      }
+    ]
+  },
+  "exp3_protein_hydra_soloist": {
+    "n_muted_anticopy_heads": 7,
+    "muted_pct": 1.06,
+    "top_muted_heads": [
+      {
+        "head": "L30.H6",
+        "wov_copy": -1.0
+      },
+      {
+        "head": "L9.H4",
+        "wov_copy": -0.9999
+      },
+      {
+        "head": "L12.H7",
+        "wov_copy": -0.9998
+      },
+      {
+        "head": "L8.H2",
+        "wov_copy": -0.9997
+      },
+      {
+        "head": "L13.H3",
+        "wov_copy": -0.9997
+      },
+      {
+        "head": "L11.H1",
+        "wov_copy": -0.9996
+      },
+      {
+        "head": "L17.H16",
+        "wov_copy": -0.9996
+      }
+    ],
+    "hydra_vs_baseline_distinct_positions": 6,
+    "scores_unmodified_esm2": {
+      "wt": {
+        "mutations_of_24": 0,
+        "novelty_pct": 0.0,
+        "unmodified_order_score": 0.976,
+        "unmodified_fold_rep_cos": 1.0,
+        "unmodified_mean_logp": -0.136
+      },
+      "baseline_autopilot": {
+        "mutations_of_24": 10,
+        "novelty_pct": 41.7,
+        "unmodified_order_score": 0.9857,
+        "unmodified_fold_rep_cos": 0.995,
+        "unmodified_mean_logp": -0.072
+      },
+      "hydra_soloist": {
+        "mutations_of_24": 11,
+        "novelty_pct": 45.8,
+        "unmodified_order_score": 0.9896,
+        "unmodified_fold_rep_cos": 0.994,
+        "unmodified_mean_logp": -0.102
+      },
+      "random_1pct_heads": {
+        "mutations_of_24": 12,
+        "novelty_pct": 50.0,
+        "unmodified_order_score": 0.9883,
+        "unmodified_fold_rep_cos": 0.9939,
+        "unmodified_mean_logp": -0.091
+      },
+      "matched_random_mutations": {
+        "mutations_of_24": 11,
+        "novelty_pct": 45.8,
+        "unmodified_order_score": 0.9398,
+        "unmodified_fold_rep_cos": 0.9865,
+        "unmodified_mean_logp": -1.159
+      }
+    }
+  },
+  "exp4_bio_polyphonic_chord": {
+    "poly_layer": 16,
+    "axis_cos_sol_vs_ord": -0.2603,
+    "base": {
+      "expected_hydropathy_KD": -0.6033,
+      "downstream_order_score": 0.9086
+    },
+    "chord1_solubility_only": {
+      "expected_hydropathy_KD": -0.7454,
+      "downstream_order_score": 0.7555
+    },
+    "chord2_order_only": {
+      "expected_hydropathy_KD": -0.3957,
+      "downstream_order_score": 1.4731
+    },
+    "chord3_polyphonic_both": {
+      "expected_hydropathy_KD": -0.4835,
+      "downstream_order_score": 1.3288
+    },
+    "ctrl_random_2d": {
+      "expected_hydropathy_KD": -0.5776,
+      "downstream_order_score": 0.8461
+    }
+  }
+}

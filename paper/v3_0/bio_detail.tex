@@ -1,0 +1,12 @@
+\subsection*{Bio-Glasswing and model-to-model validation}
+\gp{} The PKP2 analysis has three targets with different denominators. The coordinate task predicts a point for each retained residue. The phase task compares positions within repeated structural units. The variant task ranks a limited set of annotated substitutions. A high score on one supplies no direct observation for another.
+
+\input{fig5}
+
+\sub{A positional alternative.} Interleaving training and test positions leaves neighboring residues close to the held-out sites. In a smooth chain a position-only regressor can therefore predict coordinates well. Withholding a contiguous interval asks for more extensive interpolation or extrapolation. At the large encoder's selected layer the change from \obs{bio1x1} to \obs{bio1x5} gives a direct indication of this dependence.
+
+\sub{A change of denominator.} \gp{} The larger model improves the interleaved score over position by a small absolute amount relative to the full unit scale. Expressed as a fraction of the remaining squared error the gain is \obs{bio1x3}\%. Both comparisons describe the same predictions. Neither should be read as an improvement of that size in the underlying structural model.
+
+\sub{Local and global geometry.} For the combined surface prediction, fitting the full chain gives \obs{fold44}~\AA{} while the archived core value is \obs{fold45}~\AA. The two measures describe different residue sets. The broader chain can move around a comparatively stable central region. Predicted confidence within a window does not estimate the uncertainty in a particular side-chain distance.
+
+\limi{} The two short contacts and longer contrast pass a coordinate-level check only. The molecular models were not independently replicated from their generation settings. No unarchived console observation is used. In particular there is no verified ligand effect, wet-lab rescue or clinical recommendation.

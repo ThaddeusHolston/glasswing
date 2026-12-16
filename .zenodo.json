@@ -1,0 +1,28 @@
+{
+  "title": "Project Glasswing: Neural Crystallography Across Five Paradigms (25M to 763B)",
+  "upload_type": "software",
+  "description": "Non-destructive (DelSHA == 0) mechanistic interpretability, formal Lean 4 verification, five-paradigm Neural Crystallography receipts (Causal Transformers 124M-763B, ESM-2 + Boltz-2 3D cardiac PKP2 physics, 0%-Attention Falcon-Mamba-7B, 10%-Attention Granite-4 Hybrid causal 2-organ ablation, and Stanford NCM), Apollo Safety MRI benchmarks, and standalone interactive visualizers.",
+  "creators": [
+    {
+      "name": "Holston, Thaddeus",
+      "affiliation": "Jellyball LLC d/b/a Jubilee Cert"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "Neural Crystallography",
+    "Project Glasswing",
+    "Mechanistic Interpretability",
+    "Lean 4 Formal Verification",
+    "AI Safety MRI",
+    "Deceptive Alignment",
+    "Protein Folding",
+    "ESM-2",
+    "Boltz-2",
+    "State-Space Models",
+    "Mamba",
+    "Next-Concept Modeling"
+  ],
+  "notes": "Code is MIT licensed; paper text, figures, verified JSON receipts, and Boltz-2 mmCIF outputs are dual-annotated under CC-BY-4.0 (see LICENSE-DATA-PAPER). Computational biological findings on PKP2 are research hypotheses requiring wet-lab validation and are not clinical advice."
+}

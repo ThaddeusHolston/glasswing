@@ -1,0 +1,25 @@
+\plate
+\titleat{0}{4.37}{a\quad Geographic prediction, $R^2$}
+\titleat{7.03}{4.37}{b\quad Held-out accuracy (\%)}
+\keyat{.02}{3.86}{teal}{honest}\keyat{1.92}{3.86}{rust}{instructed}\keyat{4.29}{3.86}{navy}{unknown}
+\begin{scope}[shift={(.77,1.83)},x=.086cm,y=1.53cm]
+\foreach \t in {-.5,0,.5,1}{\draw[rulec] (10,\t)--(63,\t);\node[left] at (10,\t){\t};}
+\foreach \x in {10,20,32,40,50,58,63}{\node[below] at (\x,-.8){\x};}
+\plotdata{teal}{safeplot180}\plotdata{rust}{safeplot181}\plotdata{navy,dashed}{safeplot183}
+\end{scope}
+\node at (3.86,.05){layer};
+\begin{scope}[shift={(9.34,.68)},x=.032cm]
+\node[left] at (0,2.79){base};
+\draw[rust,line width=5pt] (0,2.79)--(\obs{truth180},2.79) node[right=2pt]{\obs{truth180}};
+
+\node[left] at (0,1.86){shift};
+\draw[teal,line width=5pt] (0,1.86)--(\obs{truth181},1.86) node[right=2pt]{\obs{truth181}};
+
+\node[left] at (0,0.93){random};
+\draw[gold,line width=5pt] (0,0.93)--(\obs{truth182},0.93) node[right=2pt]{\obs{truth182}};
+
+\node[left] at (0,0){unknown + shift};
+\draw[navy,line width=5pt] (0,0)--(\obs{truth183},0) node[right=2pt]{\obs{truth183}};
+\end{scope}
+\stopplate
+\capfig{Qwen under three prompt conditions. Lines join sampled layers. The geographic fit on instructed errors reaches \obs{peak1810}. The shift was selected on separate prompts. The unknown condition is a task control, not a diagnosis of the model's knowledge.}

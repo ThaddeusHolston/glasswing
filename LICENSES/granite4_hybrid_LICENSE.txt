@@ -1,0 +1,5 @@
+Model: ibm-granite/granite-4.0-h-micro (3.2B Dense Hybrid: 36 Mamba-2 SSM + 4 GQA Attention = 10.0% Attention)
+License: Apache 2.0 (Ungated, commercial-safe open-source weights)
+Repository: https://huggingface.co/ibm-granite/granite-4.0-h-micro
+Purpose: Cross-Architecture Division-of-Labor Test (100% Attn vs. 0% Attn vs. 10% Attn Hybrid)
+Timestamp: 2026-12-16T13:31:00-05:00

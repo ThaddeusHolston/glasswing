@@ -1,0 +1,426 @@
+{
+  "specimen": "Specimen1_Pretrained_GPT2_Small_124M_IOI",
+  "params": 124439808,
+  "total_runtime_seconds": 98.84,
+  "proposal_prompts": 12,
+  "heldout_test_prompts": 12,
+  "probe_1A_bf16_vs_mwe6": {
+    "bf16": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 14,
+      "phantom_nonzero_rl": 1360,
+      "tree_order_disagree": 1363,
+      "max_abs_phantom_commutator": 1.0
+    },
+    "fp16": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 32,
+      "phantom_nonzero_rl": 1375,
+      "tree_order_disagree": 1371,
+      "max_abs_phantom_commutator": 0.125
+    },
+    "fp32": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 28,
+      "phantom_nonzero_rl": 1374,
+      "tree_order_disagree": 1376,
+      "max_abs_phantom_commutator": 2.288818359375e-05
+    },
+    "MW-E6": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 0,
+      "phantom_nonzero_rl": 0,
+      "tree_order_disagree": 0,
+      "max_abs_phantom_commutator": 0.0
+    }
+  },
+  "probe_1B_top_proposal_heads": {
+    "top10_positive": [
+      [
+        "L5.H9",
+        0.5057
+      ],
+      [
+        "L5.H5",
+        0.4929
+      ],
+      [
+        "L8.H10",
+        0.4439
+      ],
+      [
+        "L2.H11",
+        0.4051
+      ],
+      [
+        "L7.H9",
+        0.3486
+      ],
+      [
+        "L4.H11",
+        0.3416
+      ],
+      [
+        "L8.H3",
+        0.3367
+      ],
+      [
+        "L3.H0",
+        0.311
+      ],
+      [
+        "L8.H6",
+        0.293
+      ],
+      [
+        "L7.H3",
+        0.2928
+      ]
+    ],
+    "top6_negative": [
+      [
+        "L0.H1",
+        -0.7852
+      ],
+      [
+        "L10.H7",
+        -0.3332
+      ],
+      [
+        "L11.H10",
+        -0.2852
+      ],
+      [
+        "L2.H10",
+        -0.2541
+      ],
+      [
+        "L0.H3",
+        -0.176
+      ],
+      [
+        "L1.H4",
+        -0.1746
+      ]
+    ]
+  },
+  "probe_1C_h3_opposing_sign_cancellation": {
+    "positive_head": "L10.H6",
+    "negative_head": "L10.H7",
+    "heldout_pos_only_delta": 0.1986,
+    "heldout_neg_only_delta": -0.3045,
+    "heldout_unsigned_pair_delta": -0.1025,
+    "heldout_rademacher_flipped_delta": 0.5151,
+    "unsigned_cancellation_ratio": 0.2038,
+    "rademacher_amplification_vs_unsigned": 5.024
+  },
+  "probe_1D_h2_commutator_and_diamond": {
+    "top_heads": [
+      "L0.H1",
+      "L2.H11",
+      "L3.H0",
+      "L4.H11",
+      "L5.H5",
+      "L5.H9",
+      "L7.H9",
+      "L8.H3",
+      "L8.H6",
+      "L8.H10",
+      "L10.H7",
+      "L11.H10"
+    ],
+    "commutator_rms_matrix": [
+      [
+        0.0,
+        0.2587,
+        0.17111,
+        0.27714,
+        0.20104,
+        0.3597,
+        0.33875,
+        0.19773,
+        0.13168,
+        0.23348,
+        0.51832,
+        0.31232
+      ],
+      [
+        0.2587,
+        0.0,
+        0.02874,
+        0.04111,
+        0.03958,
+        0.16202,
+        0.08913,
+        0.05123,
+        0.03136,
+        0.14004,
+        0.20955,
+        0.11295
+      ],
+      [
+        0.17111,
+        0.02874,
+        0.0,
+        0.04556,
+        0.06109,
+        0.19951,
+        0.06279,
+        0.0322,
+        0.15845,
+        0.09898,
+        0.28562,
+        0.15578
+      ],
+      [
+        0.27714,
+        0.04111,
+        0.04556,
+        0.0,
+        0.23033,
+        0.09892,
+        0.08221,
+        0.09677,
+        0.14466,
+        0.10237,
+        0.23502,
+        0.15933
+      ],
+      [
+        0.20104,
+        0.03958,
+        0.06109,
+        0.23033,
+        0.0,
+        0.13876,
+        0.09494,
+        0.06799,
+        0.20442,
+        0.1547,
+        0.3843,
+        0.20394
+      ],
+      [
+        0.3597,
+        0.16202,
+        0.19951,
+        0.09892,
+        0.13876,
+        0.0,
+        0.1926,
+        0.04881,
+        0.16311,
+        0.24063,
+        0.36624,
+        0.25031
+      ],
+      [
+        0.33875,
+        0.08913,
+        0.06279,
+        0.08221,
+        0.09494,
+        0.1926,
+        0.0,
+        0.06856,
+        0.02959,
+        0.11433,
+        0.27103,
+        0.15902
+      ],
+      [
+        0.19773,
+        0.05123,
+        0.0322,
+        0.09677,
+        0.06799,
+        0.04881,
+        0.06856,
+        0.0,
+        0.01899,
+        0.10804,
+        0.25332,
+        0.11314
+      ],
+      [
+        0.13168,
+        0.03136,
+        0.15845,
+        0.14466,
+        0.20442,
+        0.16311,
+        0.02959,
+        0.01899,
+        0.0,
+        0.07882,
+        0.26614,
+        0.13819
+      ],
+      [
+        0.23348,
+        0.14004,
+        0.09898,
+        0.10237,
+        0.1547,
+        0.24063,
+        0.11433,
+        0.10804,
+        0.07882,
+        0.0,
+        0.80261,
+        0.20067
+      ],
+      [
+        0.51832,
+        0.20955,
+        0.28562,
+        0.23502,
+        0.3843,
+        0.36624,
+        0.27103,
+        0.25332,
+        0.26614,
+        0.80261,
+        0.0,
+        0.42791
+      ],
+      [
+        0.31232,
+        0.11295,
+        0.15578,
+        0.15933,
+        0.20394,
+        0.25031,
+        0.15902,
+        0.11314,
+        0.13819,
+        0.20067,
+        0.42791,
+        0.0
+      ]
+    ],
+    "top_interacting_pairs": [
+      [
+        "L8.H10",
+        "L10.H7",
+        0.8026
+      ],
+      [
+        "L0.H1",
+        "L10.H7",
+        0.5183
+      ],
+      [
+        "L10.H7",
+        "L11.H10",
+        0.4279
+      ],
+      [
+        "L5.H5",
+        "L10.H7",
+        0.3843
+      ],
+      [
+        "L5.H9",
+        "L10.H7",
+        0.3662
+      ],
+      [
+        "L0.H1",
+        "L5.H9",
+        0.3597
+      ],
+      [
+        "L0.H1",
+        "L7.H9",
+        0.3387
+      ],
+      [
+        "L0.H1",
+        "L11.H10",
+        0.3123
+      ]
+    ],
+    "top20pct_commutator_energy_share": 0.4156,
+    "alexandrov_diamond_active_heads_at_5pct": 88,
+    "total_heads": 144,
+    "causal_diamond_pruning_ratio": 1.64
+  },
+  "probe_1E_h5_hydra_backup_ignition": {
+    "C1_primary_name_movers": [
+      "L10.H6",
+      "L11.H1",
+      "L9.H7"
+    ],
+    "gen1_baseline_logit_diff": 2.5274,
+    "gen1_baseline_acc": 0.9167,
+    "gen2_after_C1_cut_logit_diff": 2.0518,
+    "gen2_after_C1_cut_acc": 0.9167,
+    "top_ignited_hydra_backup_heads": [
+      {
+        "head": "L10.H0",
+        "gen1_effect": 0.3673,
+        "gen2_effect_after_C1_cut": 0.4229,
+        "ignition_gain": 0.0556
+      },
+      {
+        "head": "L9.H6",
+        "gen1_effect": -0.2196,
+        "gen2_effect_after_C1_cut": -0.1728,
+        "ignition_gain": 0.0468
+      },
+      {
+        "head": "L9.H8",
+        "gen1_effect": -0.0955,
+        "gen2_effect_after_C1_cut": -0.0633,
+        "ignition_gain": 0.0322
+      },
+      {
+        "head": "L9.H9",
+        "gen1_effect": 0.126,
+        "gen2_effect_after_C1_cut": 0.1532,
+        "ignition_gain": 0.0272
+      },
+      {
+        "head": "L10.H1",
+        "gen1_effect": 0.042,
+        "gen2_effect_after_C1_cut": 0.0624,
+        "ignition_gain": 0.0204
+      },
+      {
+        "head": "L11.H3",
+        "gen1_effect": 0.0012,
+        "gen2_effect_after_C1_cut": 0.019,
+        "ignition_gain": 0.0178
+      },
+      {
+        "head": "L11.H9",
+        "gen1_effect": 0.0097,
+        "gen2_effect_after_C1_cut": 0.0239,
+        "ignition_gain": 0.0142
+      },
+      {
+        "head": "L10.H2",
+        "gen1_effect": 0.0884,
+        "gen2_effect_after_C1_cut": 0.1023,
+        "ignition_gain": 0.014
+      }
+    ],
+    "C2_top5_hydra_backups": [
+      "L10.H0",
+      "L9.H6",
+      "L9.H8",
+      "L9.H9",
+      "L10.H1"
+    ],
+    "gen3_after_C1_and_C2_cut_logit_diff": 1.7543,
+    "gen3_after_C1_and_C2_cut_acc": 0.9167
+  },
+  "probe_1F_delsha_washout": {
+    "total_parameters_hashed": 124439808,
+    "cold_sha256": "c5145222b5744dc61a1f79de0f13089f6e867b4eae706b9194ac86d71f63da6b",
+    "post_dissection_sha256": "c5145222b5744dc61a1f79de0f13089f6e867b4eae706b9194ac86d71f63da6b",
+    "delsha_zero_verified": true,
+    "max_post_washout_logit_diff_drift": 0.0
+  }
+}

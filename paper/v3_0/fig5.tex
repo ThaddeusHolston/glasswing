@@ -1,0 +1,28 @@
+\plate
+\titleat{0}{3.85}{a\quad Structured subset, AUROC $\times 100$}
+\titleat{7}{3.85}{b\quad Nearest polar pair (\AA)}
+\keyat{.1}{3.32}{teal}{ripple}\keyat{2.1}{3.32}{navy}{likelihood}
+\node[anchor=west] at (7.05,3.32){Local confidence in parentheses};
+\begin{scope}[shift={(1.36,1)},x=.041cm]
+\node[left] at (0,1.34){650M};
+\draw[teal,line width=4pt] (0,1.56)--(\obs{auc08},1.56) node[right]{\obs{auc08}};
+\draw[navy,line width=4pt] (0,1.12)--(\obs{auc07},1.12) node[right]{\obs{auc07}};
+\node[anchor=west] at (0,0.73){Contact / far $|J|$ = \obs{auc05}};
+
+\node[left] at (0,0){3B};
+\draw[teal,line width=4pt] (0,0.21999999999999997)--(\obs{auc18},0.21999999999999997) node[right]{\obs{auc18}};
+\draw[navy,line width=4pt] (0,-0.21999999999999997)--(\obs{auc17},-0.21999999999999997) node[right]{\obs{auc17}};
+\node[anchor=west] at (0,-0.6100000000000001){Contact / far $|J|$ = \obs{auc15}};
+\end{scope}
+\begin{scope}[shift={(9.35,.72)},x=.65cm]
+\node[left] at (0,1.86){R691 (\obs{fold62})};
+\draw[teal,line width=4pt](0,1.86)--(\obs{atom00},1.86) node[right]{\obs{atom00}};
+
+\node[left] at (0,0.93){T691 (\obs{fold72})};
+\draw[rust,line width=4pt](0,0.93)--(\obs{atom10},0.93) node[right]{\obs{atom10}};
+
+\node[left] at (0,0){E836 (\obs{fold93})};
+\draw[teal,line width=4pt](0,0)--(\obs{atom20},0) node[right]{\obs{atom20}};
+\end{scope}
+\stopplate
+\capfig{Two independent summaries. Absolute coupling compares contact to distant pairs. Distances come from the archived coordinates. Confidence is the mean in the window around the primary substitution. Geometry alone does not measure stability or rescue.}

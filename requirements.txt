@@ -1,0 +1,8 @@
+# Core local CPU reproduction dependencies (v2.1 core suite, S4 blind SO(3), GPT-2, SmolLM2, offline audit)
+# Note: verify_repo.py and glasswing.verify_cif run with Python 3.10+ stdlib only (zero installs required).
+numpy>=1.26.0
+scipy>=1.13.0
+torch>=2.5.0
+transformers>=4.48.0
+safetensors>=0.4.5
+psutil>=6.0.0

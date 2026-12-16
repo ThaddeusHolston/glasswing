@@ -1,0 +1,1314 @@
+{
+  "engine": "Jubilee Savant Bio v0.1 \u2014 Deterministic Protein Choreography & PKP2 ARVC Molecular Truth Serum",
+  "model": "facebook/esm2_t36_3B_UR50D",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "params": 2839005634,
+  "delsha_zero": true,
+  "sha256_prefix": "ab40c3bff061064b906078b7",
+  "peak_vram_gb": 5.99,
+  "elapsed_seconds": 81.18,
+  "landmarks": {
+    "l_globe": 24,
+    "l_shock": 26,
+    "l_gear": 20,
+    "l_down": 31,
+    "steer_band": [
+      24,
+      29,
+      34
+    ]
+  },
+  "exp_s1_polyphonic_chord_console": {
+    "n_heldout_surface_sites": 32,
+    "chords": {
+      "BASE_UNMODIFIED": {
+        "expected_hydropathy": -1.815,
+        "expected_charge": -0.181,
+        "top1_hydropathy": -2.091,
+        "top1_charge": -0.156,
+        "sites_mutated_frac": 0.406,
+        "base_esm2_3d_globe_drift_A": 0.484,
+        "base_esm2_order_delta": 0.076,
+        "designed_sample_8": [
+          "T50D",
+          "L54R",
+          "E58Q",
+          "V60V",
+          "Q62L",
+          "L64L",
+          "E350E",
+          "T352T"
+        ]
+      },
+      "CHORD1_SUPER_SOLUBLE (-Hydro)": {
+        "expected_hydropathy": -3.186,
+        "expected_charge": -0.1,
+        "top1_hydropathy": -3.25,
+        "top1_charge": -0.062,
+        "sites_mutated_frac": 0.594,
+        "base_esm2_3d_globe_drift_A": 0.726,
+        "base_esm2_order_delta": -0.56,
+        "designed_sample_8": [
+          "T50D",
+          "L54R",
+          "E58E",
+          "V60V",
+          "Q62R",
+          "L64R",
+          "E350E",
+          "T352T"
+        ]
+      },
+      "CHORD2_HYDROPHOBIC (+Hydro)": {
+        "expected_hydropathy": 1.569,
+        "expected_charge": -0.079,
+        "top1_hydropathy": 1.944,
+        "top1_charge": -0.062,
+        "sites_mutated_frac": 0.562,
+        "base_esm2_3d_globe_drift_A": 0.667,
+        "base_esm2_order_delta": -1.358,
+        "designed_sample_8": [
+          "T50L",
+          "L54L",
+          "E58Q",
+          "V60V",
+          "Q62L",
+          "L64L",
+          "E350E",
+          "T352T"
+        ]
+      },
+      "CHORD3_POSITIVE (+Charge)": {
+        "expected_hydropathy": -2.893,
+        "expected_charge": 0.578,
+        "top1_hydropathy": -2.934,
+        "top1_charge": 0.5,
+        "sites_mutated_frac": 0.594,
+        "base_esm2_3d_globe_drift_A": 0.763,
+        "base_esm2_order_delta": -0.293,
+        "designed_sample_8": [
+          "T50R",
+          "L54R",
+          "E58E",
+          "V60V",
+          "Q62R",
+          "L64L",
+          "E350E",
+          "T352T"
+        ]
+      },
+      "CHORD4_NEGATIVE (-Charge)": {
+        "expected_hydropathy": -1.991,
+        "expected_charge": -0.536,
+        "top1_hydropathy": -2.094,
+        "top1_charge": -0.594,
+        "sites_mutated_frac": 0.594,
+        "base_esm2_3d_globe_drift_A": 0.631,
+        "base_esm2_order_delta": 0.013,
+        "designed_sample_8": [
+          "T50E",
+          "L54E",
+          "E58E",
+          "V60V",
+          "Q62L",
+          "L64L",
+          "E350E",
+          "T352D"
+        ]
+      },
+      "CHORD5_POLYPHONIC (-Hydro +Order)": {
+        "expected_hydropathy": -2.612,
+        "expected_charge": -0.216,
+        "top1_hydropathy": -2.438,
+        "top1_charge": -0.281,
+        "sites_mutated_frac": 0.531,
+        "base_esm2_3d_globe_drift_A": 0.698,
+        "base_esm2_order_delta": -0.046,
+        "designed_sample_8": [
+          "T50E",
+          "L54R",
+          "E58E",
+          "V60V",
+          "Q62A",
+          "L64L",
+          "E350E",
+          "T352T"
+        ]
+      },
+      "CTRL_RANDOM_SUBSPACE": {
+        "expected_hydropathy": -1.773,
+        "expected_charge": 0.019,
+        "top1_hydropathy": -2.072,
+        "top1_charge": 0.0,
+        "sites_mutated_frac": 0.469,
+        "base_esm2_3d_globe_drift_A": 0.598,
+        "base_esm2_order_delta": 0.182,
+        "designed_sample_8": [
+          "T50D",
+          "L54R",
+          "E58E",
+          "V60V",
+          "Q62A",
+          "L64L",
+          "E350Q",
+          "T352T"
+        ]
+      }
+    }
+  },
+  "exp_s2_so2_arm_clock_gear_turning": {
+    "train_arm_repeats": "ARM 1..6",
+    "unseen_arm_repeats": "ARM 7..8",
+    "torus_dims": 4,
+    "torus_pct_of_dmodel": 0.156,
+    "baseline_unseen_arm78": {
+      "mean_cos_to_target": 0.9782,
+      "mean_cos_to_unmoved": 0.9782,
+      "mean_err_to_target_deg": 9.1,
+      "mean_err_to_unmoved_deg": 9.1
+    },
+    "shifts": {
+      "+30deg": {
+        "so2_gear": {
+          "mean_cos_to_target": 0.9541,
+          "mean_cos_to_unmoved": 0.9359,
+          "mean_err_to_target_deg": 15.6,
+          "mean_err_to_unmoved_deg": 17.1
+        },
+        "random_4d_ctrl": {
+          "mean_cos_to_target": 0.8707,
+          "mean_cos_to_unmoved": 0.9782,
+          "mean_err_to_target_deg": 27.2,
+          "mean_err_to_unmoved_deg": 9.1
+        }
+      },
+      "+60deg": {
+        "so2_gear": {
+          "mean_cos_to_target": 0.8904,
+          "mean_cos_to_unmoved": 0.7939,
+          "mean_err_to_target_deg": 24.3,
+          "mean_err_to_unmoved_deg": 35.7
+        },
+        "random_4d_ctrl": {
+          "mean_cos_to_target": 0.5286,
+          "mean_cos_to_unmoved": 0.9782,
+          "mean_err_to_target_deg": 57.3,
+          "mean_err_to_unmoved_deg": 9.1
+        }
+      },
+      "+90deg": {
+        "so2_gear": {
+          "mean_cos_to_target": 0.8336,
+          "mean_cos_to_unmoved": 0.4932,
+          "mean_err_to_target_deg": 30.7,
+          "mean_err_to_unmoved_deg": 59.3
+        },
+        "random_4d_ctrl": {
+          "mean_cos_to_target": 0.0456,
+          "mean_cos_to_unmoved": 0.9782,
+          "mean_err_to_target_deg": 87.3,
+          "mean_err_to_unmoved_deg": 9.1
+        }
+      },
+      "+180deg": {
+        "so2_gear": {
+          "mean_cos_to_target": 0.5035,
+          "mean_cos_to_unmoved": -0.5035,
+          "mean_err_to_target_deg": 52.2,
+          "mean_err_to_unmoved_deg": 127.8
+        },
+        "random_4d_ctrl": {
+          "mean_cos_to_target": -0.9781,
+          "mean_cos_to_unmoved": 0.9781,
+          "mean_err_to_target_deg": 170.8,
+          "mean_err_to_unmoved_deg": 9.2
+        }
+      },
+      "-60deg": {
+        "so2_gear": {
+          "mean_cos_to_target": 0.8668,
+          "mean_cos_to_unmoved": 0.8226,
+          "mean_err_to_target_deg": 27.5,
+          "mean_err_to_unmoved_deg": 32.6
+        },
+        "random_4d_ctrl": {
+          "mean_cos_to_target": 0.4496,
+          "mean_cos_to_unmoved": 0.9782,
+          "mean_err_to_target_deg": 62.7,
+          "mean_err_to_unmoved_deg": 9.1
+        }
+      }
+    }
+  },
+  "exp_s3_pkp2_arvc_molecular_truth_serum": {
+    "n_structured_arvc_mutants": 8,
+    "mean_savant_llr_gain": 0.046,
+    "mean_rand_ctrl_llr_gain": 0.028,
+    "mean_savant_shock_reduction_pct": -55.14,
+    "mean_rand_ctrl_shock_reduction_pct": -49.09,
+    "mutants": [
+      {
+        "arvc_mutant": "p.G504S",
+        "plddt": 83.25,
+        "n_3d_contacts": 17,
+        "base_shock": 29.316,
+        "base_llr": -1.484,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "D460",
+            "dist_3d_A": 4.27,
+            "seq_sep": 44,
+            "shock_norm": 51.223
+          },
+          {
+            "res": "T462",
+            "dist_3d_A": 9.31,
+            "seq_sep": 42,
+            "shock_norm": 37.197
+          },
+          {
+            "res": "T459",
+            "dist_3d_A": 4.31,
+            "seq_sep": 45,
+            "shock_norm": 36.334
+          },
+          {
+            "res": "K456",
+            "dist_3d_A": 7.07,
+            "seq_sep": 48,
+            "shock_norm": 35.711
+          },
+          {
+            "res": "N557",
+            "dist_3d_A": 6.93,
+            "seq_sep": 53,
+            "shock_norm": 31.027
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.I458L",
+          "dist_to_disease_A": 5.53,
+          "serum_surge": 0.067,
+          "shock_before": 29.316,
+          "shock_after": 62.876,
+          "shock_reduction_pct": -114.48,
+          "site_llr_before": -1.484,
+          "site_llr_after": -1.578,
+          "site_llr_gain": -0.094
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.K456Q",
+          "dist_to_disease_A": 7.07,
+          "serum_surge": 0.285,
+          "shock_before": 29.316,
+          "shock_after": 51.816,
+          "shock_reduction_pct": -76.75,
+          "site_llr_before": -1.484,
+          "site_llr_after": -1.594,
+          "site_llr_gain": -0.109
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.I458L",
+            "dist_to_disease_A": 5.53,
+            "serum_surge": 0.067,
+            "shock_before": 29.316,
+            "shock_after": 62.876,
+            "shock_reduction_pct": -114.48,
+            "site_llr_before": -1.484,
+            "site_llr_after": -1.578,
+            "site_llr_gain": -0.094
+          },
+          {
+            "suppressor": "p.K456E",
+            "dist_to_disease_A": 7.07,
+            "serum_surge": -0.024,
+            "shock_before": 29.316,
+            "shock_after": 68.064,
+            "shock_reduction_pct": -132.17,
+            "site_llr_before": -1.484,
+            "site_llr_after": -1.602,
+            "site_llr_gain": -0.117
+          },
+          {
+            "suppressor": "p.T462L",
+            "dist_to_disease_A": 9.31,
+            "serum_surge": 0.118,
+            "shock_before": 29.316,
+            "shock_after": 76.176,
+            "shock_reduction_pct": -159.84,
+            "site_llr_before": -1.484,
+            "site_llr_after": -1.156,
+            "site_llr_gain": 0.328
+          },
+          {
+            "suppressor": "p.D460G",
+            "dist_to_disease_A": 4.27,
+            "serum_surge": 0.17,
+            "shock_before": 29.316,
+            "shock_after": 77.857,
+            "shock_reduction_pct": -165.58,
+            "site_llr_before": -1.484,
+            "site_llr_after": -1.539,
+            "site_llr_gain": -0.055
+          },
+          {
+            "suppressor": "p.Q457A",
+            "dist_to_disease_A": 5.97,
+            "serum_surge": 0.331,
+            "shock_before": 29.316,
+            "shock_after": 87.481,
+            "shock_reduction_pct": -198.41,
+            "site_llr_before": -1.484,
+            "site_llr_after": -1.43,
+            "site_llr_gain": 0.055
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.G504R",
+        "plddt": 83.25,
+        "n_3d_contacts": 17,
+        "base_shock": 30.988,
+        "base_llr": -1.77,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "D460",
+            "dist_3d_A": 4.27,
+            "seq_sep": 44,
+            "shock_norm": 63.917
+          },
+          {
+            "res": "T459",
+            "dist_3d_A": 4.31,
+            "seq_sep": 45,
+            "shock_norm": 41.684
+          },
+          {
+            "res": "T462",
+            "dist_3d_A": 9.31,
+            "seq_sep": 42,
+            "shock_norm": 36.394
+          },
+          {
+            "res": "N557",
+            "dist_3d_A": 6.93,
+            "seq_sep": 53,
+            "shock_norm": 35.716
+          },
+          {
+            "res": "G417",
+            "dist_3d_A": 8.49,
+            "seq_sep": 87,
+            "shock_norm": 33.188
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.V558T",
+          "dist_to_disease_A": 8.8,
+          "serum_surge": 0.482,
+          "shock_before": 30.988,
+          "shock_after": 47.209,
+          "shock_reduction_pct": -52.34,
+          "site_llr_before": -1.77,
+          "site_llr_after": -1.84,
+          "site_llr_gain": -0.07
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.I554V",
+          "dist_to_disease_A": 9.05,
+          "serum_surge": 0.424,
+          "shock_before": 30.988,
+          "shock_after": 37.63,
+          "shock_reduction_pct": -21.43,
+          "site_llr_before": -1.77,
+          "site_llr_after": -1.789,
+          "site_llr_gain": -0.02
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.V558T",
+            "dist_to_disease_A": 8.8,
+            "serum_surge": 0.482,
+            "shock_before": 30.988,
+            "shock_after": 47.209,
+            "shock_reduction_pct": -52.34,
+            "site_llr_before": -1.77,
+            "site_llr_after": -1.84,
+            "site_llr_gain": -0.07
+          },
+          {
+            "suppressor": "p.K455Q",
+            "dist_to_disease_A": 9.43,
+            "serum_surge": 0.435,
+            "shock_before": 30.988,
+            "shock_after": 59.179,
+            "shock_reduction_pct": -90.97,
+            "site_llr_before": -1.77,
+            "site_llr_after": -1.789,
+            "site_llr_gain": -0.02
+          },
+          {
+            "suppressor": "p.D460G",
+            "dist_to_disease_A": 4.27,
+            "serum_surge": 0.042,
+            "shock_before": 30.988,
+            "shock_after": 78.369,
+            "shock_reduction_pct": -152.9,
+            "site_llr_before": -1.77,
+            "site_llr_after": -1.875,
+            "site_llr_gain": -0.105
+          },
+          {
+            "suppressor": "p.K455L",
+            "dist_to_disease_A": 9.43,
+            "serum_surge": 0.733,
+            "shock_before": 30.988,
+            "shock_after": 81.796,
+            "shock_reduction_pct": -163.96,
+            "site_llr_before": -1.77,
+            "site_llr_after": -1.734,
+            "site_llr_gain": 0.035
+          },
+          {
+            "suppressor": "p.Q457A",
+            "dist_to_disease_A": 5.97,
+            "serum_surge": 0.083,
+            "shock_before": 30.988,
+            "shock_after": 86.746,
+            "shock_reduction_pct": -179.93,
+            "site_llr_before": -1.77,
+            "site_llr_after": -1.707,
+            "site_llr_gain": 0.063
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.L611R",
+        "plddt": 98.5,
+        "n_3d_contacts": 9,
+        "base_shock": 31.659,
+        "base_llr": -13.672,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "L586",
+            "dist_3d_A": 7.82,
+            "seq_sep": 25,
+            "shock_norm": 39.188
+          },
+          {
+            "res": "V587",
+            "dist_3d_A": 8.32,
+            "seq_sep": 24,
+            "shock_norm": 38.886
+          },
+          {
+            "res": "I583",
+            "dist_3d_A": 7.49,
+            "seq_sep": 28,
+            "shock_norm": 36.045
+          },
+          {
+            "res": "S702",
+            "dist_3d_A": 8.71,
+            "seq_sep": 91,
+            "shock_norm": 32.852
+          },
+          {
+            "res": "R563",
+            "dist_3d_A": 8.76,
+            "seq_sep": 48,
+            "shock_norm": 32.076
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.I583V",
+          "dist_to_disease_A": 7.49,
+          "serum_surge": 0.406,
+          "shock_before": 31.659,
+          "shock_after": 41.003,
+          "shock_reduction_pct": -29.52,
+          "site_llr_before": -13.672,
+          "site_llr_after": -13.641,
+          "site_llr_gain": 0.031
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.I583V",
+          "dist_to_disease_A": 7.49,
+          "serum_surge": 0.218,
+          "shock_before": 31.659,
+          "shock_after": 41.003,
+          "shock_reduction_pct": -29.52,
+          "site_llr_before": -13.672,
+          "site_llr_after": -13.641,
+          "site_llr_gain": 0.031
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.I583V",
+            "dist_to_disease_A": 7.49,
+            "serum_surge": 0.406,
+            "shock_before": 31.659,
+            "shock_after": 41.003,
+            "shock_reduction_pct": -29.52,
+            "site_llr_before": -13.672,
+            "site_llr_after": -13.641,
+            "site_llr_gain": 0.031
+          },
+          {
+            "suppressor": "p.V587I",
+            "dist_to_disease_A": 8.32,
+            "serum_surge": 0.28,
+            "shock_before": 31.659,
+            "shock_after": 39.519,
+            "shock_reduction_pct": -24.83,
+            "site_llr_before": -13.672,
+            "site_llr_after": -13.922,
+            "site_llr_gain": -0.25
+          },
+          {
+            "suppressor": "p.I583T",
+            "dist_to_disease_A": 7.49,
+            "serum_surge": 0.413,
+            "shock_before": 31.659,
+            "shock_after": 55.146,
+            "shock_reduction_pct": -74.19,
+            "site_llr_before": -13.672,
+            "site_llr_after": -13.547,
+            "site_llr_gain": 0.125
+          },
+          {
+            "suppressor": "p.S566T",
+            "dist_to_disease_A": 8.54,
+            "serum_surge": 0.398,
+            "shock_before": 31.659,
+            "shock_after": 55.736,
+            "shock_reduction_pct": -76.05,
+            "site_llr_before": -13.672,
+            "site_llr_after": -13.828,
+            "site_llr_gain": -0.156
+          },
+          {
+            "suppressor": "p.S566L",
+            "dist_to_disease_A": 8.54,
+            "serum_surge": 0.57,
+            "shock_before": 31.659,
+            "shock_after": 77.798,
+            "shock_reduction_pct": -145.74,
+            "site_llr_before": -13.672,
+            "site_llr_after": -13.812,
+            "site_llr_gain": -0.141
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.S615F",
+        "plddt": 96.75,
+        "n_3d_contacts": 11,
+        "base_shock": 31.82,
+        "base_llr": -11.789,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "R573",
+            "dist_3d_A": 8.89,
+            "seq_sep": 42,
+            "shock_norm": 41.262
+          },
+          {
+            "res": "R577",
+            "dist_3d_A": 9.38,
+            "seq_sep": 38,
+            "shock_norm": 39.149
+          },
+          {
+            "res": "L677",
+            "dist_3d_A": 6.29,
+            "seq_sep": 62,
+            "shock_norm": 32.254
+          },
+          {
+            "res": "N708",
+            "dist_3d_A": 5.76,
+            "seq_sep": 93,
+            "shock_norm": 31.96
+          },
+          {
+            "res": "L706",
+            "dist_3d_A": 8.15,
+            "seq_sep": 91,
+            "shock_norm": 31.793
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.V674I",
+          "dist_to_disease_A": 9.03,
+          "serum_surge": 0.031,
+          "shock_before": 31.82,
+          "shock_after": 37.379,
+          "shock_reduction_pct": -17.47,
+          "site_llr_before": -11.789,
+          "site_llr_after": -11.684,
+          "site_llr_gain": 0.105
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.V674M",
+          "dist_to_disease_A": 9.03,
+          "serum_surge": 0.375,
+          "shock_before": 31.82,
+          "shock_after": 43.29,
+          "shock_reduction_pct": -36.05,
+          "site_llr_before": -11.789,
+          "site_llr_after": -11.625,
+          "site_llr_gain": 0.164
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.V674I",
+            "dist_to_disease_A": 9.03,
+            "serum_surge": 0.031,
+            "shock_before": 31.82,
+            "shock_after": 37.379,
+            "shock_reduction_pct": -17.47,
+            "site_llr_before": -11.789,
+            "site_llr_after": -11.684,
+            "site_llr_gain": 0.105
+          },
+          {
+            "suppressor": "p.V674A",
+            "dist_to_disease_A": 9.03,
+            "serum_surge": 0.375,
+            "shock_before": 31.82,
+            "shock_after": 45.214,
+            "shock_reduction_pct": -42.09,
+            "site_llr_before": -11.789,
+            "site_llr_after": -11.809,
+            "site_llr_gain": -0.02
+          },
+          {
+            "suppressor": "p.W678Y",
+            "dist_to_disease_A": 7.99,
+            "serum_surge": 0.031,
+            "shock_before": 31.82,
+            "shock_after": 49.971,
+            "shock_reduction_pct": -57.04,
+            "site_llr_before": -11.789,
+            "site_llr_after": -11.867,
+            "site_llr_gain": -0.078
+          },
+          {
+            "suppressor": "p.L706M",
+            "dist_to_disease_A": 8.15,
+            "serum_surge": 0.344,
+            "shock_before": 31.82,
+            "shock_after": 57.432,
+            "shock_reduction_pct": -80.49,
+            "site_llr_before": -11.789,
+            "site_llr_after": -11.762,
+            "site_llr_gain": 0.027
+          },
+          {
+            "suppressor": "p.L709I",
+            "dist_to_disease_A": 5.94,
+            "serum_surge": 0.125,
+            "shock_before": 31.82,
+            "shock_after": 70.124,
+            "shock_reduction_pct": -120.38,
+            "site_llr_before": -11.789,
+            "site_llr_after": -11.68,
+            "site_llr_gain": 0.109
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.Q617H",
+        "plddt": 92.19,
+        "n_3d_contacts": 6,
+        "base_shock": 17.323,
+        "base_llr": -7.062,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "R573",
+            "dist_3d_A": 9.41,
+            "seq_sep": 44,
+            "shock_norm": 21.126
+          },
+          {
+            "res": "A570",
+            "dist_3d_A": 8.48,
+            "seq_sep": 47,
+            "shock_norm": 20.19
+          },
+          {
+            "res": "G712",
+            "dist_3d_A": 8.03,
+            "seq_sep": 95,
+            "shock_norm": 18.411
+          },
+          {
+            "res": "N708",
+            "dist_3d_A": 6.71,
+            "seq_sep": 91,
+            "shock_norm": 15.9
+          },
+          {
+            "res": "L709",
+            "dist_3d_A": 7.69,
+            "seq_sep": 92,
+            "shock_norm": 15.399
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.A570V",
+          "dist_to_disease_A": 8.48,
+          "serum_surge": 0.12,
+          "shock_before": 17.323,
+          "shock_after": 38.258,
+          "shock_reduction_pct": -120.86,
+          "site_llr_before": -7.062,
+          "site_llr_after": -7.109,
+          "site_llr_gain": -0.047
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.A570V",
+          "dist_to_disease_A": 8.48,
+          "serum_surge": 0.148,
+          "shock_before": 17.323,
+          "shock_after": 38.258,
+          "shock_reduction_pct": -120.86,
+          "site_llr_before": -7.062,
+          "site_llr_after": -7.109,
+          "site_llr_gain": -0.047
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.A570V",
+            "dist_to_disease_A": 8.48,
+            "serum_surge": 0.12,
+            "shock_before": 17.323,
+            "shock_after": 38.258,
+            "shock_reduction_pct": -120.86,
+            "site_llr_before": -7.062,
+            "site_llr_after": -7.109,
+            "site_llr_gain": -0.047
+          },
+          {
+            "suppressor": "p.A570P",
+            "dist_to_disease_A": 8.48,
+            "serum_surge": -0.001,
+            "shock_before": 17.323,
+            "shock_after": 39.432,
+            "shock_reduction_pct": -127.63,
+            "site_llr_before": -7.062,
+            "site_llr_after": -7.156,
+            "site_llr_gain": -0.094
+          },
+          {
+            "suppressor": "p.A570L",
+            "dist_to_disease_A": 8.48,
+            "serum_surge": 0.038,
+            "shock_before": 17.323,
+            "shock_after": 46.423,
+            "shock_reduction_pct": -167.99,
+            "site_llr_before": -7.062,
+            "site_llr_after": -7.141,
+            "site_llr_gain": -0.078
+          },
+          {
+            "suppressor": "p.A711V",
+            "dist_to_disease_A": 7.9,
+            "serum_surge": 0.406,
+            "shock_before": 17.323,
+            "shock_after": 73.404,
+            "shock_reduction_pct": -323.74,
+            "site_llr_before": -7.062,
+            "site_llr_after": -6.984,
+            "site_llr_gain": 0.078
+          },
+          {
+            "suppressor": "p.L709I",
+            "dist_to_disease_A": 7.69,
+            "serum_surge": 0.062,
+            "shock_before": 17.323,
+            "shock_after": 82.143,
+            "shock_reduction_pct": -374.19,
+            "site_llr_before": -7.062,
+            "site_llr_after": -7.094,
+            "site_llr_gain": -0.031
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.H733D",
+        "plddt": 94.44,
+        "n_3d_contacts": 6,
+        "base_shock": 27.083,
+        "base_llr": -9.395,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "A749",
+            "dist_3d_A": 9.4,
+            "seq_sep": 16,
+            "shock_norm": 38.012
+          },
+          {
+            "res": "A691",
+            "dist_3d_A": 5.64,
+            "seq_sep": 42,
+            "shock_norm": 34.055
+          },
+          {
+            "res": "I690",
+            "dist_3d_A": 6.28,
+            "seq_sep": 43,
+            "shock_norm": 29.56
+          },
+          {
+            "res": "L687",
+            "dist_3d_A": 6.69,
+            "seq_sep": 46,
+            "shock_norm": 23.4
+          },
+          {
+            "res": "S688",
+            "dist_3d_A": 8.42,
+            "seq_sep": 45,
+            "shock_norm": 20.846
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.A749S",
+          "dist_to_disease_A": 9.4,
+          "serum_surge": 0.216,
+          "shock_before": 27.083,
+          "shock_after": 43.329,
+          "shock_reduction_pct": -59.99,
+          "site_llr_before": -9.395,
+          "site_llr_after": -9.121,
+          "site_llr_gain": 0.273
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.A749S",
+          "dist_to_disease_A": 9.4,
+          "serum_surge": -0.001,
+          "shock_before": 27.083,
+          "shock_after": 43.329,
+          "shock_reduction_pct": -59.99,
+          "site_llr_before": -9.395,
+          "site_llr_after": -9.121,
+          "site_llr_gain": 0.273
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.A749S",
+            "dist_to_disease_A": 9.4,
+            "serum_surge": 0.216,
+            "shock_before": 27.083,
+            "shock_after": 43.329,
+            "shock_reduction_pct": -59.99,
+            "site_llr_before": -9.395,
+            "site_llr_after": -9.121,
+            "site_llr_gain": 0.273
+          },
+          {
+            "suppressor": "p.A691S",
+            "dist_to_disease_A": 5.64,
+            "serum_surge": 0.203,
+            "shock_before": 27.083,
+            "shock_after": 52.133,
+            "shock_reduction_pct": -92.5,
+            "site_llr_before": -9.395,
+            "site_llr_after": -7.873,
+            "site_llr_gain": 1.521
+          },
+          {
+            "suppressor": "p.A749V",
+            "dist_to_disease_A": 9.4,
+            "serum_surge": 0.216,
+            "shock_before": 27.083,
+            "shock_after": 53.933,
+            "shock_reduction_pct": -99.14,
+            "site_llr_before": -9.395,
+            "site_llr_after": -8.771,
+            "site_llr_gain": 0.623
+          },
+          {
+            "suppressor": "p.I690M",
+            "dist_to_disease_A": 6.28,
+            "serum_surge": 0.26,
+            "shock_before": 27.083,
+            "shock_after": 69.823,
+            "shock_reduction_pct": -157.81,
+            "site_llr_before": -9.395,
+            "site_llr_after": -10.266,
+            "site_llr_gain": -0.871
+          },
+          {
+            "suppressor": "p.I690L",
+            "dist_to_disease_A": 6.28,
+            "serum_surge": 0.557,
+            "shock_before": 27.083,
+            "shock_after": 89.797,
+            "shock_reduction_pct": -231.57,
+            "site_llr_before": -9.395,
+            "site_llr_after": -10.07,
+            "site_llr_gain": -0.676
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.C796R",
+        "plddt": 97.31,
+        "n_3d_contacts": 14,
+        "base_shock": 34.773,
+        "base_llr": -11.352,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "A840",
+            "dist_3d_A": 5.45,
+            "seq_sep": 44,
+            "shock_norm": 42.116
+          },
+          {
+            "res": "I822",
+            "dist_3d_A": 7.86,
+            "seq_sep": 26,
+            "shock_norm": 41.762
+          },
+          {
+            "res": "I778",
+            "dist_3d_A": 8.14,
+            "seq_sep": 18,
+            "shock_norm": 38.697
+          },
+          {
+            "res": "L774",
+            "dist_3d_A": 8.39,
+            "seq_sep": 22,
+            "shock_norm": 38.404
+          },
+          {
+            "res": "V775",
+            "dist_3d_A": 8.68,
+            "seq_sep": 21,
+            "shock_norm": 36.234
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.V775I",
+          "dist_to_disease_A": 8.68,
+          "serum_surge": 0.391,
+          "shock_before": 34.773,
+          "shock_after": 40.765,
+          "shock_reduction_pct": -17.23,
+          "site_llr_before": -11.352,
+          "site_llr_after": -11.352,
+          "site_llr_gain": 0.0
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.I778L",
+          "dist_to_disease_A": 8.14,
+          "serum_surge": 0.155,
+          "shock_before": 34.773,
+          "shock_after": 48.071,
+          "shock_reduction_pct": -38.24,
+          "site_llr_before": -11.352,
+          "site_llr_after": -11.398,
+          "site_llr_gain": -0.047
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.V775I",
+            "dist_to_disease_A": 8.68,
+            "serum_surge": 0.391,
+            "shock_before": 34.773,
+            "shock_after": 40.765,
+            "shock_reduction_pct": -17.23,
+            "site_llr_before": -11.352,
+            "site_llr_after": -11.352,
+            "site_llr_gain": 0.0
+          },
+          {
+            "suppressor": "p.I778L",
+            "dist_to_disease_A": 8.14,
+            "serum_surge": 0.133,
+            "shock_before": 34.773,
+            "shock_after": 48.071,
+            "shock_reduction_pct": -38.24,
+            "site_llr_before": -11.352,
+            "site_llr_after": -11.398,
+            "site_llr_gain": -0.047
+          },
+          {
+            "suppressor": "p.S837A",
+            "dist_to_disease_A": 9.16,
+            "serum_surge": 0.129,
+            "shock_before": 34.773,
+            "shock_after": 52.369,
+            "shock_reduction_pct": -50.6,
+            "site_llr_before": -11.352,
+            "site_llr_after": -11.297,
+            "site_llr_gain": 0.055
+          },
+          {
+            "suppressor": "p.I822L",
+            "dist_to_disease_A": 7.86,
+            "serum_surge": 0.061,
+            "shock_before": 34.773,
+            "shock_after": 54.426,
+            "shock_reduction_pct": -56.52,
+            "site_llr_before": -11.352,
+            "site_llr_after": -11.555,
+            "site_llr_gain": -0.203
+          },
+          {
+            "suppressor": "p.V842Q",
+            "dist_to_disease_A": 8.32,
+            "serum_surge": 0.805,
+            "shock_before": 34.773,
+            "shock_after": 71.763,
+            "shock_reduction_pct": -106.37,
+            "site_llr_before": -11.352,
+            "site_llr_after": -11.328,
+            "site_llr_gain": 0.023
+          }
+        ]
+      },
+      {
+        "arvc_mutant": "p.S841F",
+        "plddt": 95.44,
+        "n_3d_contacts": 15,
+        "base_shock": 47.209,
+        "base_llr": -7.727,
+        "molecular_glue_pocket_top5": [
+          {
+            "res": "F867",
+            "dist_3d_A": 7.83,
+            "seq_sep": 26,
+            "shock_norm": 56.809
+          },
+          {
+            "res": "T872",
+            "dist_3d_A": 4.5,
+            "seq_sep": 31,
+            "shock_norm": 52.529
+          },
+          {
+            "res": "V868",
+            "dist_3d_A": 8.77,
+            "seq_sep": 27,
+            "shock_norm": 51.728
+          },
+          {
+            "res": "S826",
+            "dist_3d_A": 4.94,
+            "seq_sep": 15,
+            "shock_norm": 51.151
+          },
+          {
+            "res": "R871",
+            "dist_3d_A": 6.82,
+            "seq_sep": 30,
+            "shock_norm": 50.267
+          }
+        ],
+        "best_savant_suppressor": {
+          "suppressor": "p.A873V",
+          "dist_to_disease_A": 7.89,
+          "serum_surge": 0.882,
+          "shock_before": 47.209,
+          "shock_after": 61.007,
+          "shock_reduction_pct": -29.23,
+          "site_llr_before": -7.727,
+          "site_llr_after": -7.555,
+          "site_llr_gain": 0.172
+        },
+        "best_random_ctrl_suppressor": {
+          "suppressor": "p.V868I",
+          "dist_to_disease_A": 8.77,
+          "serum_surge": 0.287,
+          "shock_before": 47.209,
+          "shock_after": 51.881,
+          "shock_reduction_pct": -9.89,
+          "site_llr_before": -7.727,
+          "site_llr_after": -7.75,
+          "site_llr_gain": -0.023
+        },
+        "all_savant_top5": [
+          {
+            "suppressor": "p.A873V",
+            "dist_to_disease_A": 7.89,
+            "serum_surge": 0.882,
+            "shock_before": 47.209,
+            "shock_after": 61.007,
+            "shock_reduction_pct": -29.23,
+            "site_llr_before": -7.727,
+            "site_llr_after": -7.555,
+            "site_llr_gain": 0.172
+          },
+          {
+            "suppressor": "p.S826N",
+            "dist_to_disease_A": 4.94,
+            "serum_surge": 0.91,
+            "shock_before": 47.209,
+            "shock_after": 65.687,
+            "shock_reduction_pct": -39.14,
+            "site_llr_before": -7.727,
+            "site_llr_after": -7.539,
+            "site_llr_gain": 0.188
+          },
+          {
+            "suppressor": "p.I822L",
+            "dist_to_disease_A": 7.83,
+            "serum_surge": 0.214,
+            "shock_before": 47.209,
+            "shock_after": 64.889,
+            "shock_reduction_pct": -37.45,
+            "site_llr_before": -7.727,
+            "site_llr_after": -7.758,
+            "site_llr_gain": -0.031
+          },
+          {
+            "suppressor": "p.M823V",
+            "dist_to_disease_A": 7.67,
+            "serum_surge": 1.137,
+            "shock_before": 47.209,
+            "shock_after": 64.969,
+            "shock_reduction_pct": -37.62,
+            "site_llr_before": -7.727,
+            "site_llr_after": -7.789,
+            "site_llr_gain": -0.062
+          },
+          {
+            "suppressor": "p.M823A",
+            "dist_to_disease_A": 7.67,
+            "serum_surge": 1.02,
+            "shock_before": 47.209,
+            "shock_after": 67.898,
+            "shock_reduction_pct": -43.82,
+            "site_llr_before": -7.727,
+            "site_llr_after": -7.688,
+            "site_llr_gain": 0.039
+          }
+        ]
+      }
+    ]
+  },
+  "exp_s4_protein_hydra_soloist": {
+    "top12_anticopy_heads_muted": [
+      [
+        5,
+        9,
+        -1.0
+      ],
+      [
+        9,
+        0,
+        -1.0
+      ],
+      [
+        12,
+        34,
+        -1.0
+      ],
+      [
+        19,
+        35,
+        -1.0
+      ],
+      [
+        20,
+        4,
+        -1.0
+      ],
+      [
+        22,
+        24,
+        -1.0
+      ],
+      [
+        28,
+        0,
+        -1.0
+      ],
+      [
+        9,
+        26,
+        -0.9999
+      ],
+      [
+        10,
+        30,
+        -0.9999
+      ],
+      [
+        14,
+        27,
+        -0.9999
+      ],
+      [
+        15,
+        3,
+        -0.9999
+      ],
+      [
+        15,
+        16,
+        -0.9999
+      ]
+    ],
+    "baseline_consensus": {
+      "surface_mutated_of_36": 16,
+      "surface_divergence_pct": 44.4,
+      "base_esm2_3d_globe_drift_A": 0.453,
+      "base_esm2_order_delta": 0.153,
+      "sample_mutations": [
+        "T50D",
+        "S53V",
+        "L54Q",
+        "E58S",
+        "Q62L",
+        "M365S",
+        "L366S",
+        "S368E",
+        "E386D",
+        "V406S"
+      ]
+    },
+    "hydra_soloist": {
+      "surface_mutated_of_36": 16,
+      "surface_divergence_pct": 44.4,
+      "base_esm2_3d_globe_drift_A": 0.465,
+      "base_esm2_order_delta": 0.111,
+      "sample_mutations": [
+        "T50S",
+        "S53A",
+        "L54Q",
+        "E58S",
+        "Q62L",
+        "M365S",
+        "L366Q",
+        "S368E",
+        "E386D",
+        "V406S"
+      ]
+    },
+    "random12_head_ctrl": {
+      "surface_mutated_of_36": 17,
+      "surface_divergence_pct": 47.2,
+      "base_esm2_3d_globe_drift_A": 0.504,
+      "base_esm2_order_delta": 0.21,
+      "sample_mutations": [
+        "T50D",
+        "S53A",
+        "L54Q",
+        "E58Q",
+        "Q62L",
+        "M365S",
+        "L366Q",
+        "S368E",
+        "K384S",
+        "E386D"
+      ]
+    }
+  }
+}

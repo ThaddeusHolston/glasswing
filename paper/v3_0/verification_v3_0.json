@@ -1,0 +1,375 @@
+{
+ "started_utc": "2026-12-16T19:39:17.688332+00:00",
+ "lean": {
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "theorems": 45,
+  "dependencies": {
+   "run_join": [
+    "propext",
+    "Quot.sound"
+   ],
+   "legal_join": [
+    "propext"
+   ],
+   "alexandrov_causal_diamond_kernel_sound": [
+    "propext",
+    "Quot.sound"
+   ],
+   "causal_diamond_excise_commutes": [
+    "propext",
+    "Quot.sound"
+   ],
+   "diamond_reduces_search_domain": [
+    "propext",
+    "Quot.sound"
+   ],
+   "dual_telescope": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "cube_size": [
+    "propext"
+   ],
+   "tally_add": [
+    "propext",
+    "Quot.sound"
+   ],
+   "tally_le": [],
+   "fork_sum": [
+    "propext",
+    "Quot.sound"
+   ],
+   "zero_value": [
+    "propext"
+   ],
+   "fork_hit": [
+    "propext",
+    "Quot.sound"
+   ],
+   "twice_budget": [
+    "propext",
+    "Quot.sound"
+   ],
+   "by_size": [
+    "propext",
+    "Quot.sound"
+   ],
+   "by_degree": [
+    "propext",
+    "Quot.sound"
+   ],
+   "signed_multilinear_count": [
+    "propext",
+    "Quot.sound"
+   ],
+   "fixed_width_converse": [
+    "propext",
+    "Quot.sound"
+   ],
+   "add_sub": [
+    "propext",
+    "Quot.sound"
+   ],
+   "propagation": [
+    "propext",
+    "Quot.sound"
+   ],
+   "additive_boundary_transport": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "nonlinear_port_countermodel": [
+    "propext"
+   ],
+   "pure_read_restoration": [
+    "propext",
+    "Quot.sound"
+   ],
+   "fresh_key_continuation": [
+    "propext",
+    "Quot.sound"
+   ],
+   "duplicate_separation": [
+    "propext",
+    "Quot.sound"
+   ],
+   "pack_correct": [
+    "propext",
+    "Quot.sound"
+   ],
+   "carry_exact": [
+    "propext",
+    "Quot.sound"
+   ],
+   "carry_range": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "total_sum": [
+    "propext",
+    "Quot.sound"
+   ],
+   "perm_sum": [
+    "propext",
+    "Quot.sound"
+   ],
+   "tree_invariance": [
+    "propext",
+    "Quot.sound"
+   ],
+   "single_rne_bound": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "conservation": [
+    "propext",
+    "Quot.sound"
+   ],
+   "wall_F11": [
+    "propext",
+    "Quot.sound"
+   ],
+   "cube_distinct": [
+    "propext",
+    "Quot.sound"
+   ],
+   "countermodel_with_gain": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "receipt_conflict_preserves_bank": [
+    "propext"
+   ],
+   "conjugate_homomorphism": [],
+   "double_gauge_cancellation": [],
+   "tangent_ratio_cross_product": [
+    "propext"
+   ],
+   "tangent_sign": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "factor_transfer": [
+    "propext",
+    "Quot.sound"
+   ],
+   "gram_isometry": [],
+   "protected_shift": [
+    "propext",
+    "Quot.sound"
+   ],
+   "residual_transport": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+   ],
+   "decay_denominator": [
+    "propext",
+    "Quot.sound"
+   ]
+  },
+  "exit": 0,
+  "prefix_bytes": 20544,
+  "prefix_sha256": "406963e7b6a3b15c232e58c3a3b0bb30d74b534ee7eef1f9d4e3d4f2ec3bb9c2"
+ },
+ "tex": {
+  "occurrences": 871,
+  "bound": 871,
+  "unique": 693,
+  "defined": 800,
+  "references": 21
+ },
+ "cpu_studies": 18,
+ "scientific_hashes": {
+  "R1": "b9ef233b0beb1999ff26afe6a2b622df6c8332331aee72f37a43e2456c0db033",
+  "R2": "76d5261db5cb097cb890eab76a0d29f4bf90020e5cedf40956e5077027d440bc",
+  "R3": "91824e0dd2ea8c8eb313dbb484a305e45555b2f488769361678e5799a9ac2c13",
+  "S1": "05a5f005d4364b8e09b3d30726d87a4646f0c6cb17fd1e20981b4bfa5ab452f4",
+  "S2": "d8fde4d9a1ea9f977d6d70106fe3538fa4b9e9aa35fda9a7c0fed91eca828f94",
+  "S3": "08c568f4685ebd90b150f8e701b805f290c80529ef80cf2e9c4c30c6a9117717",
+  "S4": "ea885b3fc207c5c2adee12d59110173bae0bfde597b31327ddf9440c7cdc7b44",
+  "environment": "d734983895166555b0003dcd9d10241cac4266349c9c7527cc6f29ab46fed2aa",
+  "extension44": "ad502cea9658332628a98fcf16943f5da7d8006c1aa6b5bf9bed397948def872",
+  "gqa": "9b3d29b417d6e02f498e5ea1e33d3a681750af10889c6d85607c159649a52c86",
+  "group42": "414364232f0c423db73b8964ce2d31307d8c3b473ae9de9a814a39b9eca52076",
+  "group43": "b5a5ae649db66f5c2b937a787e1e0a91e5e6ff9569a23a04df7d96b6819b2174",
+  "group44": "692fd66abaf8177afdb7494c4a998677142ee693b0ce7783052852d2b8c1fcfa",
+  "head_audit": "5aae568256ed92ff9a6efe00dc9aae85f920ba5d208468225b8b7eaca51e4619",
+  "literal42": "0bb577ccc602f093702e5548e6dc040db0ef5eb28fd32eb5338c27987266cfb1",
+  "literal43": "a5169774e70b458a7bdfe3373ca7ac2c2c8b299de9d513600cab7bd03326fc6a",
+  "literal44": "b6b8e9b6a2caba56938ffa3b5702c7b0b5ff7f1db403487e193cfa11f543b33b",
+  "neck": "ca374f8c2a220e97a4d84574c16f9998c101dd01f68d2e59722179cdaac22477",
+  "readout_audit": "f8551051c5cf98f818d4560da53ddeb8fa12aa9c427591bc5b7fe8b690e59995"
+ },
+ "local_seconds": 1064.5003677999994,
+ "source_digests": 42,
+ "atomic": [
+  [
+   6,
+   "NH1-OD2",
+   2.9261762011369026,
+   6.26392197796237,
+   5.705820108888819
+  ],
+  [
+   7,
+   "OG1-OD1",
+   4.867636568448798,
+   6.179442559398056,
+   5.705820108888819
+  ],
+  [
+   9,
+   "NE-OE2",
+   2.271161033326347,
+   8.513828883563493,
+   7.554696126919996
+  ]
+ ],
+ "pdf": {
+  "neurips": {
+   "exit": 0,
+   "pages": 25,
+   "body": 9,
+   "references": 10,
+   "appendices": [
+    11,
+    13,
+    16,
+    19,
+    20,
+    22
+   ],
+   "figures": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "sha256": "132263d1e87547ded385d909dcd84cc7d8e5f7b0fca54e6ff9f2daf7febc047c",
+   "checklist": 16,
+   "rendered": 25,
+   "warnings": []
+  },
+  "preprint": {
+   "exit": 0,
+   "pages": 28,
+   "body": 15,
+   "references": 16,
+   "appendices": [
+    17,
+    19,
+    22,
+    25,
+    26,
+    28
+   ],
+   "figures": [
+    5,
+    7,
+    8,
+    11,
+    13,
+    14
+   ],
+   "sha256": "9d376102cb43959fc4b443b0bc11a246632a971335a1073d6e71107a0303bd9e",
+   "checklist": 0,
+   "rendered": 28,
+   "warnings": []
+  }
+ },
+ "visual_pages": 53,
+ "supplement": {
+  "zip_sha256": "9685bcdb3bb9512d863c8ba0617b3eee55bf24678f3fadf39d590c43e8d7f7d5",
+  "entries": 43,
+  "clean_folder": "verified_67y6qgdx",
+  "exit": 0,
+  "identical_review_pixels": true,
+  "matched_cpu_driver_files": 11,
+  "clean_summary_sha256": "c13b5d82026bd808176fc90bec7cda2fdad0cb5cb2cf25fa3fe5bc3388b1e5cb",
+  "cold_seconds": 1001.2018451999975
+ },
+ "protected_files": 13660,
+ "exit": 0,
+ "protected_unchanged": true,
+ "full_inventory_identical": false,
+ "tree_difference": {
+  "removed": [],
+  "modified": [],
+  "added": [
+   "glasswing_lab/v10_crystal_math/gcry_format.py",
+   "glasswing_lab/v10_crystal_math/math_harvest_deepseek_prover_v2_7b_results.json",
+   "glasswing_lab/v10_crystal_math/math_harvest_deepseek_r1_distill_qwen_32b_results.json",
+   "glasswing_lab/v10_crystal_math/peregrine_math_v01.py",
+   "glasswing_lab/v10_crystal_math/peregrine_math_v01_benchmark.json",
+   "glasswing_lab/v10_crystal_math/peregrine_math_v01_certified_proofs.lean",
+   "glasswing_lab/v10_crystal_math/run_math_crystal_harvester_modal.py",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C00_Alien_S4_SO3_380sc.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C01_Mod7_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C02_Mod9_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C03_Mod7_Mul.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C04_Mod7_Pow.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C05_CRT_Z2xZ5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C06_Primality_Balanced.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C07_NonAbelian_S3.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C08_Dihedral_D4.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C09_Quaternion_Q8.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C10_MatrixDet_F5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C11_PolyDerivative.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C12_FibonacciRecurrence_Mod9.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C13_Boolean_DeMorgan.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C14_Symbolic_Swap_S2.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C15_NumberLine_LogManifold.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C16_Divisibility_HasseLattice.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C17_Lean4_Tactic_Continent.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/C18_Math_ProofBug_Polygraph.gcry",
+   "glasswing_lab/v10_crystal_math/vault/MASTER_BEST_OF_BREED/MASTER_VAULT_MANIFEST.json",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C01_Mod7_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C02_Mod9_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C03_Mod7_Mul.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C04_Mod7_Pow.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C05_CRT_Z2xZ5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C06_Primality_Balanced.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C07_NonAbelian_S3.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C08_Dihedral_D4.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C09_Quaternion_Q8.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C10_MatrixDet_F5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C11_PolyDerivative.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C12_FibonacciRecurrence_Mod9.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C13_Boolean_DeMorgan.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C14_Symbolic_Swap_S2.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C15_NumberLine_LogManifold.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C16_Divisibility_HasseLattice.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C17_Lean4_Tactic_Continent.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_prover_v2_7b/C18_Math_ProofBug_Polygraph.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C01_Mod7_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C02_Mod9_Add.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C03_Mod7_Mul.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C04_Mod7_Pow.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C05_CRT_Z2xZ5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C06_Primality_Balanced.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C07_NonAbelian_S3.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C08_Dihedral_D4.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C09_Quaternion_Q8.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C10_MatrixDet_F5.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C11_PolyDerivative.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C12_FibonacciRecurrence_Mod9.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C13_Boolean_DeMorgan.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C14_Symbolic_Swap_S2.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C15_NumberLine_LogManifold.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C16_Divisibility_HasseLattice.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C17_Lean4_Tactic_Continent.gcry",
+   "glasswing_lab/v10_crystal_math/vault/deepseek_r1_distill_qwen_32b/C18_Math_ProofBug_Polygraph.gcry",
+   "glasswing_lab/v10_crystal_math/vault/glasswing_rung1_mined/C00_Alien_S4_SO3_380sc.gcry",
+   "glasswing_lab/v10_optimality_calculus/NeuralOptimalityCalculus.lean"
+  ],
+  "original_hashes_unchanged": true
+ },
+ "finished_utc": "2026-12-16T19:39:53.074186+00:00"
+}
