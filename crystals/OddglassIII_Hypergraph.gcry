@@ -1,0 +1,86 @@
+{
+  "continent": "quantum_error_correction",
+  "crystal_id": "OddglassIII_Hypergraph",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Integer parity-cut update and two benchmark ROMs. SHA-bound to the executable, inputs and evidence via manifest.json.",
+  "invariants": {
+    "common_fault_cancellation": true,
+    "delsha_zero": true,
+    "integer_deployment": true,
+    "neural_weights": 0,
+    "strict": true
+  },
+  "labels": [
+    "odd-hypercuts",
+    "Willow",
+    "Gross",
+    "MW-E6"
+  ],
+  "metrics": {
+    "compression_vs_donor_x": 3.8,
+    "g1_accept": 100000,
+    "g1_errors": 0,
+    "g3_accept": 99998,
+    "g3_errors": 0,
+    "gross_uniform_audit": 2500,
+    "lean_theorems": 18,
+    "n_scalars": 21,
+    "w10_accept_20": 23813,
+    "w10_accept_64": 32878,
+    "w10_errors": 799,
+    "w13_accept_20": 14723,
+    "w13_accept_64": 24726,
+    "w13_errors": 1128,
+    "willow_audit": 2500
+  },
+  "params": {
+    "analytic": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        64,
+        64,
+        64,
+        1
+      ]
+    ],
+    "denominators": [
+      20,
+      64
+    ],
+    "gross_distance": 12,
+    "gross_radius": 5,
+    "growth_limit": 32,
+    "rates": [
+      64,
+      51,
+      51,
+      2
+    ],
+    "scale": 1000000,
+    "search_nodes": 16000,
+    "thresholds": [
+      40,
+      68
+    ]
+  },
+  "provenance": {
+    "donor_params": 80,
+    "donor_sha256": "9b6427c1fba76770f765491abd9ae2330bbebdd4a46649ec31b1f6329d90bec1",
+    "gross": "arXiv:2308.07915 Eq.16 Table 7",
+    "harvest_timestamp_utc": "2026-12-17T06:55:45Z",
+    "manifest_sha256": "87605b1dde013f66485ddb12ac613c1399d90af63a571f4f5a504dbd90f0bb91",
+    "training": "128 artificial masks",
+    "willow_doi": "10.5281/zenodo.13273331"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "1e16d001d870452203611b779a5697324d1deb8f01267aa6baa2faf0114a3dc5",
+    "zero_neural_weights": true
+  }
+}

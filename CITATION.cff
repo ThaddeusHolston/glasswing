@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use Project Glasswing, the Lean 4 formal proofs, or the five-paradigm Neural Crystallography datasets in your research, please cite this artifact."
 type: software
-title: "Project Glasswing: Neural Crystallography Across Five Paradigms (25M to 763B)"
-version: "1.0.0"
-date-released: "2026-12-16"
+title: "Project Glasswing v4.0.0: Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining"
+version: "4.0.0"
+date-released: "2026-12-17"
 license: MIT
 authors:
   - family-names: "Holston"
@@ -20,15 +20,21 @@ keywords:
   - "Protein Language Models"
   - "State-Space Models"
   - "Next-Concept Modeling"
+  - "Quantum Error Correction"
+  - "Nuclear Fusion"
+  - "Recursive Crystal Mining"
 abstract: >-
-  Project Glasswing introduces a non-destructive (DelSHA == 0), formally
-  verified framework for Neural Crystallography across five distinct neural
-  paradigms spanning 25M to 763B parameters: causal autoregressive transformers
-  (GPT-2 124M, SmolLM2-135M, Qwen2.5-7B/32B, DeepSeek-R1-Distill-32B, and
-  DeepSeek-V4.1-Flash-1214 763B MoE), bidirectional protein transformers plus
-  all-atom 3D diffusion (ESM-2 650M/3B + Boltz-2 v2.2.1 on human cardiac PKP2),
-  pure 0%-attention state-space models (Falcon-Mamba-7B), 10%-attention hybrids
-  (Granite-4.0-h-micro), and non-autoregressive parallel coarse-to-fine models
-  (Stanford Next-Concept Modeling). Includes 40+ Lean 4 theorems, reproducible
-  CPU/GPU experiment scripts, SHA-256 verified JSON receipts, all-atom Boltz-2
-  mmCIF structures, and standalone interactive visualizers.
+  Project Glasswing v4.0.0 introduces a non-destructive (DelSHA == 0), formally
+  verified framework for Neural Crystallography and exact-integer .gcry crystal
+  mining across five neural paradigms (25.5M to 763B parameters: GPT-2, SmolLM2,
+  Gemma-2-2B-IT, Qwen2.5-7B/32B, DeepSeek-R1-32B, DeepSeek-V4.1-Flash-1214 763B,
+  ESM-2 650M/3B + Boltz-2 on cardiac PKP2, Falcon-Mamba-7B, Granite-4 Hybrid,
+  and Stanford NCM) plus three frontier physical domains: Full-Stack Zero-Float
+  Quantum Computing Silicon (SU4-ATLAS, CRYO-ANVIL, ODDGLASS-II/III/IV,
+  T-CRYSTAL), Project Helios Real-Data Nuclear Fusion Atlases & Reverse-Noether
+  Invariants (UKAEA MAST, JET QuaLiKiz, 495k 3D Stellarators/QUASR), and
+  Project ALCHEMIST-1000 (1,000-generation Recursive Crystal Mining beating a
+  174k-param Deep ResNet with zero collapse, zero neural weights, and zero
+  floats). Includes 12 Pure-Init Lean 4.37.0 modules (259 theorem declarations),
+  9 signed .gcry crystals, SHA-256 verified JSON receipts, Boltz-2 mmCIF
+  structures, and 5 standalone zero-CDN interactive visualizers.

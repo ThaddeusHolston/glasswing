@@ -1,0 +1,73 @@
+{
+  "project": "Project Helios Mission 3 \u2014 Bare-Metal Zero-Libc C99 & Verilog-2001 State-2 Curved Atlas Silicon",
+  "elapsed_seconds": 5.82,
+  "total_unseen_designs_bit_verified": 118670,
+  "total_mismatches": 0,
+  "hardware_build": {
+    "c_file": "glasswing_lab/v11_helios_fusion\\helios_curved_atlas_silicon.c",
+    "dll_file": "glasswing_lab/v11_helios_fusion\\helios_curved_atlas_silicon.dll",
+    "dll_bytes": 658944,
+    "verilog_file": "glasswing_lab/v11_helios_fusion\\helios_curved_atlas_silicon.v",
+    "compile_seconds": 1.62,
+    "fpga_100mhz_cycles_pyqsc": 48,
+    "fpga_100mhz_ns_pyqsc": 480
+  },
+  "pyqsc_silicon": {
+    "n_unseen_verified": 49006,
+    "evals_benchmarked": 1960240,
+    "native_ns_per_design": 449.56,
+    "native_mhz": 2.22,
+    "native_8core_ns_per_design": 131.7,
+    "native_8core_mhz": 7.59,
+    "chart_mismatches": 0,
+    "max_int_diff_vs_python_lean": 0,
+    "max_abs_phi_mwe6": 25000000,
+    "max_abs_w_mwe6": 24484210,
+    "worst_case_acc_bound": 22035789000000000,
+    "int64_overflow_impossible": true,
+    "native_metrics": {
+      "iota_r2": 0.98889,
+      "elong_r2": 0.8904,
+      "qs_auroc": 0.86144
+    }
+  },
+  "quasr_silicon": {
+    "n_unseen_verified": 49664,
+    "evals_benchmarked": 1986560,
+    "native_ns_per_design": 300.87,
+    "native_mhz": 3.32,
+    "native_8core_ns_per_design": 100.82,
+    "native_8core_mhz": 9.92,
+    "chart_mismatches": 0,
+    "max_int_diff_vs_python_lean": 0,
+    "max_abs_phi_mwe6": 53746614,
+    "max_abs_w_mwe6": 22268271,
+    "worst_case_acc_bound": 37102169142416214,
+    "int64_overflow_impossible": true,
+    "native_metrics": {
+      "lorentz_r2": 0.6911,
+      "bn_r2": 0.70605,
+      "hiperf_auroc": 0.92029
+    }
+  },
+  "jet_silicon": {
+    "n_unseen_verified": 20000,
+    "evals_benchmarked": 800000,
+    "native_ns_per_design": 785.33,
+    "native_mhz": 1.27,
+    "native_8core_ns_per_design": 247.25,
+    "native_8core_mhz": 4.04,
+    "chart_mismatches": 0,
+    "max_int_diff_vs_python_lean": 0,
+    "max_abs_phi_mwe6": 11937315,
+    "max_abs_w_mwe6": 28214156,
+    "worst_case_acc_bound": 18860870987343840,
+    "int64_overflow_impossible": true,
+    "native_metrics": {
+      "d_itg_r2_20k": 0.77983,
+      "d_etg_r2_20k": 0.31775,
+      "gamma_max_r2_20k": 0.75176,
+      "itg_auroc_20k": 0.95762
+    }
+  }
+}

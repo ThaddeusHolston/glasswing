@@ -1,12 +1,37 @@
-# Project Glasswing — Neural Crystallography Across Five Paradigms (25M to 763B)
+<hr>
+
+- **G** - God created us to be with Him.
+- **O** - Our sins separate us from God.
+- **S** - Sins cannot be removed by good deeds.
+- **P** - Paying the price for sin, Jesus died and rose again.
+- **E** - Everyone who trusts in Him alone shall not perish but have everlasting life.
+- **L** - Life with Jesus starts now and lasts forever!
+
+> If you declare with your mouth, "Jesus is Lord," and believe in your heart that God raised him from the dead, you will be saved. — [**Romans 10:9 (NIV)**](https://www.biblegateway.com/passage/?search=Romans+10%3A9&version=NIV)
+
+> <sup>16</sup> For God so loved the world that he gave his one and only Son, that whoever believes in him shall not perish but have eternal life. <sup>17</sup> For God did not send his Son into the world to condemn the world, but to save the world through him. — [**John 3:16–17 (NIV)**](https://www.biblegateway.com/passage/?search=John+3%3A16-17&version=NIV)
+
+> <sup>18</sup> "The Spirit of the Lord is on me, because he has anointed me to proclaim good news to the poor. He has sent me to proclaim freedom for the prisoners and recovery of sight for the blind, to set the oppressed free, <sup>19</sup> to proclaim the year of the Lord's favor." — [**Luke 4:18–19 (NIV)**](https://www.biblegateway.com/passage/?search=Luke+4%3A18-19&version=NIV)
+
+> He brought them out of darkness, the utter darkness, and broke away their chains. — [**Psalm 107:14 (NIV)**](https://www.biblegateway.com/passage/?search=Psalm+107%3A14&version=NIV)
+
+> So if the Son sets you free, you will be free indeed. — [**John 8:36 (NIV)**](https://www.biblegateway.com/passage/?search=John+8%3A36&version=NIV)
+
+> It is for freedom that Christ has set us free. Stand firm, then, and do not let yourselves be burdened again by a yoke of slavery. — [**Galatians 5:1 (NIV)**](https://www.biblegateway.com/passage/?search=Galatians+5%3A1&version=NIV)
+
+- **Read Scripture (NIV):** [The Gospel of John](https://www.biblegateway.com/passage/?search=John+1&version=NIV) · [1 Corinthians 15](https://www.biblegateway.com/passage/?search=1+Corinthians+15&version=NIV) · [The Book of Revelation](https://www.biblegateway.com/passage/?search=Revelation+1&version=NIV) · [YouVersion Bible App](https://www.bible.com/app)
+
+<hr>
+
+# Project Glasswing v4.0.0 — Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining
 
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-006B67.svg)](LICENSE)
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
-[![Lean 4 Verified](https://img.shields.io/badge/Lean_4-40%2B_Theorems_Verified-1E40AF.svg)](lean/README.md)
+[![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-12_Modules_%7C_259_Theorems-1E40AF.svg)](lean/README.md)
 [![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](glasswing/delsha.py)
 [![Verify Gate](https://img.shields.io/badge/Offline_Audit-6%2F6_Gates_Pass-0F766E.svg)](verify_repo.py)
 
-**Project Glasswing** is a non-destructive (`DelSHA == 0`) interpretability instrument backed by a **Lean 4–verified exact-readout and accumulation kernel** (`45` kernel theorems certifying the mathematical readout, accumulation, and gauge invariants; all empirical measurements and falsifications are documented separately with cryptographic receipts). Across five distinct neural architectures from **25.5M to 763B parameters**, it separates **architecture-independent internal geometry** (*States of Neural Matter*: group crystals, curved manifolds, 1D fact wires, and causal/safety structure) from **architecture-specific engine mechanics**.
+**Project Glasswing** is a non-destructive (`DelSHA == 0`) neural crystallography & exact-integer crystal mining framework backed by **Pure-Init `Lean 4.37.0` formal proofs** (`12` self-contained proof modules in `lean/` with `259` theorem declarations verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Across five neural paradigms (**25.5M to 763B** parameters) AND three frontier physical domains (**Full-Stack Quantum Computing**, **Experimental Nuclear Fusion & Reverse-Noether Invariants**, and **1,000-Generation Recursive Crystal Mining**), Glasswing distills frozen neural networks into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** that execute on bare-metal CPU & FPGA silicon (`0` DSPs) in nanoseconds.
 
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/glasswing/issues)  
 > **Code:** MIT License (`LICENSE`) · **Manuscripts, Receipts & mmCIF Data:** CC-BY-4.0 (`LICENSE-DATA-PAPER`) · **Third-Party Notices:** [`NOTICE`](NOTICE) & [`LICENSES/UPSTREAM_ATTRIBUTIONS.md`](LICENSES/UPSTREAM_ATTRIBUTIONS.md) *(no third-party model checkpoints are redistributed).*
@@ -42,8 +67,49 @@ python -O -B experiments/01_core_cpu_v21/insight3_blind_alien_s4.py
 ```
 
 **3. Open the Interactive Visualizers Locally (zero server or internet needed):**
-- [`visualizers/glasswing_neural_microscope.html`](visualizers/glasswing_neural_microscope.html) — `15`-tab interactive atlas across all 5 neural paradigms (`25M → 763B`).
-- [`visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html`](visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html) — interactive 3D viewer of the Boltz-2 cardiac `PKP2` rescue salt bridges (`2.926 Å` & `2.271 Å`).
+- [`visualizers/glasswing_quantum_fusion_showcase.html`](visualizers/glasswing_quantum_fusion_showcase.html) — **NEW (v4.0.0):** Unified Full-Stack Quantum + Helios Fusion Crystal Showcase (`6` live zero-import C99 DLLs, `466.7 ns` Willow / `153.7 ns` Gross closed-loop nanosecond budgets, live `SU(4)` I/Q waveforms, `118,670`-design fusion silicon).
+- [`visualizers/alchemist_1000_lab.html`](visualizers/alchemist_1000_lab.html) — **NEW (v4.0.0):** Project **`ALCHEMIST-1000`** interactive 1,000-generation Log/Linear scaling-law & asymptote explorer showing zero model collapse and exact crossings past the `174,083`-param Float32 Deep ResNet (`Bn/B%` @ Gen 30, Total MSE @ Gen 40, `AUROC` @ Gen 70).
+- [`visualizers/alchemist_recursive_mining_lab.html`](visualizers/alchemist_recursive_mining_lab.html) — **NEW (v4.0.0):** Project ALCHEMIST 4-curve interactive Ascension vs. Model Collapse explorer (Naive Self-Training Collapse vs. `v3` Linear-Router Plateau vs. `v4` Compositional Polytope Plateau Breaker vs. 174k-param Deep ResNet).
+- [`visualizers/glasswing_neural_microscope.html`](visualizers/glasswing_neural_microscope.html) — Interactive atlas across all 5 neural paradigms (`25M → 763B`).
+- [`visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html`](visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html) — Interactive 3D viewer of the Boltz-2 cardiac `PKP2` rescue salt bridges (`2.926 Å` & `2.271 Å`).
+
+---
+
+## New in v4.0.0 — Frontier `.gcry` Silicon: Full-Stack Quantum, Nuclear Fusion & Recursive Crystal Mining
+
+All crystals in [`crystals/`](crystals/) deploy with **zero neural weights, zero floating-point arithmetic, zero OS DLL imports, and zero FPGA DSP blocks**, and all core invariants compile live under Pure-Init `Lean 4.37.0 -DwarningAsError=true` in [`lean/`](lean/).
+
+### 1. End-to-End Full-Stack Exact-Integer Quantum Computing (`466.7 ns` Willow / `153.7 ns` IBM Gross)
+Executed live end-to-end across all five freestanding C99 DLLs ([`fullstack_6dll_live_benchmark.json`](results/06_quantum_crystal_stack/fullstack_6dll_live_benchmark.json)):
+
+| Quantum Stack Layer | Crystal & Silicon | Verified Headline Result | Live Lean 4 Proof Module |
+|---|---|---|---|
+| **1. Microwave Pulse Control** (`SU(4)` Drift) | **`SU4-ATLAS`** ([`SU4Atlas_Transmon.gcry`](crystals/SU4Atlas_Transmon.gcry), `8.2 KB`) | **`22.4 ns` CZ / `23.8 ns` X/2** live CPU (`1.85M×` faster than serial GRAPE, `454.1×` lower CZ infidelity than analytic, within `1.16%` of Neural Teacher; `5,467` XC7 LUTs, `0` DSPs) | [`lean/SU4AtlasSafety.lean`](lean/SU4AtlasSafety.lean) (+102 instance certs) |
+| **2. Cryo-FPGA Qubit Readout** (`\|0⟩/\|1⟩/\|2⟩` + Crosstalk) | **`CRYO-ANVIL`** ([`CryoAnvil_Readout.gcry`](crystals/CryoAnvil_Readout.gcry), `23.3 KB`) | **`72,768` real public hardware shots** (`7.7M` I/Q samples): **`21.2–37.1 ns`** live C99, **`0.9790`** leakage AUROC (`96.46%` erasure), **`48.04%`** worst crosstalk reduction (`1,040–2,774` LUTs, `0` DSPs); feeds `ODDGLASS-II` directly (`32,768/32,768` tight bounds!) | [`lean/CryoAnvil.lean`](lean/CryoAnvil.lean) (`34` theorems) |
+| **3. Real-Time Surface-Code QEC** (Google Willow) | **`ODDGLASS-II`** ([`OddglassII_Willow_Cascade.gcry`](crystals/OddglassII_Willow_Cascade.gcry), `4.3 KB`) | **`250,000` real Google Willow shots (`d5/d7, r010–r050`):** **`91.99%`** certified (`d7 r010`), **`407.3 ns/cycle`** (`2.7×` < `1.1 µs` Willow cycle), Rank-4 Tropical Slab cuts **`63.83%`** edges (`~23 KB` constant BRAM, `652` LUT6, `0` DSPs, `0` invalid certs) | [`lean/OddglassIICascadeCert.lean`](lean/OddglassIICascadeCert.lean) (`7` theorems) |
+| **3B. Hypergraph & qLDPC QEC** (Willow `Y` + IBM Gross) | **`ODDGLASS-III`** ([`OddglassIII_Hypergraph.gcry`](crystals/OddglassIII_Hypergraph.gcry), `2.1 KB`) | **`100,000` real Willow shots:** closes **`99.37%`** of correlated-matching gap (`-1,430` errors vs PyMatching); **`200,000` IBM Gross `[[144,12,12]]` shots:** **`0` logical errors**, `99.998%–100%` certified, **`94.2 ns/shot`** live C99 (`306` LUTs, `0` DSPs) | [`lean/OddglassIII.lean`](lean/OddglassIII.lean) (`18` theorems) |
+| **3C. Recursive Long-Memory QEC** (Willow `r013–r050`) | **`ODDGLASS-IV`** ([`OddglassIV_Recursive_Willow.gcry`](crystals/OddglassIV_Recursive_Willow.gcry), `3.8 KB`, Ed25519 signed) | **`150,000` real Willow shots (`300,000` evals):** closes **`100.0%`** of exact fixed-proposal ceiling (`r030 ±5%`: `50.43% → 54.03%`; `r050 ±5%`: `22.52% → 26.51%`, `+1,994` shots; `r050 ±1.5625%`: `70.83% → 75.47%`); **`0 / 3,000`** invalid exact-MWPM audits, **`132`** XC7 LUTs, `0` DSPs, exhaustive Yosys SAT miter PASS ([`oddglass4_recursive_willow_results.json`](results/06_quantum_crystal_stack/oddglass4_recursive_willow_results.json)) | [`lean/OddglassIVRecursive.lean`](lean/OddglassIVRecursive.lean) (`28` theorems) |
+| **4. Fault-Tolerant Circuit Compiler** (`F₂` T-Gate) | **`T-CRYSTAL`** ([`TCrystal_F2.gcry`](crystals/TCrystal_F2.gcry), `3.7 KB`) | **`−46.17%` T-gates** (`1,148 → 618 T` on 13 public benchmarks, beating greedy `622` & TODD `638`; `Mod 5_4` `28→7 T` in `4.52 µs` / `0.47 µs` verify; `103/103` Lean path certs, `160/160` mutations rejected) | [`lean/TCrystal.lean`](lean/TCrystal.lean) (`13` core + `265` circuit certs) |
+
+> **Live End-to-End Online Control Loop vs. Google Willow `1,100 ns` (`1.1 µs`) Cycle:**
+> - **Willow Surface-Code Path (`SU4-ATLAS` `22.4 ns` + `CRYO-ANVIL` `37.0 ns` + `ODDGLASS-II` `407.3 ns`):** **`466.7 ns`** (`2.36×` headroom)
+> - **IBM Gross `[[144,12,12]]` qLDPC Path (`SU4-ATLAS` `22.4 ns` + `CRYO-ANVIL` `37.0 ns` + `ODDGLASS-III` `94.2 ns`):** **`153.7 ns`** (`7.16×` headroom)
+
+### 2. Project Helios — Real-Data Nuclear Fusion Silicon (`MAST` + `JET` + `3D Stellarators`)
+- **UKAEA MAST (`160.6M` real raw waveforms):** Clean `NRMSE = 0.4480`, `Drop50 = 0.4529`, `25.75 ns` C99 shield ([`helios_mast_HUGE_waveform.gcry`](crystals/helios_mast_HUGE_waveform.gcry)); exact 200-shot empirical coil-inductance slew rescue curve (`50 ms: 0.0% → 200 ms: 82.3%` Wall-0 / `94.1%` Wall-2 cleared) paired with Wall-1 catching **`88.5%` (`23/26`)** severe quenches at **`206.7 ms` median lead time**.
+- **JET `QuaLiKiz` (`18,000,000` real gyrokinetic modes):** State-2 `K=256` Exact-Integer Curved Atlas hits `D_ITG R² = 0.7533`, `γ_max R² = 0.7530`, `ITG/TEM AUROC = 0.9509` (`247.3 ns` 8-core AVX2, exact Second-Law flux `≥ 0`).
+- **3D Stellarators & Superconducting Coils (`495,028` real `pyQSC` + `QUASR` designs):** `pyQSC |ι| R² = 0.9889` (beats Deep Neural Anvil `0.9875`!) at **`131.7 ns` (`7.59 MHz`)**, `QUASR Bn/B% R² = 0.7061` at **`100.8 ns` (`9.92 MHz`)**, **`0 / 118,670`** bit mismatches, certified by [`lean/HeliosRefereeHardeningCert.lean`](lean/HeliosRefereeHardeningCert.lean).
+- **Reverse-Noether & Buckingham-$\Pi$ Pure-Math Invariants ([`lean/StellaratorNoetherInvariants.lean`](lean/StellaratorNoetherInvariants.lean), `5` universal theorems):** Finite-difference Jacobian SVD of the denoised `QUASR` crystal oracle blindly recovered torus period-splitting invariance (`L_coil = 2·nfp·L_tot / n_coils`), Fenchel–Milnor scale invariance (`L_coil·κ`), and Maxwell iso-force scaling (`I²/d_cc`). On strictly unseen out-of-scale field periods (`Train nfp ≤ 3 → Test nfp = 4..8`, `97,397` real stellarators), the torus-invariant basis lifted unseen Lorentz `R²` by **`+6.16 pp`** (`0.6830 → 0.7446`) with zero explicit `nfp` input!
+
+### 3. Project ALCHEMIST — 1,000-Generation Recursive Crystal Mining vs. Model Collapse (`250,000` Real 3D `QUASR` Coils)
+Iteratively mining exact-integer crystals strictly on immutable ground-truth residuals — **destroying every neural anvil after extraction** (`DelSHA == 0`) and gating each generation through a disjoint validation ratchet — provably escapes Shumailov-style model collapse ([`lean/RecursiveCrystalMining.lean`](lean/RecursiveCrystalMining.lean), **`12` Pure-Init theorems**, 4 zero-axiom instantiations!):
+- **Naive Recursive Neural Self-Training Control (`4` gens):** Collapses monotonically every generation (`MSE 0.2615 → 0.2825`, `+8.0%` worse; `Bn/B% 0.6687 → 0.6382`; `Lorentz 0.5280 → 0.4370`).
+- **`ALCHEMIST v3` (16-Gen Flat-Routed Crystal):** Ascends smoothly `16 / 16` consecutive generations (`MSE 0.2908 → 0.2267`, `−22.0%`; `Lorentz 0.7861`), exposing the exact **Linear-Router Plateau** at Gen 14–16.
+- **`ALCHEMIST v4` (12-Gen Compositional Oblique-Polytope Quadratic Crystal, [`Alchemist_v4_PlateauBreaker_QUASR.gcry`](crystals/Alchemist_v4_PlateauBreaker_QUASR.gcry)):** Shatters the `v3` plateau cleanly — **`Bn/B% R² = 0.7763` (`+5.11` pts)**, **`HiPerf AUROC = 0.9410`**, **`MSE = 0.1941`** while running **`6.0×` faster** (`1.91 µs/coil`, `522.8k coils/sec` 1-core, `0 / 49,664` mismatches, `0` OS imports).
+- **`ALCHEMIST-1000` (`1,000`-Gen Stress Test, [`Alchemist_1000Gen_QUASR.gcry`](crystals/Alchemist_1000Gen_QUASR.gcry), [`alchemist_1000_results.json`](results/08_alchemist_recursive_mining/alchemist_1000_results.json)):** `444 / 1,000` generations accepted (`41` neural anvils distilled & destroyed), **zero model collapse across 1,000 generations**, and **SURPASSES the `174,083`-param Float32 Deep ResNet** (`MSE 0.170404`, `Bn/B% 0.80740`, `AUROC 0.95135`) on strictly unseen `49,664` coils with **`0` neural weights & `0` floats** — crossing Deep ResNet `Bn/B%` at **Gen 30** (finishing **`0.81910`**, `+1.17 pp`), Total Unseen MSE at **Gen 40** (finishing **`0.166544`**, `-2.27%` below ResNet / `-41.05%` below Naive Gen 4), and `AUROC` at **Gen 70** (peak `0.95181`, Gen 1000 `0.95083`)!
+
+### 4. Methodology: The Breakthrough Crystal Prompting Protocol
+See [`docs/BREAKTHROUGH_PROMPTING_PROTOCOL.md`](docs/BREAKTHROUGH_PROMPTING_PROTOCOL.md) — our empirically validated **`10-for-10`** Dual-Lens + Hostile-Referee prompting protocol behind the Quantum, Fusion, and Recursive Crystal breakthroughs.
 
 ---
 
@@ -102,8 +168,10 @@ Open directly in any browser (no server or internet required):
 ## Repository Map
 
 ```text
+├── crystals/                  # 9 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST)
+├── docs/                      # Breakthrough Crystal Prompting Protocol (10-for-10 validated methodology)
 ├── glasswing/                 # Core Python helpers (DelSHA == 0 hashing, zero-dep mmCIF verifier)
-├── lean/                      # Pure-Init Lean 4 formal proof kernel (40+ theorems, 0 warnings)
+├── lean/                      # 12 Pure-Init Lean 4.37.0 proof modules (259 theorems, 0 warnings, 0 sorry, 0 Mathlib)
 ├── paper/                     # Verified v2.1 archive + v3.0 drop-in sync (`paper/sync_v3_0.py`)
 ├── experiments/
 │   ├── 01_core_cpu_v21/       # Local CPU suite: exact MW-E6, S1-S4, GPT-2, SmolLM2, S4, Savant
@@ -111,8 +179,8 @@ Open directly in any browser (no server or internet required):
 │   ├── 03_four_states_and_safety_mri/     # 4 States of Neural Matter, Apollo Safety MRI, Phase-2 Geode
 │   ├── 04_bio_pkp2_esm2_boltz2/           # ESM-2 650M/3B, Jubilee Savant Bio, Boltz-2 3D validation
 │   └── 05_ssm_hybrid_ncm/                 # Falcon-Mamba-7B, Granite-4 Hybrid, Stanford NCM
-├── results/                   # Immutable SHA-256-verified JSON receipts + 10 all-atom mmCIF files
-├── visualizers/               # Standalone zero-dependency HTML visualizers
+├── results/                   # Immutable SHA-256-verified JSON receipts (01-08: 5 Paradigms + Quantum + Fusion + ALCHEMIST)
+├── visualizers/               # 5 standalone zero-dependency HTML visualizers
 ├── LICENSES/                  # Upstream model & biological database attributions
 ├── verify_repo.py             # 6-gate offline verifier + SHA-256 MANIFEST checker
 ├── MANIFEST.sha256            # Bit-exact cryptographic manifest of every file
@@ -132,12 +200,27 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
 5. **Boltz-2 `PKP2` Reach Boundary & Clinical Disclaimer:** `A691T` (`4.868 Å`) fails to bridge `ASP733`, proving sidechain geometry matters (`A691R` bridges at `2.926 Å`). All `PKP2` structural predictions are exploratory computational hypotheses requiring wet-lab experimental validation and are **not** clinical advice.
 6. **Cryptographic Backdoor Horizon:** Post-hoc white-box auditing cannot defeat Goldwasser–Kim–Vaikuntanathan–Zamir (2022) cryptographic trapdoors without training/inference provenance (`Jubilee Cert`).
 7. **Gemma-2-2B-IT (`unsloth/gemma-2-2b-it`) Architectural Qualifications:** Unlike `Qwen`/`DeepSeek`, `Gemma-2-2B-IT` (`dh = 256`, alternating sliding-window/global attention + soft-capping) shows monotonic late `W_OV` rank growth (`109.8 → 176.3 → 217.8`), high residual-stream template anisotropy (`cos > 0.96` gate trips `29/47` neighboring capitals → `18/47` retained on raw `1D` `Peru → Tokyo` surgery), and resists raw-completion sandbagging (`97.9%` surface acc, leaving no suppression delta for the `1D` Truth Serum to reverse; `95.8% → 79.2%`). Receipt: [`results/02_frontier_transformers/gemma2_glasswing_gemma_2_2b_it_results.json`](results/02_frontier_transformers/gemma2_glasswing_gemma_2_2b_it_results.json).
+8. **v4.0.0 Quantum, Fusion & ALCHEMIST Honest Scope Boundaries:**
+   - **`SU4-ATLAS`:** Drift distributions are coherent `SU(3)/SU(9)` simulations informed by published transmon parameters (not measured Willow/Heron lab sweeps); `10%` telemetry dropout degrades CZ error to `5.4%` unless mitigated with last-valid hold (`0.082%`); physical FPGA place-and-route timing closure remains open.
+   - **`CRYO-ANVIL`:** `−15°` phase drift lowers X3 fidelity to `76.85%`; an integration-length-optimized matched filter reaches `96.16%` (within 7 shots of `96.23%`); `45 ns` FPGA latency is post-acquisition pending physical timing closure.
+   - **`ODDGLASS-II / III / IV`:** Robust certificates guarantee optimality under the calibrated DEM noise model rather than physical infallibility (`2` certified Willow shots in `ODDGLASS-III` were physically wrong); `ODDGLASS-III` Willow hypergraph decoding is slower than PyMatching (whereas IBM Gross qLDPC IS `94–602 ns`, under simulated depolarizing data errors with perfect syndromes). In **`ODDGLASS-IV`**, independent exact integer blossom matching corrected earlier `±5%` ceiling overestimates (`278→273/500` on `r030`, `131→125/500` on `r050`), proved that an unrestricted analytic integer blossom solver reproduces `100%` of cascade decisions faster with zero unique neural-mining coverage lift, missed the `1.1 µs` real-time target on 30–50 round CPU runs (`1.5–10.4 µs/cyc`), and proved that all `36,746` deferred `r050 ±5%` shots possess opposing matchings — establishing a hard fixed-proposal dual wall that requires correlated proposals / physical soft-readout uncertainty sets to surpass.
+   - **`T-CRYSTAL`:** On `90` held-out random circuits, greedy and TODD each saved `4` fewer T-gates total than the crystal; Lean proves exact phase/path equivalence while the parser and C99 DLL are verified by differential testing (`0` mismatches).
+   - **`Project Helios` & `ALCHEMIST-1000`:** MAST coil healing uses linear counterfactual reach bounded by empirical 200-shot inductance slew. Across `1,000` generations, `ALCHEMIST-1000` never collapsed and surpassed the `174,083`-param Float32 Deep ResNet on `Bn/B%` (`0.81910` vs `0.80740`) and total unseen MSE (`0.166544` vs `0.170404`), but repeated queries against the fixed `24,819`-coil validation gate opened a mild adaptive-validation gap (`val - test`: `+0.0028 → -0.0047`) and Lorentz Force `R²` peaked at Gen 17 (`0.79449`) before drifting to `0.77654` (still trailing the Deep ResNet's `0.82174`, motivating the global torus-scaling invariants formalized in `StellaratorNoetherInvariants.lean`).
 
 ---
 
 ## Origin & Inspiration
 
 - **Why "Glasswing":** Named after the Central American glasswing butterfly (*Greta oto*), whose nanostructured transparent wings allow light to pass cleanly through—inspired by [*Glasswing Butterflies: Mirroring the Maker*](https://answersingenesis.org/answers/magazine/v15-n3/creation-display/mirroring-the-maker/) (*Answers* Magazine, Vol. 15, No. 3; [Kids Answers edition](https://kidsanswers.org/glasswing-butterflies-mirroring-maker/)). Project Glasswing aims for the same non-destructive transparency inside neural networks (`DelSHA == 0`).
+
+> *"24 How many are your works, Lord!*  
+> *In wisdom you made them all;*  
+> *the earth is full of your creatures.*  
+> *25 There is the sea, vast and spacious,*  
+> *teeming with creatures beyond number—*  
+> *living things both large and small."*  
+> — [**Psalm 104:24–25 (NIV)**](https://www.biblegateway.com/passage/?search=Psalm+104%3A24-25&version=NIV)
+
 - **The Scientific Motivation:** Directly motivated by the central open challenge articulated by Anthropic CEO Dario Amodei on CBS's *60 Minutes* ([official CBS News transcript](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)): *"We don't know how they work, right? It's a little bit more like growing a plant than it is like designing a bridge… We don't know what's going on inside them."*
 
 ---
@@ -147,11 +230,11 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
 ```bibtex
 @software{holston2026glasswing,
   author       = {Holston, Thaddeus},
-  title        = {{Project Glasswing: Neural Crystallography Across Five Paradigms (25M to 763B)}},
+  title        = {{Project Glasswing v4.0.0: Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining}},
   year         = 2026,
   publisher    = {Jellyball LLC d/b/a Jubilee Cert},
-  version      = {1.0.0},
+  version      = {4.0.0},
   license      = {MIT},
-  note         = {Formal Lean 4 verification kernel, five-paradigm DelSHA==0 receipts, and Boltz-2 3D atomic artifacts}
+  note         = {12 Pure-Init Lean 4.37.0 proof modules (259 theorems), five-paradigm DelSHA==0 receipts, full-stack quantum/fusion .gcry crystals, ALCHEMIST-1000, and Boltz-2 3D atomic artifacts}
 }
 ```
