@@ -1,0 +1,24 @@
+Project Glasswing — Third-Party & Content Licensing Notices
+
+1. Code License (MIT):
+   All original Python scripts, Lean 4 formal proofs, HTML visualizers, and
+   verification tooling authored for this repository are licensed under the
+   MIT License (see `LICENSE`).
+
+2. Manuscripts, Receipts & Structural Data License (CC-BY-4.0):
+   Original manuscripts, JSON receipts, and Boltz-2 generated mmCIF artifacts
+   authored for this repository are licensed under CC-BY-4.0 (see
+   `LICENSE-DATA-PAPER`).
+
+3. Third-Party Scripture Copyright Notice (Excluded from MIT and CC-BY-4.0):
+   All Scripture quotations marked "(NIV)" are excluded from the MIT and
+   CC-BY-4.0 licenses and remain the copyrighted property of Biblica, Inc.:
+
+   Scripture quotations taken from The Holy Bible, New International Version(R)
+   NIV(R) Copyright (c) 1973, 1978, 1984, 2011 by Biblica, Inc. Used with
+   permission. All rights reserved worldwide.
+
+4. Upstream Model & Database Attributions:
+   No third-party model weights or checkpoints are redistributed in this
+   repository. See `LICENSES/UPSTREAM_ATTRIBUTIONS.md` for full upstream
+   attributions.

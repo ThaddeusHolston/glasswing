@@ -10,14 +10,14 @@ What our Glasswing X-ray discovered inside a real grokked 203,648-parameter S_4 
     - Inside that 4D manifold, it multiplies 3x3 proper cube-rotation matrices R(a) @ R(b) in SO(3)
       and views the 3x3 product through 4 fixed 3x3 readout lenses M_k:
           L(a, b, :) = Q_c @ [ b_k + w_k * s(a) * s(b) + Tr( R(a) @ R(b) @ M_k^T ) ]_{k=1..4}
-    - Total alien crystal size: ONLY 372 FLOATING-POINT NUMBERS (547x compression, 0 neural weights!).
+    - Total alien crystal size: ONLY 380 FLOATING-POINT NUMBERS (535.9x compression, 0 neural weights!).
 
 100% Blind Extraction Protocol (ZERO S_4 multiplication table, ZERO Y_tr labels, ZERO held-out test pairs):
   1) Blind Output-Manifold Discovery: SVD of the 432 x 24 TRAINING-split logits L_tr_c ONLY
      discovers the exact 81.7x spectral cliff at r_c = 4 (vs cliff = 1.17x on the memorizing control!).
   2) Smooth Blind Crystal Fit (with gentle soft Loewdin orthogonality regularizer — zero det=+-1 wall!):
      Fit (s, w, R, M, b0) strictly to the 432 training-split 4D projections Y_tr = L_tr_c @ Q_c.
-  3) Zero-Neural-Weight Transplant Test: Evaluate the 372-scalar symbolic crystal on the 144 STRICTLY
+  3) Zero-Neural-Weight Transplant Test: Evaluate the 380-scalar symbolic crystal on the 144 STRICTLY
      UNSEEN held-out non-Abelian pairs (where any commutative / Abelian method is capped at 60.07%!).
   4) Emergent Group-Law Verification: Canonicalize via blind identity R_canon(a) = R(a) @ R(e)^{-1}
      and Glasswing Weyl-Loewdin whitening G_bar^{1/2} R G_bar^{-1/2}, then test whether the blindly
