@@ -29,7 +29,7 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 | Pillar | Role | Repository / Site |
 |---|---|---|
 | **Project Glasswing** (`MIT`) | **Read & Crystallize** — Non-destructive neural crystallography (`25M → 763B`), exact-integer `.gcry` silicon & `12` Pure-Init Lean 4.37.0 proof modules (`259` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
-| **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`visualizers/`](visualizers/) |
+| **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`agent_skills/`](agent_skills/) |
 | **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), `Sticky C*` tombstones & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
 
 ---
@@ -49,12 +49,13 @@ pip install -e ".[cpu]"
 python -O -B experiments/01_core_cpu_v21/insight3_blind_alien_s4.py
 ```
 
-**3. Open the Interactive Visualizers Locally (zero server or internet needed):**
-- [`visualizers/glasswing_quantum_fusion_showcase.html`](visualizers/glasswing_quantum_fusion_showcase.html) — **NEW (v4.0.0):** Unified Full-Stack Quantum + Helios Fusion Crystal Showcase (`6` live zero-import C99 DLLs, `466.7 ns` Willow / `153.7 ns` Gross closed-loop nanosecond budgets, live `SU(4)` I/Q waveforms, `118,670`-design fusion silicon).
-- [`visualizers/alchemist_1000_lab.html`](visualizers/alchemist_1000_lab.html) — **NEW (v4.0.0):** Project **`ALCHEMIST-1000`** interactive 1,000-generation Log/Linear scaling-law & asymptote explorer showing zero model collapse and exact crossings past the `174,083`-param Float32 Deep ResNet (`Bn/B%` @ Gen 30, Total MSE @ Gen 40, `AUROC` @ Gen 70).
-- [`visualizers/alchemist_recursive_mining_lab.html`](visualizers/alchemist_recursive_mining_lab.html) — **NEW (v4.0.0):** Project ALCHEMIST 4-curve interactive Ascension vs. Model Collapse explorer (Naive Self-Training Collapse vs. `v3` Linear-Router Plateau vs. `v4` Compositional Polytope Plateau Breaker vs. 174k-param Deep ResNet).
-- [`visualizers/glasswing_neural_microscope.html`](visualizers/glasswing_neural_microscope.html) — Interactive atlas across all 5 neural paradigms (`25M → 763B`).
-- [`visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html`](visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html) — Interactive 3D viewer of the Boltz-2 cardiac `PKP2` rescue salt bridges (`2.926 Å` & `2.271 Å`).
+**3. Teach Your AI Agent to "Glasswing" Any Model (Gemini · Claude · GPT — 30 Seconds):**
+Drop one file into your AI coding/research agent so you can simply type **"Glasswing this model"** and have it automatically lock `DelSHA == 0`, ask the right diagnostic questions, scan weight-space geometry, run reversible causal controls, and distill exact-integer `.gcry` crystals:
+- **Universal Agent Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKILL.md)
+- **Google Gemini (Gems / AI Studio):** [`agent_skills/GEMINI_GLASSWING_PROMPT.md`](agent_skills/GEMINI_GLASSWING_PROMPT.md)
+- **Anthropic Claude (Projects):** [`agent_skills/CLAUDE_GLASSWING_PROMPT.md`](agent_skills/CLAUDE_GLASSWING_PROMPT.md)
+- **OpenAI ChatGPT / Codex (`AGENTS.md` / Custom GPT):** [`agent_skills/GPT_GLASSWING_PROMPT.md`](agent_skills/GPT_GLASSWING_PROMPT.md)
+- **Full Agent Quickstart & Example Prompts:** [`agent_skills/README.md`](agent_skills/README.md)
 
 ---
 
@@ -140,17 +141,16 @@ pip install -e ".[cpu]"
 pip install -r requirements-modal.txt
 ```
 
-### Interactive Zero-Dependency Visualizers
+### Drop-In AI Agent Skills (`"Glasswing this model"`)
 
-Open directly in any browser (no server or internet required):
-- [`visualizers/glasswing_neural_microscope.html`](visualizers/glasswing_neural_microscope.html) — Interactive Neural Microscope `v2.4` (`15` Tabs covering all 5 neural paradigms, `25M → 763B`).
-- [`visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html`](visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html) — Interactive 3D Atomic Viewer of the Boltz-2 `2.926 Å` `p.H733D + A691R` and `2.271 Å` `p.C796R + A836E` cardiac `PKP2` rescue salt bridges.
+Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKILL.md) (or copy [`GEMINI_GLASSWING_PROMPT.md`](agent_skills/GEMINI_GLASSWING_PROMPT.md) / [`CLAUDE_GLASSWING_PROMPT.md`](agent_skills/CLAUDE_GLASSWING_PROMPT.md) / [`GPT_GLASSWING_PROMPT.md`](agent_skills/GPT_GLASSWING_PROMPT.md)) so Gemini, Claude, or ChatGPT/Codex automatically runs the full non-destructive `DelSHA == 0` X-ray protocol whenever you ask it to **"Glasswing"** a checkpoint or codebase. See [`agent_skills/README.md`](agent_skills/README.md).
 
 ---
 
 ## Repository Map
 
 ```text
+├── agent_skills/              # Drop-in "Glasswing this model" skill & prompts for Gemini, Claude & GPT
 ├── crystals/                  # 9 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST)
 ├── docs/                      # Breakthrough Crystal Prompting Protocol (10-for-10 validated methodology)
 ├── glasswing/                 # Core Python helpers (DelSHA == 0 hashing, zero-dep mmCIF verifier)
@@ -163,7 +163,6 @@ Open directly in any browser (no server or internet required):
 │   ├── 04_bio_pkp2_esm2_boltz2/           # ESM-2 650M/3B, Jubilee Savant Bio, Boltz-2 3D validation
 │   └── 05_ssm_hybrid_ncm/                 # Falcon-Mamba-7B, Granite-4 Hybrid, Stanford NCM
 ├── results/                   # Immutable SHA-256-verified JSON receipts (01-08: 5 Paradigms + Quantum + Fusion + ALCHEMIST)
-├── visualizers/               # 5 standalone zero-dependency HTML visualizers
 ├── LICENSES/                  # Upstream model & biological database attributions
 ├── verify_repo.py             # 6-gate offline verifier + SHA-256 MANIFEST checker
 ├── MANIFEST.sha256            # Bit-exact cryptographic manifest of every file

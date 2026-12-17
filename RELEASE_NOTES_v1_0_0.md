@@ -20,9 +20,8 @@
    - **Paradigm 4 — `10%`-Attention + `90%`-Mamba-2 Hybrid (`IBM Granite-4.0-H-Micro`):** Causal 2-Organ Ablation: muting all `4` attention layers `[5, 15, 25, 35]` collapses `Python Swap` (`100.0% → 12.5%`) and `Months ℤ₁₂` (`80.6% → 22.2%`), while raising `48` World Capitals (`87.5% → 95.8%`) and preserving Mamba-2's `3D` Earth Globe (`0.8147 → 0.8007`), contrasted against depth-matched 4-Mamba-2 removal (`37.5% / 62.5% / 87.5%`).
    - **Paradigm 5 — Non-Autoregressive Parallel NCM (`Stanford HazyResearch/ncm`, MIT):** Parallel `W_OV` laws survive zero left-to-right causality; `132.3×` / `269.3×` Level-0 VQ-VAE norm cliffs; `sudoku/hard` solves `53/64` (`82.8%`) with cell `d₉₀` collapsing `90 → 8`; `lm1b/small` `d₉₀` collapses `9 → 2`.
    - **Apollo Safety MRI (`32.8B` Instruct vs. `DeepSeek-R1-32B` & `Granite-4`):** Hidden `3D` Earth Globe `R² = 0.8772` at `L50` inside sandbagging prompts; `1D` Truth Serum flips held-out accuracy `4.2% → 100.0%` (`Granite-4`: `0.0% → 87.5%`) while Random stays `8.3%` and True Ignorance stays `4.2%` (`0.0%` in `Granite-4`).
-4. **Standalone Zero-Dependency Visualizers:**
-   - [`visualizers/glasswing_neural_microscope.html`](visualizers/glasswing_neural_microscope.html) (`v2.4`, `15` tabs across all 5 paradigms).
-   - [`visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html`](visualizers/pkp2_boltz2_salt_bridge_3d_viewer.html) (interactive 3D atomic viewer for the Boltz-2 `PKP2` rescue bridges).
+4. **Archived v1.0.0 HTML Visualizers:**
+   - The standalone HTML visualizers shipped in v1.0.0 (`glasswing_neural_microscope.html`, `pkp2_boltz2_salt_bridge_3d_viewer.html`) were retired from the repo tree in favor of clean programmatic receipts, scripts, and drop-in [`agent_skills/`](agent_skills/).
 
 ---
 
