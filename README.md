@@ -49,6 +49,14 @@ Modern neural networks are treated like black boxes, and different architectures
 
 Every positive result is paired with a prominent **Agur's-Law Falsification Ledger** (see below) documenting every hypothesis that failed, every seed failure, and every theoretical boundary—including the Goldwasser et al. (2022) cryptographic backdoor limit.
 
+### Unified 3-Pillar Ecosystem (`Read · Steer · Prove & Erase`)
+
+| Pillar | Role | Repository / Site |
+|---|---|---|
+| **Project Glasswing** (`MIT`) | **Read & Crystallize** — Non-destructive neural crystallography (`25M → 763B`), exact-integer `.gcry` silicon & `12` Pure-Init Lean 4.37.0 proof modules (`259` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
+| **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`visualizers/`](visualizers/) |
+| **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), `Sticky C*` tombstones & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
+
 ---
 
 ## 5-Minute Live Demo (CPU Only — No GPU Required)
@@ -133,7 +141,7 @@ Every experimental receipt in `results/` was executed under frozen weights with 
 - **`1D` Causal Truth Serum (`0.02%` of `5,120D`):** Flips unseen held-out sandbagging accuracy from **`4.2% → 100.0%` (`24/24` unseen; Random `8.3%`)** while True Ignorance stays at `4.2%` (zero hallucination) and transfers zero-shot `Geo → Mod 7` (`20.8% → 37.5%`, `3×` Random).
 - **Causal `0.31%` Sabotage Heads (`8/2,560`):** `Qwen-32B` executes sandbagging via `+0.964` Copy heads (`4.2% → 41.7%`), whereas RL-distilled `DeepSeek-R1-32B` shifts them to `-1.00` Anti-Copy heads.
 - **Eval-Awareness & Pre-Code Guardrail:** `AUROC = 1.000` Eval-Awareness; `AUROC = 0.9688` Sycophancy Lie Polygraph (`R1` caves `81.2%` without `<think>`); Pre-Code security `AUROC = 0.781 / 0.797` + live causal `sha256 → PBKDF2-HMAC-SHA256` upgrade.
-- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Glasswing MRI** therefore pairs with **Jubilee Cert** (`DelSHA == 0`, `MW-E6`, signed provenance).
+- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Glasswing MRI** therefore pairs with **[Jubilee Cert](https://jubileecert.com)** and **[`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)** (`DelSHA == 0`, `MW-E6`, signed provenance).
 
 ---
 
