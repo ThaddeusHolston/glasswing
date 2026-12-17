@@ -8,7 +8,7 @@ All formal theorems for Project Glasswing are written in **Pure Init `Lean 4.37.
 |---|---:|---|
 | `GlasswingCoreV21.lean` | `40` | Exact-integer `MW-E6` arithmetic & reduction-tree invariance, Alexandrov causal-diamond filtering, `DelSHA == 0` restoration, anytime Ville admission, blind conjugate group-homomorphism frame invariance, two-sided gauge cancellation, tangent probe SNR scaling |
 | `GlasswingCoreV3.lean` | `45` | Preserves all `40` v2.1 theorems + `5` cross-paradigm theorems (Sylvester `W_OV` spectrum equivalence, orthogonal null-space 1D fact-wire zero-interference, dual-organ residual decomposition, discrete SSM decay monotonicity) |
-| `NeuralOptimalityCalculus.lean` | `28` | Neural optimality calculus & crystal distillation invariants |
+| `NeuralOptimalityCalculus.lean` | `28` | Neural optimality calculus & exact-integer crystal invariants |
 | `SU4AtlasSafety.lean` | `11` | `SU4-ATLAS` exact-integer microwave pulse DAC rail safety, discrete slew bandwidth bounds, and Lipschitz drift envelopes |
 | `CryoAnvil.lean` | `34` | `CRYO-ANVIL` zero-float cryo-FPGA 3-state readout discrimination, crosstalk cancellation, leakage erasure flagging, and calibrated integer cost bounds |
 | `OddglassIICascadeCert.lean` | `21` | `ODDGLASS-II` Rank-4 tropical slab duality, ultrametric odd-component matching lower bounds, and robust surface-code acceptance soundness |

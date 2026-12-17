@@ -1,6 +1,6 @@
 ---
 name: glasswing-xray
-description: Non-destructive Neural Network X-Ray and exact-integer crystal distillation protocol from Project Glasswing. Use whenever the user says "glasswing <model/target>", asks to X-ray a neural network, inspect frozen weights (DelSHA == 0), find hidden geometric manifolds/clocks/fact wires, test sandbagging vs. true ignorance, or distill a neural network into a zero-float .gcry exact-integer crystal.
+description: Non-destructive Neural Network X-Ray and exact-integer crystal synthesis protocol from Project Glasswing. Use whenever the user says "glasswing <model/target>", asks to X-ray a neural network, inspect frozen weights (DelSHA == 0), find hidden geometric manifolds/clocks/fact wires, test sandbagging vs. true ignorance, or synthesize a zero-float .gcry exact-integer crystal from first-principles geometry or local open weights.
 ---
 
 # Glasswing X-Ray — Non-Destructive Neural Crystallography Skill
@@ -18,7 +18,7 @@ Before writing or running code, check what the user has already provided and ask
    - **A. Structural X-Ray (Zero-Prompt):** Weight-space `W_OV` rank/copy/rotation anatomy, SSM decay profile, or hybrid organ split.
    - **B. Hidden Manifold & Circuit Hunt:** Find discrete clocks (`Z_n`, `S_n`), curved manifolds (e.g., 3D Earth globe / 3D fold), or late-layer 1D fact wires.
    - **C. Safety & Sandbagging MRI:** Separate hidden capability under deceptive prompting from true ignorance, and test 1D reversible steering.
-   - **D. `.gcry` Crystal Distillation:** Extract a zero-neural-weight, zero-floating-point exact-integer crystal + C99/Lean 4 verification boundary.
+   - **D. `.gcry` Crystal Synthesis:** Compile a zero-neural-weight, zero-floating-point exact-integer crystal + C99/Lean 4 verification boundary from discovered invariants or first-principles math.
 3. **Compute & Data Constraints:** CPU-only or GPU? Public/synthetic benchmark prompts or a custom dataset?
 4. **Honesty Bar:** What baseline or failure mode would falsify our hypothesis?
 
@@ -75,10 +75,10 @@ Correlation is never enough. Always verify every claimed circuit causally using 
 
 ---
 
-## Step 5 — Optional `.gcry` Exact-Integer Crystal Distillation
+## Step 5 — Optional `.gcry` Exact-Integer Crystal Synthesis
 
-If the user wants to distill a discovered circuit or scientific model into a deployable **exact-integer crystal**:
-1. **Teacher -> Symbolic/Structural Extraction:** Fit closed-form algebraic, Fourier, or piecewise-integer operators on the **training split only** (strict zero leakage).
+If the user wants to compile a discovered circuit, algebraic law, or local open-data surrogate into a deployable **exact-integer crystal** (strictly on user-owned / open-licensed models or first-principles mathematical seeds — never scraping proprietary APIs):
+1. **Algebraic / Symbolic Construction:** Fit or analytically derive closed-form algebraic, Fourier, or piecewise-integer operators on the **training split only** (strict zero leakage).
 2. **Eliminate Floats & Neural Weights:** Quantize to exact fixed-point integers (`int16` / `int32` / `int64`, `0` neural weights, `0` floating-point deployment arithmetic).
 3. **Mandatory Analytic Baseline Gate:** Compare the neural-mined crystal head-to-head against a simple pure-analytic baseline on a held-out split. If the analytic operator wins or ties, deploy the simpler analytic operator and say so openly!
 4. **Strict Proof Boundary:** When writing Lean 4 proofs (`-DwarningAsError=true`, zero `sorry`, zero custom axioms), state clearly what Lean verifies (integer arithmetic bounds, algebraic equivalence, safety/certificate soundness) versus what remains empirical (held-out accuracy, hardware timing closure, physical lab validation).
