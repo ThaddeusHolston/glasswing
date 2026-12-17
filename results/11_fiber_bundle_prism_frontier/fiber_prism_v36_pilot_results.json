@@ -1,0 +1,432 @@
+{
+  "project": "PROJECT FIBER-PRISM (v36) \u2014 Phase 1 + 2A Discovery Pilot (+ v35 Lessons)",
+  "elapsed_s": 62.4,
+  "audit_disclosures": {
+    "test1_pkp2_scope": "The 32 bond-nullspace steric untangling steps run in PyTorch float64 prior to Q16 quantization; the 1.164 us/chain C99 silicon timing covers the exact Q16 forward-kinematics lift only. Matrix W1 (0.721 A) improves over raw 1-prop (0.868 A) but trails 8-proposal rejection (0.519 A).",
+    "test2_closure_vs_gradient": "The 100.0% L=1,024 S_5 discovery from 5% scrambled pairs uses exact deterministic associative table completion + spectral eigensolve (NOT gradient learning) and requires noiseless triples (fails closed cleanly with 0 false locks at >=0.5% noise). Pure gradient descent (Cartan K=4 SGD) failed at 1.37% (L=128).",
+    "test3_prism4_scope": "Evaluated on 1 paired seed (seed=42) on CPython technical English. Lanes 2 & 3 dispatch on explicit STATE/ASK control tokens (matching v33); Lane 4 (Diagonal-Induction NoPE Pointer) is 100% differentiable and position-free, trained on the exact same STOP_TOK/COPY_TOK copy delimiters given equally to Transformer and Complex SSM.",
+    "test4_offload_vs_nullspace": "Proves empirically (5 seeds, D=24, r=4) and formally (Lean Theorems 7 & 8) that in-weight growing nullspace projection hits a hard 0-dimension plasticity freeze at K=7, whereas external .gcry offloading keeps 24/24 plastic capacity and 0.000000 forgetting (DelSHA==0) indefinitely."
+  },
+  "test1_fiber_bundle_protein": {
+    "n_train_segments": 3430,
+    "n_heldout_segments": 980,
+    "v34_raw_1prop": {
+      "valid_bonds_pct": 100.0,
+      "clash_pct": 55.714,
+      "clashing_segments_of_980": 546,
+      "valid_both_pct": 44.286,
+      "min_nonlocal_A": 0.3079,
+      "mean_bond_err_A": 0.00976,
+      "matrix_w1_A": 0.868,
+      "pooled_pair_w1_A": 0.7605,
+      "helix_like_pct": 0.82,
+      "global_kabsch_rmsd_A": 4.7761
+    },
+    "v34_screened_8prop": {
+      "valid_bonds_pct": 100.0,
+      "clash_pct": 1.531,
+      "clashing_segments_of_980": 15,
+      "valid_both_pct": 98.469,
+      "min_nonlocal_A": 0.5178,
+      "mean_bond_err_A": 0.00991,
+      "matrix_w1_A": 0.5185,
+      "pooled_pair_w1_A": 0.3049,
+      "helix_like_pct": 1.63,
+      "global_kabsch_rmsd_A": 4.5419,
+      "proposals_evaluated": 2259
+    },
+    "fiber_prism_1prop_nullspace_steps": {
+      "K4": {
+        "valid_bonds_pct": 100.0,
+        "clash_pct": 26.735,
+        "clashing_segments_of_980": 262,
+        "valid_both_pct": 73.265,
+        "min_nonlocal_A": 1.6735,
+        "mean_bond_err_A": 0.00976,
+        "matrix_w1_A": 0.7426,
+        "pooled_pair_w1_A": 0.6148,
+        "helix_like_pct": 0.82,
+        "global_kabsch_rmsd_A": 4.7133
+      },
+      "K8": {
+        "valid_bonds_pct": 100.0,
+        "clash_pct": 7.959,
+        "clashing_segments_of_980": 78,
+        "valid_both_pct": 92.041,
+        "min_nonlocal_A": 1.7854,
+        "mean_bond_err_A": 0.00976,
+        "matrix_w1_A": 0.7271,
+        "pooled_pair_w1_A": 0.5955,
+        "helix_like_pct": 0.82,
+        "global_kabsch_rmsd_A": 4.7083
+      },
+      "K16": {
+        "valid_bonds_pct": 100.0,
+        "clash_pct": 3.776,
+        "clashing_segments_of_980": 37,
+        "valid_both_pct": 96.224,
+        "min_nonlocal_A": 2.2325,
+        "mean_bond_err_A": 0.00976,
+        "matrix_w1_A": 0.7216,
+        "pooled_pair_w1_A": 0.5882,
+        "helix_like_pct": 0.82,
+        "global_kabsch_rmsd_A": 4.7072
+      },
+      "K24": {
+        "valid_bonds_pct": 100.0,
+        "clash_pct": 2.041,
+        "clashing_segments_of_980": 20,
+        "valid_both_pct": 97.959,
+        "min_nonlocal_A": 2.3177,
+        "mean_bond_err_A": 0.00976,
+        "matrix_w1_A": 0.7208,
+        "pooled_pair_w1_A": 0.5866,
+        "helix_like_pct": 0.82,
+        "global_kabsch_rmsd_A": 4.7076
+      },
+      "K32": {
+        "valid_bonds_pct": 100.0,
+        "clash_pct": 1.633,
+        "clashing_segments_of_980": 16,
+        "valid_both_pct": 98.367,
+        "min_nonlocal_A": 2.3914,
+        "mean_bond_err_A": 0.00976,
+        "matrix_w1_A": 0.7208,
+        "pooled_pair_w1_A": 0.5863,
+        "helix_like_pct": 0.82,
+        "global_kabsch_rmsd_A": 4.7077
+      }
+    },
+    "fiber_prism_final_K32": {
+      "valid_bonds_pct": 100.0,
+      "clash_pct": 1.633,
+      "clashing_segments_of_980": 16,
+      "valid_both_pct": 98.367,
+      "min_nonlocal_A": 2.3914,
+      "mean_bond_err_A": 0.00976,
+      "matrix_w1_A": 0.7208,
+      "pooled_pair_w1_A": 0.5863,
+      "helix_like_pct": 0.82,
+      "global_kabsch_rmsd_A": 4.7077
+    },
+    "bond_length_nullspace_max_drift_A": 0.0,
+    "elapsed_s": 1.1
+  },
+  "test2_blind_s5_discovery": {
+    "n_tokens_scrambled": 120,
+    "seeds_per_budget": 5,
+    "method_taxonomy": {
+      "symbolic_algebraic_closure_spectral": {
+        "is_gradient_learning": false,
+        "mechanism": "Exact deterministic associative table completion ((a*b)*c = a*(b*c)) + blind square-parity subgroup (Lean Theorem 3) + spectral commutant Spin(3) eigensolve",
+        "requires_noiseless_triples": true,
+        "honest_scope_note": "Achieves 100.0% at L=1,024 from >=5% noiseless scrambled pairs via finite-group symbolic algebra, NOT gradient descent. Under >=0.5% label noise, associativity conflict checks fail closed (0 false crystal locks)."
+      },
+      "cartan_k4_pure_gradient_control": {
+        "is_gradient_learning": true,
+        "mechanism": "Pure AdamW gradient descent over K=4 Cartan-Dieudonne Householder reflections in R^5 (6,025 params)",
+        "outcome": "FAILED_NONCONVEX_SADDLES"
+      }
+    },
+    "partial_observation_sweep": [
+      {
+        "observed_pair_fraction": 0.01,
+        "observed_pairs_of_14400": 144,
+        "seeds_fully_discovered_of_5": 0,
+        "mean_L1024_acc_pct_when_closed": 0.0
+      },
+      {
+        "observed_pair_fraction": 0.02,
+        "observed_pairs_of_14400": 288,
+        "seeds_fully_discovered_of_5": 0,
+        "mean_L1024_acc_pct_when_closed": 0.0
+      },
+      {
+        "observed_pair_fraction": 0.05,
+        "observed_pairs_of_14400": 720,
+        "seeds_fully_discovered_of_5": 5,
+        "mean_L1024_acc_pct_when_closed": 100.0
+      },
+      {
+        "observed_pair_fraction": 0.1,
+        "observed_pairs_of_14400": 1440,
+        "seeds_fully_discovered_of_5": 5,
+        "mean_L1024_acc_pct_when_closed": 100.0
+      },
+      {
+        "observed_pair_fraction": 0.25,
+        "observed_pairs_of_14400": 3600,
+        "seeds_fully_discovered_of_5": 5,
+        "mean_L1024_acc_pct_when_closed": 100.0
+      },
+      {
+        "observed_pair_fraction": 0.5,
+        "observed_pairs_of_14400": 7200,
+        "seeds_fully_discovered_of_5": 5,
+        "mean_L1024_acc_pct_when_closed": 100.0
+      }
+    ],
+    "noisy_triple_stress_test": [
+      {
+        "pair_coverage_fraction": 0.1,
+        "corrupted_pair_fraction": 0.0,
+        "corrupted_pairs_of_1440": 0,
+        "seeds_closed_of_5": 5,
+        "seeds_fail_closed_on_conflict_of_5": 0,
+        "false_crystal_locks_of_5": 0
+      },
+      {
+        "pair_coverage_fraction": 0.1,
+        "corrupted_pair_fraction": 0.005,
+        "corrupted_pairs_of_1440": 7,
+        "seeds_closed_of_5": 0,
+        "seeds_fail_closed_on_conflict_of_5": 5,
+        "false_crystal_locks_of_5": 0
+      },
+      {
+        "pair_coverage_fraction": 0.1,
+        "corrupted_pair_fraction": 0.01,
+        "corrupted_pairs_of_1440": 14,
+        "seeds_closed_of_5": 0,
+        "seeds_fail_closed_on_conflict_of_5": 5,
+        "false_crystal_locks_of_5": 0
+      },
+      {
+        "pair_coverage_fraction": 0.1,
+        "corrupted_pair_fraction": 0.05,
+        "corrupted_pairs_of_1440": 72,
+        "seeds_closed_of_5": 0,
+        "seeds_fail_closed_on_conflict_of_5": 5,
+        "false_crystal_locks_of_5": 0
+      }
+    ],
+    "deployed_5pct_blind_discovery": {
+      "discovery_mechanism": "exact_associative_closure_plus_spectral_eigensolve",
+      "is_gradient_learning": false,
+      "observed_pairs": 720,
+      "discovered_identity_token": 36,
+      "discovered_odd_involution_token": 25,
+      "spectral_closure_err": 1.6653345369377348e-15
+    },
+    "cartan_k4_gradient_control": {
+      "k_reflections_per_token": 4,
+      "dim": 5,
+      "params": 6025,
+      "accuracy_pct": {
+        "L2": 4.49,
+        "L8": 1.76,
+        "L32": 2.34,
+        "L128": 1.37
+      }
+    }
+  },
+  "test3_prism4_language": {
+    "corpus": {
+      "source": "CPython 3.14.6 pydoc_data.topics",
+      "bytes": [
+        190987,
+        36974,
+        28651
+      ],
+      "sha256": [
+        "cbfef2d9dd1d7ef3",
+        "10a3a78da6b09e16",
+        "9a0c081c34a3b15b"
+      ]
+    },
+    "models": {
+      "Transformer": {
+        "params": 194480,
+        "pure_prose_bpb": 2.9786,
+        "pure_prose_ppl": 7.8823,
+        "mixed_and_copy": {
+          "state_L64_pct": 1.56,
+          "kv_L64_pct": 6.64,
+          "surgical_edit_kv_pct": 5.47,
+          "surgical_edit_max_state_drift": 0.265295,
+          "copy": {
+            "L64": {
+              "char_pct": 47.02,
+              "exact_8char_pct": 0.78
+            },
+            "L192_unseen": {
+              "char_pct": 2.98,
+              "exact_8char_pct": 0.0
+            }
+          }
+        }
+      },
+      "Complex_SSM": {
+        "params": 194560,
+        "pure_prose_bpb": 2.6504,
+        "pure_prose_ppl": 6.2783,
+        "mixed_and_copy": {
+          "state_L64_pct": 1.56,
+          "kv_L64_pct": 6.25,
+          "surgical_edit_kv_pct": 6.64,
+          "surgical_edit_max_state_drift": 0.362106,
+          "copy": {
+            "L64": {
+              "char_pct": 3.86,
+              "exact_8char_pct": 0.0
+            },
+            "L192_unseen": {
+              "char_pct": 4.05,
+              "exact_8char_pct": 0.0
+            }
+          }
+        }
+      },
+      "PRISM4_FourLane": {
+        "params": 184544,
+        "pure_prose_bpb": 2.7037,
+        "pure_prose_ppl": 6.5148,
+        "mixed_and_copy": {
+          "state_L64_pct": 100.0,
+          "kv_L64_pct": 100.0,
+          "surgical_edit_kv_pct": 100.0,
+          "surgical_edit_max_state_drift": 0.0,
+          "copy": {
+            "L64": {
+              "char_pct": 97.51,
+              "exact_8char_pct": 92.58
+            },
+            "L192_unseen": {
+              "char_pct": 98.49,
+              "exact_8char_pct": 95.31
+            }
+          }
+        }
+      }
+    },
+    "elapsed_s": 55.67
+  },
+  "test4_nullspace_shrinkage_vs_gcry_offload": {
+    "plastic_dim_D": 24,
+    "constraints_per_task_r": 4,
+    "n_sequential_tasks": 8,
+    "n_seeds": 5,
+    "saturation_task_k": 7,
+    "stages": [
+      {
+        "task_k": 1,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 24,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0005,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 2,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 20,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0002,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 3,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 16,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0006,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 4,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 12,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0002,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 5,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 8,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0002,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 6,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 0.0,
+        "nullspace_free_dim": 4,
+        "nullspace_new_residual_pct": 0.0,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0005,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 7,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 1.5802,
+        "nullspace_free_dim": 0,
+        "nullspace_new_residual_pct": 176.0336,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0004,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      },
+      {
+        "task_k": 8,
+        "unconstrained_new_residual_pct": 0.0,
+        "unconstrained_prior_forgetting_norm": 1.7913,
+        "nullspace_free_dim": 0,
+        "nullspace_new_residual_pct": 204.9146,
+        "nullspace_prior_drift": 0.0,
+        "gcry_offload_free_dim": 24,
+        "gcry_offload_new_residual_pct": 0.0008,
+        "gcry_offload_prior_drift": 0.0,
+        "gcry_offload_delsha_zero_pct": 100.0
+      }
+    ],
+    "verdict": "Growing Nullspace Projection freezes completely at K=7 (0/24 free dims, >100% unreduced residual on K=7,8). External .gcry Offloading maintains 24/24 plastic dim, <0.01% Q16 residual, and 0.000000 forgetting (DelSHA==0) across all K=1..8.",
+    "elapsed_s": 0.03
+  },
+  "silicon": {
+    "dll_file": "fiber_prism_silicon.dll",
+    "dll_bytes": 48128,
+    "dll_sha256": "d28cbac1dcf1a24b2135ac94a404c7b18d29fbd06e6a2c6865e60b7693428423",
+    "pe_imports": 0,
+    "fp_arith_opcodes": 0,
+    "fp_move_opcodes": 0,
+    "distinct_asm_opcodes": 43,
+    "blind_s5_q15_L1024_hits": 1024,
+    "blind_s5_q15_L1024_total": 1024,
+    "blind_s5_ns_per_token": 6.28,
+    "pkp2_q16_coords_verified": 47040,
+    "pkp2_q16_mismatches": 0,
+    "pkp2_q16_fk_us_per_chain": 1.218
+  },
+  "gcry": {
+    "file": "FiberPrism_Pilot.gcry",
+    "bytes": 8467,
+    "payload_sha256": "6ff56f7b0baf6ac6304f86b5db5ccbd5fb06cc2986d703ec79c6416d05b423ad",
+    "verified": true
+  }
+}

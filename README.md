@@ -1,12 +1,12 @@
-# Project Glasswing v4.0.0 — Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining
+# Project Glasswing v5.0.0 — Neural Crystallography, Self-Ossifying Fiber-Bundle Crystal Architectures & Formally Verified Silicon
 
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-006B67.svg)](LICENSE)
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
-[![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-12_Modules_%7C_259_Theorems-1E40AF.svg)](lean/README.md)
+[![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-21_Modules_%7C_361_Theorems-1E40AF.svg)](lean/README.md)
 [![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](glasswing/delsha.py)
 [![Verify Gate](https://img.shields.io/badge/Offline_Audit-6%2F6_Gates_Pass-0F766E.svg)](verify_repo.py)
 
-**Project Glasswing** is a non-destructive (`DelSHA == 0`) neural crystallography & exact-integer crystal mining framework backed by **Pure-Init `Lean 4.37.0` formal proofs** (`12` self-contained proof modules in `lean/` with `259` theorem declarations verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Across five neural paradigms (**25.5M to 763B** parameters) AND three frontier physical domains (**Full-Stack Quantum Computing**, **Experimental Nuclear Fusion & Reverse-Noether Invariants**, and **1,000-Generation Recursive Crystal Mining**), Glasswing extracts exact algebraic geometry from frozen open-weight neural networks into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** that execute on bare-metal CPU & FPGA silicon (`0` DSPs) in nanoseconds.
+**Project Glasswing** is a non-destructive (`DelSHA == 0`) neural crystallography & exact-integer crystal synthesis framework backed by **Pure-Init `Lean 4.37.0` formal proofs** (`21` self-contained proof modules in `lean/` with **`361` theorem declarations** verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Across five neural paradigms (**25.5M to 763B** parameters) AND frontier physical/architectural domains (**Full-Stack Quantum Computing & `ODDGLASS-VIII`**, **`FREGE-CRYSTAL` Proof Synthesis**, **Experimental Nuclear Fusion & `ALCHEMIST-1000`**, **`Crystal-Diffusion II`**, **`Self-Ossifying AI`**, and **`Fiber-Prism I–III`**), Glasswing extracts exact algebraic geometry from frozen open-weight models and physical data into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** (`18` signed artifacts) that execute on bare-metal CPU & FPGA silicon (`0` DSPs) in nanoseconds to microseconds.
 
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/glasswing/issues)  
 > **Code:** MIT License (`LICENSE`) · **Manuscripts, Receipts & mmCIF Data:** CC-BY-4.0 (`LICENSE-DATA-PAPER`) · **Third-Party Notices:** [`NOTICE`](NOTICE) & [`LICENSES/UPSTREAM_ATTRIBUTIONS.md`](LICENSES/UPSTREAM_ATTRIBUTIONS.md) *(no third-party model checkpoints are redistributed).*
@@ -28,7 +28,7 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 
 | Pillar | Role | Repository / Site |
 |---|---|---|
-| **Project Glasswing** (`MIT`) | **Read & Crystallize** — Non-destructive neural crystallography (`25M → 763B`), exact-integer `.gcry` silicon & `12` Pure-Init Lean 4.37.0 proof modules (`259` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
+| **Project Glasswing** (`MIT`) | **Read & Crystallize** — Non-destructive neural crystallography (`25M → 763B`), exact-integer `.gcry` silicon (`18` crystals) & `21` Pure-Init Lean 4.37.0 proof modules (`361` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
 | **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`agent_skills/`](agent_skills/) |
 | **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), `Sticky C*` tombstones & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
 
@@ -59,7 +59,22 @@ Drop one file into your AI coding/research agent so you can simply type **"Glass
 
 ---
 
-## New in v4.0.0 — Frontier `.gcry` Silicon: Full-Stack Quantum, Nuclear Fusion & Recursive Crystal Mining
+## New in v5.0.0 — Self-Ossifying Fiber-Bundle Crystal Architectures, Hypergraph QEC & Pure-Integer Protein Silicon
+
+See [`RELEASE_NOTES_v5_0_0.md`](RELEASE_NOTES_v5_0_0.md) for the complete breakdown. Highlights verified across `9` new Pure-Init `Lean 4.37.0` modules (`+102` theorems → **`21` modules / `361` theorems**) and `9` new signed `.gcry` crystals (`18` total):
+
+| Frontier Release | Crystal & Receipt | Verified Headline Result | Live Lean 4 Proof Module |
+|---|---|---|---|
+| **`ODDGLASS-VIII`** (Willow Hypergraph QEC) | [`OddglassVIII_BinaryCap_Willow.gcry`](crystals/OddglassVIII_BinaryCap_Willow.gcry) · [`results`](results/06_quantum_crystal_stack/oddglass8_binary_cap_willow_results.json) | Closes **`290 / 294` (`98.64%`)** exact MIP ceiling (`9/9` coupling-gap obstructions broken, `7/9` zero-branch); `r50 I20 = 9.428%` (**`174.6×`** VI); `100.66%` (`r30`) / `98.63%` (`r50`) held-out physical gap recovery; `0` invalid / `1.2M` decisions; `187` XC7 LUTs / `0` DSPs SAT PASS | [`OddglassVIIIBinaryCapKernel.lean`](lean/OddglassVIIIBinaryCapKernel.lean) (`21` thms) |
+| **`FREGE-CRYSTAL Phase 2`** (Proof Synthesis) | [`FregeCrystalPhase2.gcry`](crystals/FregeCrystalPhase2.gcry) · [`results`](results/09_frege_and_prism_architectures/frege_crystal_phase2_results.json) | `216` two-gate gadgets searched (`PHP5–14` compressed `52,512 → 51,982`), **`318` DRAT** & **`148` GF(2)** proofs verified (`0` invalid, `35/35` disguised parity through `8,192` vars), certified finite overlap gaps, `93` XC7 LUTs / `0` DSPs SAT PASS | [`FregeCrystalPhase2.lean`](lean/FregeCrystalPhase2.lean) (`19` thms) |
+| **`PRISM-III`** (Non-Abelian Lie-Crystal LM) | [`PRISM3_LieCrystal.gcry`](crystals/PRISM3_LieCrystal.gcry) · [`results`](results/09_frege_and_prism_architectures/prism3_lie_crystal_lm_results.json) | Twisted `Spin(4)` scan hits **`100.0%`** `S₅` & `A₅×ℤ₁₂` through `L=1,024` in **`8.13 ns/tok`** Q15 C99 (vs `0.5–1.7%` baselines), `0.010°` 3D kinematics, `1,152/1,152` zero-drift KV edits, `1,148` XC7 LUTs / `0` DSPs SAT PASS | [`PRISM3LieCrystal.lean`](lean/PRISM3LieCrystal.lean) (`11` thms) |
+| **`Crystal-Diffusion II`** (Quotient-Lift Gen) | [`CrystalDiffusionII_QUASR_Bounded.gcry`](crystals/CrystalDiffusionII_QUASR_Bounded.gcry) · [`results`](results/10_crystal_diffusion_and_self_ossifying/crystal_diffusion_ii_frontier_results.json) | Beats Float32 on QUASR ID W1 (`0.04499` vs `0.05173`, `250.5 ns/coil`, `100%` valid) & bounded OOD (`0.29015` vs `0.40833`), `32×32` $D_4$ (`0.02493` vs `0.05674`, `0` defect, `2.36 µs/img`), constructive seed `14` vs `32` epochs (`0` drift), `0`-DSP XC7 (`6,686` + `73` LUTs, SAT PASS) | [`CrystalDiffusionFrontier.lean`](lean/CrystalDiffusionFrontier.lean) (`16` thms) |
+| **`Self-Ossifying AI I–II`** (`v34–v35`) | [`SelfOssifying_Skeleton.gcry`](crystals/SelfOssifying_Skeleton.gcry) · [`SelfOssifyingV35_Router.gcry`](crystals/SelfOssifyingV35_Router.gcry) · [`results`](results/10_crystal_diffusion_and_self_ossifying/self_ossifying_v35_llm_results.json) | `5`-seed tight-capacity ablation (`20/20` wins, `+6.47 pp` at `455p`, isolating gradient de-conflicting from `T3`-core offload); monotone `T3` $\tau$-sweep (`67.8% → 100.0%` prec @ `9–12 ns`); live `SmolLM2-135M` schema boundary **`15.6% → 100.0%` (`5,355×` speedup, `DelSHA == 0` over `134.5M` params)** | [`SelfOssifyingSafety.lean`](lean/SelfOssifyingSafety.lean) (`6`) · [`SelfOssifyingV35.lean`](lean/SelfOssifyingV35.lean) (`8`) |
+| **`Fiber-Prism I–III`** (`v36–v38`) | [`FiberPrism_Pilot.gcry`](crystals/FiberPrism_Pilot.gcry) · [`FiberFrontierV37.gcry`](crystals/FiberFrontierV37.gcry) · [`V38_FinalGaps.gcry`](crystals/V38_FinalGaps.gcry) · [`v36`](results/11_fiber_bundle_prism_frontier/fiber_prism_v36_pilot_results.json) · [`v37`](results/11_fiber_bundle_prism_frontier/fiber_prism_v37_noisy_protein_results.json) · [`v38`](results/11_fiber_bundle_prism_frontier/fiber_prism_v38_final_gaps_results.json) | **`PRISM-IV`** 4-lane LM breaks `0% → 95.3%` unseen `L=192` copy (Diagonal-Induction NoPE) & beats Transformer prose (`2.704` vs `2.979` bpb); **External `.gcry` offload** avoids `K=7` `0/24` nullspace freeze; **Associative-Consensus decoder** heals `40%` uniform / `15–25%` coherent-alias / `10–15%` parity-flip `S₅` poison (`5.45 ns/tok`, **`0/20` Moufang `M(A₅,2)` FP**); **Pure-Int Q16 C99 PKP2** hits **`0/980` clashes & `0.3913 Å` W1 in `21.90 µs/chain`** (`0` FP/PyTorch) & `13.67%` helix (`5.8×`↑) with local H-bond well; **Dual-LLM `DelSHA == 0` MRI** (`SmolLM2-135M` + `GPT-2`, `258.9M` params) hits **`1.0000` prompt-matched suppressed AUROC** & `0/24 → 14/24` (`87.5%` ceiling) on `GPT-2` | [`FiberBundleCrystal.lean`](lean/FiberBundleCrystal.lean) (`9`) · [`NoisySymmetryProteinFrontier.lean`](lean/NoisySymmetryProteinFrontier.lean) (`6`) · [`V38FinalGapsClosure.lean`](lean/V38FinalGapsClosure.lean) (`6`) |
+
+---
+
+## Core Frontier `.gcry` Silicon (v4.0.0): Full-Stack Quantum, Nuclear Fusion & Recursive Crystal Mining
 
 All crystals in [`crystals/`](crystals/) deploy with **zero neural weights, zero floating-point arithmetic, zero OS DLL imports, and zero FPGA DSP blocks**, and all core invariants compile live under Pure-Init `Lean 4.37.0 -DwarningAsError=true` in [`lean/`](lean/).
 
@@ -151,10 +166,10 @@ Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKI
 
 ```text
 ├── agent_skills/              # Drop-in "Glasswing this model" skill & prompts for Gemini, Claude & GPT
-├── crystals/                  # 9 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST)
+├── crystals/                  # 18 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST, PRISM, Diffusion, Fiber-Prism)
 ├── docs/                      # Breakthrough Crystal Prompting Protocol (10-for-10 validated methodology)
 ├── glasswing/                 # Core Python helpers (DelSHA == 0 hashing, zero-dep mmCIF verifier)
-├── lean/                      # 12 Pure-Init Lean 4.37.0 proof modules (259 theorems, 0 warnings, 0 sorry, 0 Mathlib)
+├── lean/                      # 21 Pure-Init Lean 4.37.0 proof modules (361 theorems, 0 warnings, 0 sorry, 0 Mathlib)
 ├── paper/                     # Verified v2.1 archive + v3.0 drop-in sync (`paper/sync_v3_0.py`)
 ├── experiments/
 │   ├── 01_core_cpu_v21/       # Local CPU suite: exact MW-E6, S1-S4, GPT-2, SmolLM2, S4, Savant
@@ -162,7 +177,7 @@ Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKI
 │   ├── 03_four_states_and_safety_mri/     # 4 States of Neural Matter, Apollo Safety MRI, Phase-2 Geode
 │   ├── 04_bio_pkp2_esm2_boltz2/           # ESM-2 650M/3B, Jubilee Savant Bio, Boltz-2 3D validation
 │   └── 05_ssm_hybrid_ncm/                 # Falcon-Mamba-7B, Granite-4 Hybrid, Stanford NCM
-├── results/                   # Immutable SHA-256-verified JSON receipts (01-08: 5 Paradigms + Quantum + Fusion + ALCHEMIST)
+├── results/                   # Immutable SHA-256-verified JSON receipts (01-11: 5 Paradigms + Quantum + Fusion + ALCHEMIST + FREGE/PRISM + Diffusion/Self-Ossifying + Fiber-Prism)
 ├── LICENSES/                  # Upstream model & biological database attributions
 ├── verify_repo.py             # 6-gate offline verifier + SHA-256 MANIFEST checker
 ├── MANIFEST.sha256            # Bit-exact cryptographic manifest of every file
@@ -188,6 +203,11 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
    - **`ODDGLASS-II / III / IV`:** Robust certificates guarantee optimality under the calibrated DEM noise model rather than physical infallibility (`2` certified Willow shots in `ODDGLASS-III` were physically wrong); `ODDGLASS-III` Willow hypergraph decoding is slower than PyMatching (whereas IBM Gross qLDPC IS `94–602 ns`, under simulated depolarizing data errors with perfect syndromes). In **`ODDGLASS-IV`**, independent exact integer blossom matching corrected earlier `±5%` ceiling overestimates (`278→273/500` on `r030`, `131→125/500` on `r050`), proved that an unrestricted analytic integer blossom solver reproduces `100%` of cascade decisions faster with zero unique neural-mining coverage lift, missed the `1.1 µs` real-time target on 30–50 round CPU runs (`1.5–10.4 µs/cyc`), and proved that all `36,746` deferred `r050 ±5%` shots possess opposing matchings — establishing a hard fixed-proposal dual wall that requires correlated proposals / physical soft-readout uncertainty sets to surpass.
    - **`T-CRYSTAL`:** On `90` held-out random circuits, greedy and TODD each saved `4` fewer T-gates total than the crystal; Lean proves exact phase/path equivalence while the parser and C99 DLL are verified by differential testing (`0` mismatches).
    - **`Project Helios` & `ALCHEMIST-1000`:** MAST coil healing uses linear counterfactual reach bounded by empirical 200-shot inductance slew. Across `1,000` generations, `ALCHEMIST-1000` never collapsed and surpassed the `174,083`-param Float32 Deep ResNet on `Bn/B%` (`0.81910` vs `0.80740`) and total unseen MSE (`0.166544` vs `0.170404`), but repeated queries against the fixed `24,819`-coil validation gate opened a mild adaptive-validation gap (`val - test`: `+0.0028 → -0.0047`) and Lorentz Force `R²` peaked at Gen 17 (`0.79449`) before drifting to `0.77654` (still trailing the Deep ResNet's `0.82174`, motivating the global torus-scaling invariants formalized in `StellaratorNoetherInvariants.lean`).
+9. **v5.0.0 Honest Scope Boundaries & Limitations (`ODDGLASS-VIII`, `FREGE`, `PRISM`, `Crystal-Diffusion II`, `Self-Ossifying`, `Fiber-Prism`):**
+   - **`ODDGLASS-VIII` & `FREGE-CRYSTAL`:** `ODDGLASS-VIII` broke the mathematical ceiling (`98.64%`, `9/9` coupling gaps) but its warm 8-worker CPU throughput (`8.79–141.6 µs/round`) remains above the `1,100 ns` Willow real-time target; physical FPGA place-and-route timing closure remains open. In `FREGE-CRYSTAL Phase 2`, analytic parity extraction and degree-initialized VSIDS matched or beat learned neural priorities and won deployment.
+   - **`Crystal-Diffusion II`:** Unclipped quadratic QUASR charts failed OOD (`0.43151` W1), requiring support-bounded conditioning (`0.29015` W1); unscreened 16-residue protein samples had `58.47%` steric clashes prior to the `v36–v38` pure-integer bond-nullspace untangler.
+   - **`Self-Ossifying AI (v35 / v35b)`:** In `v35`, zero-shot base `SmolLM2-135M` ignored instruction-style suppression (`0/24` `"Unknown"`) and unweighted ridge routing collapsed crystal recall; `v38` resolved both via 3-shot in-context suppression across `SmolLM2-135M` + `GPT-2` (`1.0000` prompt-matched suppressed AUROC, `1/10` fictional false cap on `GPT-2` at `2.25×` mult) and `v35b`'s class-balanced invariant+covariance router (`1.46%` false short-circuit overlap on `T4` Boltz-2, `0.0%` on `T5`/`OOD`).
+   - **`Fiber-Prism (v36–v38)`:** `S₅` blind discovery is **algebraic consensus decoding + spectral eigensolve (not SGD)** — pure gradient Cartan-K4 SGD collapsed to `1.37%` (`L=128`). Structured/correlated poison tightens the self-healing cliff relative to uniform noise (`40%` uniform → `15%–25%` coherent alias → `10%–15%` parity-flip, `0/135` false locks). `PRISM-IV` ran `1` paired seed with explicit `STATE`/`ASK` control routing (Lane 4 copy pointer is differentiable and position-free on the same `STOP_TOK`/`COPY_TOK` delimiters given to all baselines). Pure-integer C99 PKP2 H-bond refinement (`13.67%` helix, `0/980` clashes, `0.4474 Å` W1) trades `+0.056 Å` W1 and `10×` latency (`218.8` vs `21.9 µs/chain`) against steric-only (`2.35%` helix, `0.3913 Å` W1).
 
 ---
 
@@ -212,12 +232,12 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
 ```bibtex
 @software{holston2026glasswing,
   author       = {Holston, Thaddeus},
-  title        = {{Project Glasswing v4.0.0: Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining}},
+  title        = {{Project Glasswing v5.0.0: Neural Crystallography, Self-Ossifying Fiber-Bundle Crystal Architectures & Formally Verified Silicon}},
   year         = 2026,
   publisher    = {Jellyball LLC d/b/a Jubilee Cert},
-  version      = {4.0.0},
+  version      = {5.0.0},
   license      = {MIT},
-  note         = {12 Pure-Init Lean 4.37.0 proof modules (259 theorems), five-paradigm DelSHA==0 receipts, full-stack quantum/fusion .gcry crystals, ALCHEMIST-1000, and Boltz-2 3D atomic artifacts}
+  note         = {21 Pure-Init Lean 4.37.0 proof modules (361 theorems), five-paradigm DelSHA==0 receipts, 18 signed .gcry crystals, ODDGLASS-VIII, FREGE-CRYSTAL, PRISM-III/IV, Crystal-Diffusion II, Self-Ossifying AI, Fiber-Prism I-III, and Boltz-2 3D atomic artifacts}
 }
 ```
 

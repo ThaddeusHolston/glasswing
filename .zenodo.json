@@ -1,7 +1,7 @@
 {
-  "title": "Project Glasswing v4.0.0: Neural Crystallography, Full-Stack Quantum Silicon, Fusion Atlases & Recursive Crystal Mining",
+  "title": "Project Glasswing v5.0.0: Neural Crystallography, Self-Ossifying Fiber-Bundle Crystal Architectures & Formally Verified Exact-Integer Silicon",
   "upload_type": "software",
-  "description": "Non-destructive (DelSHA == 0) mechanistic interpretability, 12 Pure-Init Lean 4.37.0 formal proof modules (259 theorem declarations), five-paradigm Neural Crystallography receipts (25M-763B), Full-Stack Zero-Float Exact-Integer Quantum Control & QEC Silicon (SU4-ATLAS, CRYO-ANVIL, ODDGLASS-II/III/IV, T-CRYSTAL), Project Helios real-data nuclear fusion atlases & Reverse-Noether invariants (MAST, JET, 3D Stellarators/QUASR), Project ALCHEMIST-1000 Recursive Crystal Mining vs. Model Collapse, 9 signed .gcry crystals, and 5 standalone zero-CDN interactive visualizers.",
+  "description": "Non-destructive (DelSHA == 0) mechanistic interpretability, 21 Pure-Init Lean 4.37.0 formal proof modules (361 theorem declarations), five-paradigm Neural Crystallography receipts (25M-763B), Full-Stack Zero-Float Exact-Integer Quantum Control & QEC Silicon (SU4-ATLAS, CRYO-ANVIL, ODDGLASS-II/III/IV/VIII, T-CRYSTAL), FREGE-CRYSTAL verified proof synthesis, Project Helios real-data nuclear fusion atlases & ALCHEMIST-1000, Crystal-Diffusion II (0-DSP XC7 FPGA), Self-Ossifying AI, Fiber-Prism I-III (PRISM-IV 4-lane LM, self-healing noisy symmetry decoder with 0/20 Moufang FP, pure-integer Q16 C99 PKP2 untangler, dual-LLM DelSHA == 0 Safety MRI), 18 signed .gcry crystals, and drop-in Gemini/Claude/GPT agent skills.",
   "creators": [
     {
       "name": "Holston, Thaddeus",
@@ -16,13 +16,14 @@
     "Mechanistic Interpretability",
     "Lean 4 Formal Verification",
     "AI Safety MRI",
-    "Deceptive Alignment",
+    "Self-Ossifying AI",
+    "Fiber-Bundle Neural Networks",
     "Protein Folding",
     "ESM-2",
     "Boltz-2",
     "State-Space Models",
-    "Mamba",
-    "Next-Concept Modeling"
+    "Quantum Error Correction",
+    "Nuclear Fusion"
   ],
   "notes": "Code is MIT licensed; paper text, figures, verified JSON receipts, and Boltz-2 mmCIF outputs are dual-annotated under CC-BY-4.0 (see LICENSE-DATA-PAPER). Computational biological findings on PKP2 are research hypotheses requiring wet-lab validation and are not clinical advice."
 }

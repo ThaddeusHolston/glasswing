@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glasswing-crystallography"
-version = "1.0.0"
-description = "Project Glasswing: Neural Crystallography Across Five Paradigms (25M to 763B) — Non-Destructive Weight X-Ray, Exact Readouts, Safety MRI, and All-Atom Biological Validation"
+version = "5.0.0"
+description = "Project Glasswing v5.0.0: Neural Crystallography, Self-Ossifying Fiber-Bundle Crystal Architectures & Formally Verified Exact-Integer Silicon"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

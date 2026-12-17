@@ -141,7 +141,22 @@ def gate_json_receipts() -> Tuple[int, int]:
     dn = json.loads((REPO_ROOT / "results/05_ssm_hybrid_ncm/glasswing_v9_stanford_ncm_results.json").read_text(encoding="utf-8"))
     _require(dn["probe_n3_sudoku_hard_12level_trajectory"]["n_exact_solved"] == 53, "Stanford NCM sudoku solve count invariant failed")
 
-    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm invariants).")
+    # Spot-check v5.0.0 frontier architecture & silicon invariants directly from disk
+    d35 = json.loads((REPO_ROOT / "results/10_crystal_diffusion_and_self_ossifying/self_ossifying_v35_llm_results.json").read_text(encoding="utf-8"))
+    _require(d35["workstream3_smollm2_135m_live_llm"]["delsha_zero_verified"] is True, "v35 SmolLM2 DelSHA==0 failed")
+    _require(d35["workstream3_smollm2_135m_live_llm"]["schema_boundary_coprocessor"]["coprocessor_total_pct"] == 100.0, "v35 schema boundary invariant failed")
+
+    d36 = json.loads((REPO_ROOT / "results/11_fiber_bundle_prism_frontier/fiber_prism_v36_pilot_results.json").read_text(encoding="utf-8"))
+    _require(d36["test3_prism4_language"]["models"]["PRISM4_FourLane"]["mixed_and_copy"]["copy"]["L192_unseen"]["exact_8char_pct"] > 90.0, "v36 PRISM-IV Copy192 invariant failed")
+    _require(d36["test4_nullspace_shrinkage_vs_gcry_offload"]["stages"][6]["nullspace_free_dim"] == 0, "v36 nullspace freeze invariant failed")
+    _require(d36["test4_nullspace_shrinkage_vs_gcry_offload"]["stages"][7]["gcry_offload_free_dim"] == 24, "v36 external .gcry offload invariant failed")
+
+    d38 = json.loads((REPO_ROOT / "results/11_fiber_bundle_prism_frontier/fiber_prism_v38_final_gaps_results.json").read_text(encoding="utf-8"))
+    _require(d38["gap_a_correlated_bias_and_moufang"]["moufang_total_false_positives"] == 0, "v38 Moufang FP invariant failed")
+    _require(d38["gap_b_pure_int_c99_pkp2_hbond"]["modes"]["pure_int_c99_steric_only_M2"]["c99_clashing_chains"] == 0, "v38 pure-int PKP2 0-clash invariant failed")
+    _require(all(m["delsha_zero_verified"] is True for m in d38["gap_c_v35b_router_and_dual_llm_mri"]["dual_model_live_safety_mri"].values()), "v38 dual-LLM DelSHA==0 invariant failed")
+
+    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm & v5.0.0 invariants).")
     return len(json_files), delsha_checked
 
 
