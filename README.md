@@ -22,7 +22,7 @@ Modern neural networks are treated like black boxes, and different architectures
 2. **What changes when you swap the engine?**  
    Three zero-prompt weight-space laws (`W_OV` rank hourglass, `~90°` rotational heads, early anti-copy → late copy) appear across attention transformers from `124M` to `763B` (and protein transformers), vanish in `0%`-attention Mamba-7B (replaced by a temporal decay hourglass + late `D`-skip valve), and split cleanly into a two-organ division of labor in `10%`-attention hybrid models (`Granite-4`).
 
-Every positive result is paired with a prominent **Agur's-Law Falsification Ledger** (see below) documenting every hypothesis that failed, every seed failure, and every theoretical boundary—including the Goldwasser et al. (2022) cryptographic backdoor limit.
+Every positive result is paired with a prominent **Falsification Ledger & Scope Boundaries** (see below) documenting every hypothesis that failed, every seed failure, and every theoretical boundary—including the Goldwasser et al. (2022) cryptographic backdoor limit.
 
 ### Unified 3-Pillar Ecosystem (`Read · Steer · Prove & Erase`)
 
@@ -173,7 +173,7 @@ Open directly in any browser (no server or internet required):
 
 ---
 
-## Agur's-Law Scientific Honesty & Falsification Ledger
+## Scientific Honesty & Falsification Ledger
 
 Every falsified hypothesis and physical limit is documented openly alongside positive findings:
 1. **Universal Cross-Group GQA Amplification Falsified:** Replicated on `SmolLM2` L26 (`1.91×`), reversed on `SmolLM2` L27/L11 (`0.25×/0.56×`) and `Qwen2.5-7B` (`0.89–1.02×`).

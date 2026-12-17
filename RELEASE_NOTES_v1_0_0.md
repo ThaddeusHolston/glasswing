@@ -36,7 +36,7 @@
 
 ---
 
-## Agur's-Law Scientific Honesty & Limitations Summary
+## Scientific Honesty & Limitations Summary
 
 All falsifications, seed failures, and formal boundaries are reported prominently in the manuscript and preserved in this release:
 
