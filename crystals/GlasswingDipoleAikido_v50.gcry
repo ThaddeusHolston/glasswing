@@ -1,0 +1,44 @@
+{
+  "continent": "glasswing_dipole_aikido_v50",
+  "crystal_id": "GlasswingDipoleAikido_v50",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Adaptive-Gain Active Phase-Inversion Aikido Controller (+1.0 untouched / -1.0 Zone 2 Inversion).",
+  "invariants": {
+    "active_phase_inversion_aikido": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "gpt2_l10h7_l11h10_top2_discovered": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 9,
+    "ns_per_diagnosis": 4.56,
+    "vectors_verified": 186
+  },
+  "params": {
+    "gamma_inv_q16": -16384,
+    "m1_layer": 15,
+    "tau1_q16": -1050,
+    "tauc_q16": 65536,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "taumem_q16": -451690,
+    "tauq_q16": 3374,
+    "taus_q16": 16384
+  },
+  "provenance": {
+    "dll_sha256": "c7455842a7c46238a4660718962286576ea5ecaeef5d544d3fcfc2080a09dff2",
+    "harvest_timestamp_utc": "2026-12-17T20:23:20Z",
+    "project": "PROJECT GLASSWING v50 COGNITIVE DIPOLE & ACTIVE AIKIDO"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "a1104629a543e53d4ddf1e03419568d16fd02c36a6a414e6dcd086a63479d4ad",
+    "zero_neural_weights": true
+  }
+}

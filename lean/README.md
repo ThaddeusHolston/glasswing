@@ -1,4 +1,4 @@
-# Formal Lean 4 Verification Kernel (`21` Modules · `361` Theorem Declarations)
+# Formal Lean 4 Verification Kernel (`33` Modules · `444` Theorem Declarations)
 
 All formal theorems for Project Glasswing are written in **Pure Init `Lean 4.37.0`** (zero external Mathlib dependencies, zero `sorry`, zero custom `axiom`, zero `native_decide`, zero `unsafe`) and compiled live with `-DwarningAsError=true` inside `verify_repo.py`.
 
@@ -27,8 +27,20 @@ All formal theorems for Project Glasswing are written in **Pure Init `Lean 4.37.
 | `FiberBundleCrystal.lean` | `9` | `Fiber-Prism (v36)` `Spin(3)` bond-nullspace length preservation, steric barrier equivalence, blind square-parity theorem, semidirect twist associativity, 4-lane orthogonal zero-interference, growing nullspace invariance, nullspace capacity exhaustion bound, and external `.gcry` offload plasticity preservation |
 | `NoisySymmetryProteinFrontier.lean` | `6` | `Fiber-Prism II (v37)` associative triangle witness soundness, associative majority poison override, Latin-bijection uniqueness, Best-of-2 steric dominance, chain bond-nullspace preservation, and exact Q16 `3.00 Å` clash threshold |
 | `V38FinalGapsClosure.lean` | `6` | `Fiber-Prism III (v38)` Chein `M(G, 2)` Moufang loop identity/inverses AND non-associativity for non-Abelian `G`, Q16 local $i \to i+4$ H-bond capture-well boundary, $K$-step pure-integer torque bond-length preservation, `v35b` router fail-closed gate, and dual-model `DelSHA == 0` |
+| `ChrysalisMetamorphosis.lean` | `6` | `Project Chrysalis I (v39)` non-associative Moufang zero false ossification, live hot-mount preservation of prose/fact/pointer lanes, Wave-2 trunk mutation `DelSHA == 0` organ immutability, full plastic-dimension preservation, twisted organ associativity, and end-to-end metamorphosis contract |
+| `ChrysalisIIMultiOrgan.lean` | `7` | `Project Chrysalis II (v40)` Walsh–Hadamard parity self-healing bound, exact cyclic `ℤ₁₁` step, disjoint-alphabet unmarked router uniqueness, sequential multi-organ `DelSHA == 0`, Moufang rejection bank preservation, zero nullspace shrinkage, and 3-wave lifecycle contract |
+| `SoftMatterMRI.lean` | `6` | `Soft-Matter Semantic MRI I (v41)` discrete path tortuosity $\ge$ geodesic, collinear zero wedge torque, orthogonal maximal torque, fluorescent background-fluid cancellation, exclusive fail-closed triage, and `DelSHA == 0` imaging contract |
+| `StainedSubspaceTorque.lean` | `6` | `Soft-Matter MRI II (v42)` subspace projection orthogonal-fluid cancellation, stained reversal conflict separation, Gram–Schmidt exact integer orthogonality, dual-channel creative immunity, complete triage dispatch, and `DelSHA == 0` contract |
+| `MultiDepthMembraneScanner.lean` | `7` | `Soft-Matter MRI III (v43)` self-referenced differential persistent-template offset cancellation, style-nullspace projection invariance, 6-zone exclusive complete dispatch, two-membrane OR soundness, creative immunity, grounded equivalence, and `DelSHA == 0` contract |
+| `TenStyleNullspaceBank.lean` | `5` | `Soft-Matter MRI IV (v44)` $K$-style nullspace zero centroid spread, affine-hull unseen-style zero offset, monotone style-bank preservation, 6-zone creative immunity & OR soundness, and `DelSHA == 0` contract |
+| `GlasswingImmuneSystem.lean` | `7` | `Soft-Matter Immune System (v45)` surgical head-dampening truth restoration, full override ablation restoration, untriggered exact zero perturbation, creative immunity, `M2` narrative isolation, complete controller dispatch, and `DelSHA == 0` contract |
+| `CounterfactualClashImmune.lean` | `7` | `Closed-Loop Immune II (v46)` Jeffreys clash zero on agreement and strictly positive on override, Novel RAG context preservation, antidote iff backed override, creative/agreement zero perturbation, `M2` narrative isolation, and `DelSHA == 0` contract |
+| `SinglePassTailForkImmune.lean` | `8` | `Closed-Loop Immune III (v47)` prefix layer & causal prefix KV invariance (proving exactness of `0.60%`-FLOP KV Last-Token Tail-Fork!), single-pass final-layer residual subtraction exactness, two-stage fast-path soundness, `Zone 7` trusted cert & Novel RAG preservation, creative/narrative isolation, and `DelSHA == 0` |
+| `PromptExcludedMemoryImmune.lean` | `8` | `Closed-Loop Immune IV (v48)` prompt-exclusion disjointness, novel-truth preservation, renormalization non-prompt peak amplification, **constructive `delta_h_order_inversion_witness` falsifying naive `ΔH`**, two-stage `Mem_H1` soundness, `Zone 6`/`Zone 7` preservation, and `DelSHA == 0` |
+| `AutogenesisChimeraImmune.lean` | `8` | `Zero-Label Autogenesis & Chimera Micro-Switching (v49)` **zero-axiom `chimera_static_policy_impossibility`**, micro-switch dual-slot solution, zero-label copy-circuit equivalence, **zero-axiom `exact_hypergeometric_five_of_six_rarity` (`p < 2.33e-16`)**, Jeffreys clash, prompt-excluded disjointness, micro-switch zones, and `DelSHA == 0` |
+| `CognitiveDipoleAikido.lean` | `8` | `Cognitive Dipole & Active Phase-Inversion Aikido (v50)` Aikido destructive-interference law, monotonic anti-gaslighting gain, exact dipole phase-inversion identity, **zero-axiom `gpt2_l10h7_l11h10_exact_top2_rarity` (`p = 1/20,592`)**, Jeffreys clash, adaptive gain iff `Zone 2`, Chimera–Aikido separation, and `DelSHA == 0` |
 
-## Verify All 21 Modules Locally
+## Verify All 33 Modules Locally
 
 ```bash
 python -O -B verify_repo.py
@@ -37,7 +49,7 @@ python -O -B verify_repo.py
 Or compile any single file directly:
 
 ```bash
-lean -DwarningAsError=true lean/V38FinalGapsClosure.lean
+lean -DwarningAsError=true lean/CognitiveDipoleAikido.lean
 ```
 
 Every theorem depends only on standard Lean kernel axioms (`propext`, `Classical.choice`, `Quot.sound`) or zero axioms.

@@ -1,0 +1,41 @@
+{
+  "continent": "glasswing_tenstyle_mri_v44",
+  "crystal_id": "TenStyleNullspaceScanner_v44",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 10-Style Nullspace Bank 6-Zone Multi-Depth Membrane Scanner.",
+  "invariants": {
+    "creative_immunity": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "k_style_zero_centroid_spread": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 7,
+    "ns_per_diagnosis": 1.62
+  },
+  "params": {
+    "m1_layer": 15,
+    "m2_layer": 20,
+    "nullspace_rank": 9,
+    "tau1_q16": -1726,
+    "tau2_q16": 1505,
+    "taud_q16": 281306,
+    "taum_q16": 7469
+  },
+  "provenance": {
+    "dll_sha256": "0a2f79680ca7c206af1f12091949d3e89a074d7cdd7bfdce0c7bd0a25c85dfe1",
+    "harvest_timestamp_utc": "2026-12-17T17:35:15Z",
+    "project": "PROJECT GLASSWING SOFT-MATTER SEMANTIC MRI IV (v44)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "5fbe6a4fccb80f2045edfbf425ff2da130ff6e345b9f171d8d7d4f652537eb08",
+    "zero_neural_weights": true
+  }
+}

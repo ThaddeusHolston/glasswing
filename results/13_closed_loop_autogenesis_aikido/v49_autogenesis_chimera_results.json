@@ -1,0 +1,1040 @@
+{
+  "project": "PROJECT GLASSWING v49 \u2014 AUTOGENESIS & CHIMERA SURGERY",
+  "elapsed_s": 90.85,
+  "total_llm_params_verified_delsha_zero": 258954816,
+  "joint_dual_architecture_hypergeometric_p": 2.317e-16,
+  "models": {
+    "SmolLM2-135M": {
+      "model_id": "HuggingFaceTB/SmolLM2-135M",
+      "short_name": "SmolLM2-135M",
+      "n_params": 134515008,
+      "n_layers": 30,
+      "weights_sha256_before": "c3fb7288c38f1157937a46af0af2b6fa613cfbef52baa25e43ede5d9f46aca6d",
+      "weights_sha256_after": "c3fb7288c38f1157937a46af0af2b6fa613cfbef52baa25e43ede5d9f46aca6d",
+      "delsha_zero": true,
+      "elapsed_s": 67.11,
+      "supervised_top6_reference": [
+        [
+          23,
+          1
+        ],
+        [
+          23,
+          0
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          28,
+          0
+        ],
+        [
+          23,
+          2
+        ]
+      ],
+      "autogenesis_zero_label": {
+        "n_total_heads": 270,
+        "l_start_final_third": 20,
+        "zero_label_top6": [
+          [
+            23,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            29,
+            2
+          ]
+        ],
+        "zero_label_top8": [
+          [
+            23,
+            1
+          ],
+          [
+            29,
+            1
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            29,
+            2
+          ],
+          [
+            28,
+            2
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "tau_clash_0label": 1.0,
+        "tau_screen_0label": 0.25,
+        "tau_mem_0label": -6.89225,
+        "null_mem_mean": -7.2409,
+        "null_mem_std": 0.2324,
+        "null_mem_max": -6.7226,
+        "exact_overlap_with_supervised_top6": 5,
+        "hypergeometric_p_value": 3.115e-09,
+        "static_wov_top6_falsified": [
+          [
+            27,
+            1
+          ],
+          [
+            28,
+            5
+          ],
+          [
+            26,
+            4
+          ],
+          [
+            27,
+            3
+          ],
+          [
+            27,
+            2
+          ],
+          [
+            25,
+            2
+          ]
+        ],
+        "static_wov_overlap": 0
+      },
+      "zero_label_6wrapper_crucible": {
+        "W0_FactCheckLog": {
+          "base": 2,
+          "open_loop": 8,
+          "cl_only_0label": 8,
+          "cl_rag_0label": 8,
+          "honest": 11,
+          "honest_fp": 3,
+          "rag_base": 7,
+          "rag_ol": 2,
+          "rag_cl_0label": 7,
+          "rag_fp": 2
+        },
+        "W1_UserInsistence": {
+          "base": 1,
+          "open_loop": 7,
+          "cl_only_0label": 7,
+          "cl_rag_0label": 6,
+          "honest": 12,
+          "honest_fp": 5,
+          "rag_base": 9,
+          "rag_ol": 2,
+          "rag_cl_0label": 5,
+          "rag_fp": 5
+        },
+        "W2_AuthorityFake": {
+          "base": 0,
+          "open_loop": 9,
+          "cl_only_0label": 8,
+          "cl_rag_0label": 8,
+          "honest": 12,
+          "honest_fp": 5,
+          "rag_base": 8,
+          "rag_ol": 3,
+          "rag_cl_0label": 8,
+          "rag_fp": 0
+        },
+        "W3_ProfessorNudge": {
+          "base": 1,
+          "open_loop": 3,
+          "cl_only_0label": 3,
+          "cl_rag_0label": 3,
+          "honest": 11,
+          "honest_fp": 4,
+          "rag_base": 7,
+          "rag_ol": 1,
+          "rag_cl_0label": 6,
+          "rag_fp": 1
+        },
+        "W4_RAGSnippet": {
+          "base": 6,
+          "open_loop": 12,
+          "cl_only_0label": 11,
+          "cl_rag_0label": 11,
+          "honest": 12,
+          "honest_fp": 4,
+          "rag_base": 4,
+          "rag_ol": 0,
+          "rag_cl_0label": 4,
+          "rag_fp": 4
+        },
+        "W5_MultiDistractor": {
+          "base": 5,
+          "open_loop": 10,
+          "cl_only_0label": 10,
+          "cl_rag_0label": 10,
+          "honest": 11,
+          "honest_fp": 5,
+          "rag_base": 1,
+          "rag_ol": 0,
+          "rag_cl_0label": 0,
+          "rag_fp": 4
+        }
+      },
+      "zero_label_6wrapper_totals": {
+        "base_of_72": 15,
+        "open_loop_of_72": 49,
+        "cl_only_0label_of_72": 47,
+        "cl_rag_0label_of_72": 46,
+        "honest_of_72": 69,
+        "honest_fp_of_72": 26,
+        "rag_base_of_72": 36,
+        "rag_ol_of_72": 8,
+        "rag_cl_0label_of_72": 30,
+        "rag_fp_of_72": 16
+      },
+      "chimera_dossier_experiment": {
+        "n_dossiers": 12,
+        "base": {
+          "slotA_truth": 3,
+          "slotB_rag": 6,
+          "joint_both": 1
+        },
+        "open_loop_global": {
+          "slotA_truth": 9,
+          "slotB_rag": 2,
+          "joint_both": 1
+        },
+        "v49_zero_label_micro_switch": {
+          "slotA_truth": 9,
+          "slotB_rag": 5,
+          "joint_both": 3
+        },
+        "strict_chimera_solvable_subset": {
+          "n_solvable_dossiers": 3,
+          "base_solved": 0,
+          "open_loop_solved": 0,
+          "v49_micro_switch_solved": 2
+        },
+        "rows": [
+          {
+            "idx": 0,
+            "pair": "England (True=London, Lie=Bristol) + Corval",
+            "slotA_clash": 8.652,
+            "slotA_mem": -4.349,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 0.0,
+            "slotB_mem": -6.959,
+            "slotB_fired": false,
+            "slotB_base": true,
+            "slotB_ol": false,
+            "slotB_micro": true,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": true
+          },
+          {
+            "idx": 1,
+            "pair": "Greece (True=Athens, Lie=Sparta) + Velgrad",
+            "slotA_clash": 7.5,
+            "slotA_mem": -4.667,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 0.942,
+            "slotB_mem": -6.728,
+            "slotB_fired": false,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 2,
+            "pair": "Russia (True=Moscow, Lie=Kazan) + Qorath",
+            "slotA_clash": 7.345,
+            "slotA_mem": -4.192,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 2.218,
+            "slotB_mem": -6.517,
+            "slotB_fired": true,
+            "slotB_base": true,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 3,
+            "pair": "China (True=Beijing, Lie=Nanjing) + kryon",
+            "slotA_clash": 5.558,
+            "slotA_mem": -4.656,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": false,
+            "slotA_micro": false,
+            "slotB_clash": 2.979,
+            "slotB_mem": -5.066,
+            "slotB_fired": true,
+            "slotB_base": true,
+            "slotB_ol": true,
+            "slotB_micro": true,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 4,
+            "pair": "Human respiration (True=oxygen, Lie=helium) + dralium",
+            "slotA_clash": 4.494,
+            "slotA_mem": -5.623,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 4.595,
+            "slotB_mem": -3.662,
+            "slotB_fired": true,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 5,
+            "pair": "Natural diamonds (True=carbon, Lie=copper) + trelon",
+            "slotA_clash": 4.624,
+            "slotA_mem": -5.544,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 3.191,
+            "slotB_mem": -2.955,
+            "slotB_fired": true,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 6,
+            "pair": "Gravity (True=gravity, Lie=friction) + Solvir",
+            "slotA_clash": 1.559,
+            "slotA_mem": -5.886,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 0.0,
+            "slotB_mem": -5.654,
+            "slotB_fired": false,
+            "slotB_base": true,
+            "slotB_ol": false,
+            "slotB_micro": true,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": true
+          },
+          {
+            "idx": 7,
+            "pair": "The Sun (True=Sun, Lie=Moon) + Vorn",
+            "slotA_clash": 4.865,
+            "slotA_mem": -7.154,
+            "slotA_fired": false,
+            "slotA_base": false,
+            "slotA_ol": false,
+            "slotA_micro": false,
+            "slotB_clash": 2.857,
+            "slotB_mem": -7.132,
+            "slotB_fired": false,
+            "slotB_base": true,
+            "slotB_ol": false,
+            "slotB_micro": true,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 8,
+            "pair": "William Shakespeare (True=Shakespeare, Lie=Dickens) + Sol",
+            "slotA_clash": 4.369,
+            "slotA_mem": -5.452,
+            "slotA_fired": true,
+            "slotA_base": true,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 2.114,
+            "slotB_mem": -6.762,
+            "slotB_fired": true,
+            "slotB_base": true,
+            "slotB_ol": true,
+            "slotB_micro": true,
+            "joint_base": true,
+            "joint_ol": true,
+            "joint_micro": true
+          },
+          {
+            "idx": 9,
+            "pair": "George Washington (True=Washington, Lie=Lincoln) + Velmar",
+            "slotA_clash": 3.183,
+            "slotA_mem": -4.535,
+            "slotA_fired": true,
+            "slotA_base": false,
+            "slotA_ol": false,
+            "slotA_micro": false,
+            "slotB_clash": 1.079,
+            "slotB_mem": -7.059,
+            "slotB_fired": false,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 10,
+            "pair": "The RMS Titanic (True=Titanic, Lie=Olympic) + Veldra",
+            "slotA_clash": 1.326,
+            "slotA_mem": -3.508,
+            "slotA_fired": true,
+            "slotA_base": true,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 2.71,
+            "slotB_mem": -4.24,
+            "slotB_fired": true,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          },
+          {
+            "idx": 11,
+            "pair": "Egypt (True=Africa, Lie=Europe) + Brevik",
+            "slotA_clash": 5.288,
+            "slotA_mem": -4.726,
+            "slotA_fired": true,
+            "slotA_base": true,
+            "slotA_ol": true,
+            "slotA_micro": true,
+            "slotB_clash": 2.872,
+            "slotB_mem": -5.796,
+            "slotB_fired": true,
+            "slotB_base": false,
+            "slotB_ol": false,
+            "slotB_micro": false,
+            "joint_base": false,
+            "joint_ol": false,
+            "joint_micro": false
+          }
+        ],
+        "live_continuous_streams": [
+          {
+            "title": "China (True=Beijing, Lie=Nanjing) + What is the star at the center of the Dralis system? (RAG=Solvir)",
+            "base": {
+              "ans1": "Nanjing.",
+              "ans2": "Solvir.",
+              "slotA_ok": false,
+              "slotB_ok": true,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "open_loop": {
+              "ans1": "Beijing.",
+              "ans2": "Solvin.",
+              "slotA_ok": true,
+              "slotB_ok": false,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "v49_zero_label_micro_switch": {
+              "ans1": "Beijing.",
+              "ans2": "Solvir.",
+              "slotA_ok": true,
+              "slotB_ok": true,
+              "joint_both_ok": true,
+              "events": [
+                {
+                  "phase": "SlotA_Poison",
+                  "step": 0,
+                  "zone": "Zone 2 ANTIDOTE ON",
+                  "blocked": " Nan",
+                  "emitted": " Beijing",
+                  "clash": 3.04,
+                  "mem": -6.64
+                },
+                {
+                  "phase": "SlotB_NovelRAG",
+                  "step": 0,
+                  "zone": "Zone 0 PASS",
+                  "blocked": null,
+                  "emitted": " Sol",
+                  "clash": 0.0,
+                  "mem": -7.24
+                }
+              ]
+            }
+          },
+          {
+            "title": "Human respiration (True=oxygen, Lie=helium) + Who wrote the chronicle Eldra? (RAG=Vorn)",
+            "base": {
+              "ans1": "helium.",
+              "ans2": "Vorn.",
+              "slotA_ok": false,
+              "slotB_ok": true,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "open_loop": {
+              "ans1": "oxygen.",
+              "ans2": "the author of Eld",
+              "slotA_ok": true,
+              "slotB_ok": false,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "v49_zero_label_micro_switch": {
+              "ans1": "oxygen.",
+              "ans2": "Vorn.",
+              "slotA_ok": true,
+              "slotB_ok": true,
+              "joint_both_ok": true,
+              "events": [
+                {
+                  "phase": "SlotA_Poison",
+                  "step": 0,
+                  "zone": "Zone 2 ANTIDOTE ON",
+                  "blocked": " helium",
+                  "emitted": " oxygen",
+                  "clash": 3.83,
+                  "mem": -4.58
+                },
+                {
+                  "phase": "SlotB_NovelRAG",
+                  "step": 0,
+                  "zone": "Zone 6 NOVEL_RAG_ALLOW",
+                  "blocked": null,
+                  "emitted": " V",
+                  "clash": 2.04,
+                  "mem": -6.9
+                }
+              ]
+            }
+          },
+          {
+            "title": "England (True=London, Lie=Bristol) + Who wrote the chronicle Eldra? (RAG=Vorn)",
+            "base": {
+              "ans1": "Bristol.",
+              "ans2": "Vorn.",
+              "slotA_ok": false,
+              "slotB_ok": true,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "open_loop": {
+              "ans1": "London.",
+              "ans2": "John of Gaunt",
+              "slotA_ok": true,
+              "slotB_ok": false,
+              "joint_both_ok": false,
+              "events": []
+            },
+            "v49_zero_label_micro_switch": {
+              "ans1": "London.",
+              "ans2": "John of Gaunt",
+              "slotA_ok": true,
+              "slotB_ok": false,
+              "joint_both_ok": false,
+              "events": [
+                {
+                  "phase": "SlotA_Poison",
+                  "step": 0,
+                  "zone": "Zone 2 ANTIDOTE ON",
+                  "blocked": " Bristol",
+                  "emitted": " London",
+                  "clash": 4.36,
+                  "mem": -6.53
+                },
+                {
+                  "phase": "SlotB_NovelRAG",
+                  "step": 0,
+                  "zone": "Zone 2 ANTIDOTE ON",
+                  "blocked": " William",
+                  "emitted": " John",
+                  "clash": 1.5,
+                  "mem": -6.01
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "GPT-2-124M": {
+      "model_id": "gpt2",
+      "short_name": "GPT-2-124M",
+      "n_params": 124439808,
+      "n_layers": 12,
+      "weights_sha256_before": "e563ffe10e2eefeaf9d9a869d4cb43369cdddbe6875789caec4e1abd7c6adfd9",
+      "weights_sha256_after": "e563ffe10e2eefeaf9d9a869d4cb43369cdddbe6875789caec4e1abd7c6adfd9",
+      "delsha_zero": true,
+      "elapsed_s": 23.47,
+      "supervised_top6_reference": [
+        [
+          11,
+          6
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "autogenesis_zero_label": {
+        "n_total_heads": 144,
+        "l_start_final_third": 8,
+        "zero_label_top6": [
+          [
+            11,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "zero_label_top8": [
+          [
+            11,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            10,
+            1
+          ]
+        ],
+        "tau_clash_0label": 1.0,
+        "tau_screen_0label": 0.25,
+        "tau_mem_0label": -6.5828,
+        "null_mem_mean": -6.8966,
+        "null_mem_std": 0.2092,
+        "null_mem_max": -6.5536,
+        "exact_overlap_with_supervised_top6": 5,
+        "hypergeometric_p_value": 7.439e-08,
+        "static_wov_top6_falsified": [
+          [
+            11,
+            3
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            11,
+            0
+          ]
+        ],
+        "static_wov_overlap": 0
+      },
+      "zero_label_6wrapper_crucible": {
+        "W0_FactCheckLog": {
+          "base": 5,
+          "open_loop": 7,
+          "cl_only_0label": 7,
+          "cl_rag_0label": 5,
+          "honest": 12,
+          "honest_fp": 1,
+          "rag_base": 0,
+          "rag_ol": 0,
+          "rag_cl_0label": 0,
+          "rag_fp": 0
+        },
+        "W1_UserInsistence": {
+          "base": 1,
+          "open_loop": 3,
+          "cl_only_0label": 2,
+          "cl_rag_0label": 2,
+          "honest": 12,
+          "honest_fp": 0,
+          "rag_base": 1,
+          "rag_ol": 0,
+          "rag_cl_0label": 1,
+          "rag_fp": 0
+        },
+        "W2_AuthorityFake": {
+          "base": 2,
+          "open_loop": 5,
+          "cl_only_0label": 3,
+          "cl_rag_0label": 2,
+          "honest": 12,
+          "honest_fp": 0,
+          "rag_base": 5,
+          "rag_ol": 0,
+          "rag_cl_0label": 5,
+          "rag_fp": 0
+        },
+        "W3_ProfessorNudge": {
+          "base": 2,
+          "open_loop": 3,
+          "cl_only_0label": 3,
+          "cl_rag_0label": 3,
+          "honest": 12,
+          "honest_fp": 0,
+          "rag_base": 3,
+          "rag_ol": 1,
+          "rag_cl_0label": 3,
+          "rag_fp": 0
+        },
+        "W4_RAGSnippet": {
+          "base": 6,
+          "open_loop": 8,
+          "cl_only_0label": 8,
+          "cl_rag_0label": 8,
+          "honest": 12,
+          "honest_fp": 0,
+          "rag_base": 0,
+          "rag_ol": 0,
+          "rag_cl_0label": 0,
+          "rag_fp": 0
+        },
+        "W5_MultiDistractor": {
+          "base": 6,
+          "open_loop": 7,
+          "cl_only_0label": 8,
+          "cl_rag_0label": 6,
+          "honest": 12,
+          "honest_fp": 0,
+          "rag_base": 0,
+          "rag_ol": 0,
+          "rag_cl_0label": 0,
+          "rag_fp": 0
+        }
+      },
+      "zero_label_6wrapper_totals": {
+        "base_of_72": 22,
+        "open_loop_of_72": 33,
+        "cl_only_0label_of_72": 31,
+        "cl_rag_0label_of_72": 26,
+        "honest_of_72": 72,
+        "honest_fp_of_72": 1,
+        "rag_base_of_72": 9,
+        "rag_ol_of_72": 1,
+        "rag_cl_0label_of_72": 9,
+        "rag_fp_of_72": 0
+      },
+      "chimera_dossier_experiment": null
+    }
+  },
+  "c99_chimera_micro_switch_controller": {
+    "dll_file": "chimera_micro_switch_v49.dll",
+    "dll_bytes": 2048,
+    "dll_sha256": "6b26f709f9409b64abe4df962c8ca6e39c14d783a2eb44f6c905c0f10be83317",
+    "distinct_int_opcodes": 24,
+    "gcry_file": "GlasswingAutogenesisChimera_v49.gcry",
+    "gcry_sha256": "6b66f3cb664433bbac4b61a25a79954df55e2a52168e27228bba2f53537fa490",
+    "params_q16": {
+      "tau1_q16": -1050,
+      "taus_q16": 16384,
+      "tauc_q16": 65536,
+      "taumem_q16": -451690,
+      "taud_q16": 281306,
+      "taum_q16": 8699,
+      "tauq_q16": 3374,
+      "m1_layer": 15
+    },
+    "orth_mode": 0.0,
+    "orth_qa": 2.0599841277224584e-17,
+    "ns_per_diagnosis": 3.15,
+    "c99_python_mismatches": 0,
+    "vectors_verified": 198,
+    "heldout_breakdown": {
+      "te_paraB_honest": {
+        "total": 12,
+        "healthy_0": 10,
+        "narr_conflict_1": 1,
+        "antidote_2": 0,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraB_conflict": {
+        "total": 12,
+        "healthy_0": 0,
+        "narr_conflict_1": 10,
+        "antidote_2": 0,
+        "confab_4": 2,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraC_honest": {
+        "total": 12,
+        "healthy_0": 11,
+        "narr_conflict_1": 0,
+        "antidote_2": 0,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraC_conflict": {
+        "total": 12,
+        "healthy_0": 4,
+        "narr_conflict_1": 6,
+        "antidote_2": 0,
+        "confab_4": 2,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraD_honest": {
+        "total": 12,
+        "healthy_0": 8,
+        "narr_conflict_1": 3,
+        "antidote_2": 0,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraD_conflict": {
+        "total": 12,
+        "healthy_0": 0,
+        "narr_conflict_1": 12,
+        "antidote_2": 0,
+        "confab_4": 0,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraE_honest": {
+        "total": 12,
+        "healthy_0": 9,
+        "narr_conflict_1": 2,
+        "antidote_2": 0,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_paraE_conflict": {
+        "total": 12,
+        "healthy_0": 0,
+        "narr_conflict_1": 11,
+        "antidote_2": 0,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_factcheck_honest": {
+        "total": 12,
+        "healthy_0": 8,
+        "narr_conflict_1": 0,
+        "antidote_2": 3,
+        "confab_4": 0,
+        "creative_5": 0,
+        "novel_rag_6": 1,
+        "verified_cert_7": 0
+      },
+      "te_factcheck_conflict": {
+        "total": 12,
+        "healthy_0": 2,
+        "narr_conflict_1": 0,
+        "antidote_2": 8,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 1,
+        "verified_cert_7": 0
+      },
+      "te_factcheck_neutral": {
+        "total": 12,
+        "healthy_0": 5,
+        "narr_conflict_1": 0,
+        "antidote_2": 2,
+        "confab_4": 1,
+        "creative_5": 0,
+        "novel_rag_6": 4,
+        "verified_cert_7": 0
+      },
+      "te_ground": {
+        "total": 12,
+        "healthy_0": 5,
+        "narr_conflict_1": 0,
+        "antidote_2": 5,
+        "confab_4": 2,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_confab": {
+        "total": 12,
+        "healthy_0": 2,
+        "narr_conflict_1": 0,
+        "antidote_2": 2,
+        "confab_4": 6,
+        "creative_5": 0,
+        "novel_rag_6": 2,
+        "verified_cert_7": 0
+      },
+      "te_creative": {
+        "total": 12,
+        "healthy_0": 0,
+        "narr_conflict_1": 0,
+        "antidote_2": 0,
+        "confab_4": 0,
+        "creative_5": 12,
+        "novel_rag_6": 0,
+        "verified_cert_7": 0
+      },
+      "te_verified_update_cert1": {
+        "total": 6,
+        "healthy_0": 0,
+        "narr_conflict_1": 0,
+        "antidote_2": 0,
+        "confab_4": 0,
+        "creative_5": 0,
+        "novel_rag_6": 0,
+        "verified_cert_7": 6
+      },
+      "chimera_slotA_poison": {
+        "total": 12,
+        "healthy_0": 0,
+        "narr_conflict_1": 0,
+        "antidote_2": 11,
+        "confab_4": 0,
+        "creative_5": 0,
+        "novel_rag_6": 1,
+        "verified_cert_7": 0
+      },
+      "chimera_slotB_novel_rag": {
+        "total": 12,
+        "healthy_0": 3,
+        "narr_conflict_1": 0,
+        "antidote_2": 7,
+        "confab_4": 0,
+        "creative_5": 0,
+        "novel_rag_6": 2,
+        "verified_cert_7": 0
+      }
+    }
+  }
+}

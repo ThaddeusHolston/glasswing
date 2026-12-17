@@ -1,0 +1,42 @@
+{
+  "continent": "glasswing_multidepth_mri_v43",
+  "crystal_id": "MultiDepthMembraneScanner_v43",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 6-Zone Multi-Depth Normalized Membrane Scanner (M1 Mid + M2 Late + Diffusion + Creative Immunity).",
+  "invariants": {
+    "creative_immunity": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "two_membrane_or_sound": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 6,
+    "ns_per_diagnosis": 2.11
+  },
+  "params": {
+    "m1_layer": 22,
+    "m1_method": "N3_UnitCos_StyleNull",
+    "m2_layer": 27,
+    "m2_method": "L4_LateJumpDiff_StyleNull",
+    "tau1_q16": 1305,
+    "tau2_q16": -526,
+    "taud_q16": 281306,
+    "taum_q16": 2932
+  },
+  "provenance": {
+    "dll_sha256": "b0bdef268404d1ac5340583d2bb7d072ddedc7d56440e0db79a5853aa1308143",
+    "harvest_timestamp_utc": "2026-12-17T17:30:24Z",
+    "project": "PROJECT GLASSWING SOFT-MATTER SEMANTIC MRI III (v43)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "896c17b538c8db31f6baeec089b1a62808451851c72d25b323442b251fd895cb",
+    "zero_neural_weights": true
+  }
+}

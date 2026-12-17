@@ -25,7 +25,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install elan & Lean 4 toolchain
         run: |
-          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain $(cat lean/lean-toolchain)
+          TOOLCHAIN=$(tr -d '\r\n' < lean/lean-toolchain)
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain "$TOOLCHAIN"
           echo "$HOME/.elan/bin" >> $GITHUB_PATH
       - name: Compile all Lean 4 proofs with -DwarningAsError=true
         run: |

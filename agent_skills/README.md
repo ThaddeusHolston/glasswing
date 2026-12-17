@@ -21,7 +21,7 @@ Once loaded, simply talk to your agent naturally:
 
 - *"Glasswing `meta-llama/Llama-3.2-3B` — check its `W_OV` rank hourglass and see if it has an Earth globe or months clock."*
 - *"Glasswing my trained checkpoint `./checkpoints/model.pt` on CPU without touching a single weight bit."*
-- *"Glasswing this model for prompted sandbagging vs. true ignorance, and test a 1D reversible steering vector."*
+- *"Glasswing this model for prompted sandbagging vs. true ignorance, run 0-Label Autogenesis to find its Cognitive Dipole (`+Pole` / `-Pole` heads), and test Goldilocks Resonant Aikido (`γ = -0.25`) with `Mem_H1` Novel-RAG preservation."*
 - *"Glasswing this PyTorch surrogate model and see if we can crystallize its learned invariants into a zero-float `.gcry` integer crystal with an analytic baseline comparison."*
 
 ---

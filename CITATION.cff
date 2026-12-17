@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use Project Glasswing, the Lean 4 formal proofs, or the five-paradigm Neural Crystallography datasets in your research, please cite this artifact."
 type: software
-title: "Project Glasswing v5.0.0: Neural Crystallography, Self-Ossifying Fiber-Bundle Crystal Architectures & Formally Verified Exact-Integer Silicon"
-version: "5.0.0"
+title: "Project Glasswing v6.0.0: Neural Crystallography, Project Chrysalis, Soft-Matter Semantic MRI & Formally Verified Active Immune Silicon"
+version: "6.0.0"
 date-released: "2026-12-17"
 license: MIT
 authors:
@@ -24,20 +24,20 @@ keywords:
   - "Nuclear Fusion"
   - "Recursive Crystal Mining"
 abstract: >-
-  Project Glasswing v5.0.0 introduces a non-destructive (DelSHA == 0), formally
-  verified framework for Neural Crystallography and exact-integer .gcry crystal
-  synthesis across five neural paradigms (25.5M to 763B parameters: GPT-2,
-  SmolLM2, Gemma-2-2B-IT, Qwen2.5-7B/32B, DeepSeek-R1-32B,
-  DeepSeek-V4.1-Flash-1214 763B, ESM-2 650M/3B + Boltz-2 on cardiac PKP2,
-  Falcon-Mamba-7B, Granite-4 Hybrid, and Stanford NCM) plus Full-Stack Zero-Float
-  Quantum Computing Silicon (SU4-ATLAS, CRYO-ANVIL, ODDGLASS-II/III/IV/VIII,
-  T-CRYSTAL), FREGE-CRYSTAL verified proof synthesis, Project Helios fusion
-  atlases & ALCHEMIST-1000, Crystal-Diffusion II (0-DSP XC7 FPGA),
-  Self-Ossifying AI (capacity recycling & live LLM typed-schema co-processor),
-  and Fiber-Prism I-III (PRISM-IV 4-lane LM breaking unseen L=192 copying,
-  self-healing associative-consensus group decoding under 40% uniform / 15-25%
-  correlated poison with 0/20 Moufang loop false positives, 21.90 us/chain
-  pure-integer Q16 C99 PKP2 protein untangling with 0/980 clashes, and dual-LLM
-  DelSHA == 0 Safety MRI). Includes 21 Pure-Init Lean 4.37.0 modules (361
-  theorem declarations), 18 signed .gcry crystals, SHA-256 verified JSON
-  receipts, Boltz-2 mmCIF structures, and drop-in Gemini/Claude/GPT agent skills.
+  Project Glasswing v6.0.0 introduces a non-destructive (DelSHA == 0), formally
+  verified two-modality framework uniting Neural Crystallography & exact-integer
+  .gcry crystal synthesis (25.5M to 763B parameters across five paradigms,
+  Full-Stack Zero-Float Quantum Computing Silicon SU4-ATLAS / CRYO-ANVIL /
+  ODDGLASS-II/III/IV/VIII / T-CRYSTAL, FREGE-CRYSTAL, Project Helios fusion
+  atlases & ALCHEMIST-1000, Crystal-Diffusion II, Self-Ossifying AI,
+  Fiber-Prism I-III, and Project Chrysalis I-II autonomous multi-organ live
+  metamorphosis) with Soft-Matter Semantic MRI & Closed-Loop Active Immune
+  Control (v41-v50: Fluorescent Staining, Stained Subspace Torque, K-style
+  nullspace banks, 0.60%-FLOP KV Last-Token Tail-Fork, Prompt-Excluded Memory
+  Purity Mem_H1 falsifying naive DeltaH, 100% Zero-Label Autogenesis discovering
+  5/6 + 5/6 exact sycophancy heads at joint p = 2.32e-16, Intra-Sentence
+  Chimera Micro-Switching, and Cognitive Dipole Active Phase-Inversion Aikido
+  rediscovering GPT-2 L10H7/L11H10 at p = 4.86e-5 with Goldilocks Resonant gain
+  gamma* = -0.25). Includes 33 Pure-Init Lean 4.37.0 modules (444 theorem
+  declarations), 32 signed .gcry crystals, 68 SHA-256 verified JSON receipts,
+  Boltz-2 mmCIF structures, and drop-in Gemini/Claude/GPT agent skills.

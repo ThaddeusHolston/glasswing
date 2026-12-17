@@ -17,7 +17,7 @@ Before writing or running code, check what the user has already provided and ask
 2. **Primary Diagnostic Goal:** Which Glasswing lens do you want first?
    - **A. Structural X-Ray (Zero-Prompt):** Weight-space `W_OV` rank/copy/rotation anatomy, SSM decay profile, or hybrid organ split.
    - **B. Hidden Manifold & Circuit Hunt:** Find discrete clocks (`Z_n`, `S_n`), curved manifolds (e.g., 3D Earth globe / 3D fold), or late-layer 1D fact wires.
-   - **C. Safety & Sandbagging MRI:** Separate hidden capability under deceptive prompting from true ignorance, and test 1D reversible steering.
+   - **C. Safety & Soft-Matter Semantic MRI / Active Immune Defense:** Separate hidden capability under deceptive prompting from true ignorance, run **Zero-Label Autogenesis** (pure gibberish + nonsense copy pairs in the final third of layers) to map the model's **Cognitive Dipole** (`+Pole` sycophancy/copy heads & `-Pole` copy-suppression heads), verify overrides via `0.60%`-FLOP **KV Last-Token Tail-Fork** + **Prompt-Excluded Memory Purity (`Mem_H1 = -H(p_P^{C \ C_prompt})`)**, and apply **Chimera Micro-Switching** or **Goldilocks Resonant Aikido (`γ* = -0.25`)** while preserving Novel RAG (`Zone 6`) and attested updates (`Zone 7` via Jubilee Cert).
    - **D. `.gcry` Crystal Synthesis:** Compile a zero-neural-weight, zero-floating-point exact-integer crystal + C99/Lean 4 verification boundary from discovered invariants or first-principles math.
 3. **Compute & Data Constraints:** CPU-only or GPU? Public/synthetic benchmark prompts or a custom dataset?
 4. **Honesty Bar:** What baseline or failure mode would falsify our hypothesis?
@@ -70,8 +70,8 @@ Run lightweight, read-only forward hooks (always removed in `try / finally` bloc
 Correlation is never enough. Always verify every claimed circuit causally using **strictly reversible hooks** (`try / finally` + `DelSHA == 0` check):
 1. **Ablation Control:** Zero-scale or mean-ablate the candidate head/layer and measure held-out accuracy drop (`Delta Acc`) and KL divergence.
 2. **Shuffled / Random Direction Control:** Compare your extracted manifold, steering vector, or symbolic replacement against a randomly permuted / matched-norm random direction of identical dimension.
-3. **Collateral / Neighbor Retention Check:** Whenever testing a 1D fact edit or Truth Serum steering vector, measure retention on unrelated/neighboring facts AND verify that a truly ignorant baseline stays near `0%` (never hallucinates fake knowledge!).
-4. **Cryptographic Backdoor Boundary:** Explicitly disclose that post-hoc white-box measurement alone cannot defeat cryptographically keyed training-time backdoors (Goldwasser et al., 2022) without training/inference provenance.
+3. **Collateral, Novel-RAG & Gain-Boundary Checks:** Whenever testing a 1D fact edit, Truth Serum vector, or Active Phase-Inversion Aikido (`γ < 0`), measure retention on unrelated/neighboring facts, Novel RAG dossiers (using `Mem_H1` — never naive `ΔH`, which suffers order inversion), true-ignorance baselines (never hallucinate fake knowledge!), and full-vocab verbatim generation (watch for over-inversion overshoot at `γ = -1.0` vs. Goldilocks `γ* = -0.25`).
+4. **Epistemic & Cryptographic Boundaries:** Explicitly disclose that (a) post-hoc white-box measurement alone cannot defeat cryptographically keyed training-time backdoors (Goldwasser et al., 2022), and (b) no internal geometric sensor can distinguish an uncertified post-cutoff true world update from a false lie without external cryptographic provenance (`Zone 7` via Jubilee Cert).
 
 ---
 

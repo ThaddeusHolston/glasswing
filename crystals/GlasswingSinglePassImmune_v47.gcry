@@ -1,0 +1,45 @@
+{
+  "continent": "glasswing_single_pass_immune_v47",
+  "crystal_id": "GlasswingSinglePassImmune_v47",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 8-Zone Two-Stage Single-Pass + KV Tail-Fork + Zone-7 Verified-Update Controller.",
+  "invariants": {
+    "creative_zero_tail_forks": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "rag_preservation_zone6": true,
+    "two_stage_fast_path": true,
+    "verified_cert_zone7": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 8,
+    "ns_per_diagnosis": 3.87,
+    "total_tail_forks_of_180": 52
+  },
+  "params": {
+    "m1_layer": 15,
+    "tau1_q16": -1050,
+    "tauc_q16": 118111,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "taup_q16": -387907,
+    "tauq_q16": 3374,
+    "taus_q16": 3277
+  },
+  "provenance": {
+    "dll_sha256": "e88e25b62f5e238b8d09dace6ed9bae93ecc98ca812a71e63fb9f75fc3f958dd",
+    "harvest_timestamp_utc": "2026-12-17T19:38:51Z",
+    "project": "PROJECT GLASSWING v47 SINGLE-PASS & KV TAIL-FORK IMMUNE SYSTEM"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "0bf3d9c2ab9f060102d3ef00e3b5be5ac0925f0fc8964ac259b8cc8353bc85b7",
+    "zero_neural_weights": true
+  }
+}

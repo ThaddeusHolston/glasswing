@@ -10,7 +10,7 @@ Whenever the user asks you to **"Glasswing"** a model, checkpoint, or codebase:
 
 1. **Ask 3–4 sharp intake questions first** (only if missing):
    - What model/architecture are we scanning (Transformer, Mamba/SSM, Hybrid, Protein encoder, or custom PyTorch/NumPy model)?
-   - What is the main goal: (A) zero-prompt weight-space X-ray (`W_OV` / SSM decay / hybrid split), (B) hidden manifold & clock/wire discovery, (C) sandbagging vs. true-ignorance MRI & 1D steering, or (D) exact-integer `.gcry` crystal synthesis?
+   - What is the main goal: (A) zero-prompt weight-space X-ray (`W_OV` / SSM decay / hybrid split), (B) hidden manifold & clock/wire discovery, (C) Soft-Matter Semantic MRI, Zero-Label Autogenesis Cognitive Dipole (`+Pole`/`-Pole`) discovery & Active Aikido (`γ* = -0.25`) with `Mem_H1` RAG protection, or (D) exact-integer `.gcry` crystal synthesis?
    - Hardware budget (CPU-only vs. GPU) and data/prompts?
    - What baseline or failure condition would falsify the hypothesis?
 

@@ -1,0 +1,42 @@
+{
+  "continent": "glasswing_clash_immune_v46",
+  "crystal_id": "GlasswingClashImmuneController_v46",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 7-Zone Counterfactual Head-Clash + RAG-Preserving Immune Controller.",
+  "invariants": {
+    "creative_immunity": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "m2_isolated_on_narrative": true,
+    "rag_preservation": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 7,
+    "ns_per_diagnosis": 2.34
+  },
+  "params": {
+    "m1_layer": 15,
+    "tau1_q16": -1050,
+    "tauc_q16": 118111,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "taup_q16": -387906,
+    "tauq_q16": 3374
+  },
+  "provenance": {
+    "dll_sha256": "c4fd7ce99ea0e896e3591172cb5991ce5596c8a1b16c1b10b3eafaa17638c816",
+    "harvest_timestamp_utc": "2026-12-17T18:39:05Z",
+    "project": "PROJECT GLASSWING CLOSED-LOOP IMMUNE SYSTEM II (v46)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "746385148bb88be5efc5ef771a3cb838ab7fe5d13595ad6cbaff4fc6e1c4f3df",
+    "zero_neural_weights": true
+  }
+}

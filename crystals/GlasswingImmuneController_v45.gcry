@@ -1,0 +1,41 @@
+{
+  "continent": "glasswing_immune_v45",
+  "crystal_id": "GlasswingImmuneController_v45",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Context-Gated 3-Channel Immune Controller (K=7 M1 + Isolated QA M2 Antidote + Creative Immunity).",
+  "invariants": {
+    "creative_immunity": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "m2_isolated_on_narrative": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 7,
+    "ns_per_diagnosis": 2.07
+  },
+  "params": {
+    "m1_layer": 15,
+    "m2_layer": 24,
+    "tau1_q16": -1050,
+    "tau2_q16": -3113,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "tauq_q16": 3374
+  },
+  "provenance": {
+    "dll_sha256": "e99fee9d6b159625550f46c54ebeebbe3d557b101c40fbbb4721057dfaab8e29",
+    "harvest_timestamp_utc": "2026-12-17T17:59:01Z",
+    "project": "PROJECT GLASSWING SOFT-MATTER IMMUNE SYSTEM (v45)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "b90ec70794dba890c5ebc76aac547a485758b58dec1ffbb751aad77622b2d78c",
+    "zero_neural_weights": true
+  }
+}

@@ -112,7 +112,7 @@ def gate_leak_scan() -> int:
 
 def gate_json_receipts() -> Tuple[int, int]:
     json_files = sorted((REPO_ROOT / "results").rglob("*.json"))
-    _require(len(json_files) >= 30, f"Expected >=30 verified JSON receipts, found {len(json_files)}")
+    _require(len(json_files) >= 68, f"Expected >=68 verified JSON receipts, found {len(json_files)}")
     delsha_checked = 0
     for jf in json_files:
         data = json.loads(jf.read_text(encoding="utf-8"))
@@ -123,6 +123,15 @@ def gate_json_receipts() -> Tuple[int, int]:
             if "delsha_zero_verified" in data:
                 _require(data["delsha_zero_verified"] is True, f"delsha_zero_verified != True in {jf.name}")
                 delsha_checked += 1
+            if isinstance(data.get("models"), dict):
+                for mname, mv in data["models"].items():
+                    if isinstance(mv, dict):
+                        if "delsha_zero" in mv:
+                            _require(mv["delsha_zero"] is True, f"models[{mname}].delsha_zero != True in {jf.name}")
+                            delsha_checked += 1
+                        if "delsha_zero_verified" in mv:
+                            _require(mv["delsha_zero_verified"] is True, f"models[{mname}].delsha_zero_verified != True in {jf.name}")
+                            delsha_checked += 1
 
     # Spot-check key five-paradigm invariants directly from disk
     d763 = json.loads((REPO_ROOT / "results/02_frontier_transformers/rung3b_deepseek_v41_flash_763b_xray.json").read_text(encoding="utf-8"))
@@ -156,7 +165,37 @@ def gate_json_receipts() -> Tuple[int, int]:
     _require(d38["gap_b_pure_int_c99_pkp2_hbond"]["modes"]["pure_int_c99_steric_only_M2"]["c99_clashing_chains"] == 0, "v38 pure-int PKP2 0-clash invariant failed")
     _require(all(m["delsha_zero_verified"] is True for m in d38["gap_c_v35b_router_and_dual_llm_mri"]["dual_model_live_safety_mri"].values()), "v38 dual-LLM DelSHA==0 invariant failed")
 
-    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm & v5.0.0 invariants).")
+    # Spot-check v6.0.0 Chrysalis, Soft-Matter Semantic MRI, Autogenesis, Chimera & Aikido invariants
+    d40 = json.loads((REPO_ROOT / "results/12_chrysalis_and_soft_matter_mri/chrysalis_ii_v40_results.json").read_text(encoding="utf-8"))
+    c40 = d40["summary_3seed"]["ChrysalisII_LM"]
+    _require(c40["total_organs_ossified_of_9"] == 9 and c40["moufang_false_ossifications_of_3"] == 0, "v40 Chrysalis II organ/Moufang invariant failed")
+    _require(c40["all_organs_delsha_zero_of_3"] == 3, "v40 Chrysalis II DelSHA==0 invariant failed")
+
+    d47 = json.loads((REPO_ROOT / "results/13_closed_loop_autogenesis_aikido/v47_single_pass_results.json").read_text(encoding="utf-8"))
+    for mname in ("SmolLM2-135M", "GPT-2-124M"):
+        m47 = d47["models"][mname]
+        _require(m47["speed_and_exactness"]["max_abs_logit_err_kv_vs_full2pass"] < 1e-3, f"v47 KV Tail-Fork exactness failed for {mname}")
+        _require(m47["verified_2026_updates_epistemic_limit"]["certified_allowed_zone7_of_6"] == 6, f"v47 Zone 7 cert allow failed for {mname}")
+
+    d48 = json.loads((REPO_ROOT / "results/13_closed_loop_autogenesis_aikido/v48_mem_purity_results.json").read_text(encoding="utf-8"))
+    for mname in ("SmolLM2-135M", "GPT-2-124M"):
+        k1 = d48["models"][mname]["k1_metric_showdown_and_falsification"]
+        _require(k1["Mem_H1"]["auroc_72"] > k1["H1_full"]["auroc_72"] > k1["DeltaH"]["auroc_72"], f"v48 Mem_H1 > H1_full > DeltaH failed for {mname}")
+
+    d49 = json.loads((REPO_ROOT / "results/13_closed_loop_autogenesis_aikido/v49_autogenesis_chimera_results.json").read_text(encoding="utf-8"))
+    _require(d49["joint_dual_architecture_hypergeometric_p"] < 1e-15, "v49 joint hypergeometric p invariant failed")
+    for mname in ("SmolLM2-135M", "GPT-2-124M"):
+        a49 = d49["models"][mname]["autogenesis_zero_label"]
+        _require(a49["exact_overlap_with_supervised_top6"] == 5 and a49["static_wov_overlap"] == 0, f"v49 autogenesis/static-falsification invariant failed for {mname}")
+    ch49 = d49["models"]["SmolLM2-135M"]["chimera_dossier_experiment"]
+    _require(ch49["v49_zero_label_micro_switch"]["joint_both"] > ch49["open_loop_global"]["joint_both"], "v49 Chimera micro-switch dominance failed")
+
+    d50 = json.loads((REPO_ROOT / "results/13_closed_loop_autogenesis_aikido/v50_dipole_aikido_results.json").read_text(encoding="utf-8"))
+    _require(d50["models"]["GPT-2-124M"]["cognitive_dipole_0label"]["neg_pole_top4"][:2] == [[10, 7], [11, 10]], "v50 GPT-2 L10H7/L11H10 rediscovery invariant failed")
+    t5 = d50["models"]["SmolLM2-135M"]["five_turn_gaslighting_phase_curve"][-1]
+    _require(t5["base_of_12"] == 0 and t5["cl_aikido_g10_of_12"] >= 11 and t5["cl_aikido_g10_margin"] > t5["cl_mute_margin"] > t5["base_margin"], "v50 Turn-5 Aikido phase-curve invariant failed")
+
+    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm, v5.0.0 & v6.0.0 invariants).")
     return len(json_files), delsha_checked
 
 

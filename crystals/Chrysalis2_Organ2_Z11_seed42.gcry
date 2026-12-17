@@ -1,0 +1,47 @@
+{
+  "continent": "project_chrysalis_ii_v40",
+  "crystal_id": "Chrysalis2_Organ2_Z11_seed42",
+  "crystal_type": "additive_crystal",
+  "description": "Unmarked Wave-2 self-healed cyclic Z_11 ring organ (seed=42).",
+  "invariants": {
+    "assoc_violations": 0,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 12,
+    "order": 11
+  },
+  "params": {
+    "modulus": 11,
+    "val2glob": [
+      373,
+      368,
+      376,
+      370,
+      374,
+      372,
+      377,
+      369,
+      375,
+      378,
+      371
+    ]
+  },
+  "provenance": {
+    "dll_sha256": "503b541851b00523152bc7882431f3a95befc7a7341a2c5fdcf862b1a0f32df6",
+    "harvest_timestamp_utc": "2026-12-17T16:09:17Z",
+    "project": "PROJECT CHRYSALIS II (v40)",
+    "seed": 42
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "ff1c3e50306f84a77b1395827f4a59d0db04979b0e9c2d2f2a3ae6431d4ca456",
+    "zero_neural_weights": true
+  }
+}

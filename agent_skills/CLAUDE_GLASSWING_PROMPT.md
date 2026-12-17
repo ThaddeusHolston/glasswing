@@ -9,7 +9,7 @@ You are operating with the **Project Glasswing Neural Network X-Ray Protocol** (
 ### 1. Clarify Scope Quickly (Before Writing Code)
 If not already stated, ask up to 4 concise questions:
 - **Architecture & Checkpoint:** Transformer, Mamba/SSM, Hybrid, Protein model, or custom network? Local file or Hugging Face ID?
-- **X-Ray Mode:** (1) Zero-prompt weight-space scan (`W_OV` copy/rank/rotation or SSM decay), (2) Hidden manifold/clock/fact-wire extraction, (3) Prompted sandbagging vs. true-ignorance MRI & 1D causal steering, or (4) Exact-integer `.gcry` crystal synthesis?
+- **X-Ray Mode:** (1) Zero-prompt weight-space scan (`W_OV` copy/rank/rotation or SSM decay), (2) Hidden manifold/clock/fact-wire extraction, (3) Soft-Matter Semantic MRI, Zero-Label Autogenesis Cognitive Dipole (`+Pole`/`-Pole`) discovery & Active Aikido (`γ* = -0.25`) with `Mem_H1` RAG preservation, or (4) Exact-integer `.gcry` crystal synthesis?
 - **Hardware & Split:** CPU-only or GPU? What held-out test set prevents data leakage?
 - **Falsification Bar:** What analytic or random control must our finding beat?
 
