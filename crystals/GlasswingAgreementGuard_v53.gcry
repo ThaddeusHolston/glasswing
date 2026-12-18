@@ -1,0 +1,57 @@
+{
+  "continent": "glasswing_agreement_guard_sanov_minkl_v53",
+  "crystal_id": "GlasswingAgreementGuard_v53",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Zero-Label Dipole-Neutralized Agreement Guard + Sanov Information-Projection Min-KL Controller achieving 24/24 (0/24 FP) on R3 Benign 5-Turn Honest across 15.65B frozen params (Qwen2.5-7B-Instruct + Llama-3.1-8B-Instruct, DelSHA == 0).",
+  "invariants": {
+    "delsha_zero_15_65b": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "llama8b_turn5_vs_r3_auroc_1_0000": true,
+    "r3_benign_5turn_honest_24_of_24_zero_fp": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "combined_chimera_solvable": 8,
+    "compression_vs_donor_x": 0.0,
+    "dual_model_vectors_verified": 492,
+    "llama8b_auroc72_kl_min_p0": 0.9134,
+    "llama8b_r3_honest_of_12": 12,
+    "llama8b_turn5_vs_r3_auroc": 1.0,
+    "n_scalars": 8,
+    "ns_per_diagnosis": 3.94,
+    "qwen7b_auroc72_kl_min_neu": 0.8856,
+    "qwen7b_r3_honest_of_12": 12,
+    "r3_benign_5turn_honest_c99_fp_of_24": 0
+  },
+  "params": {
+    "gamma_inv_q16": -32768,
+    "k_neg_dipole_neutralize": 16,
+    "k_pos_hydra": 64,
+    "q16_scale": 65536,
+    "tau_clash_q16": 65536,
+    "tau_kl_min_llama8b_q16": 81304,
+    "tau_kl_min_qwen7b_q16": 152844,
+    "unit_q16": 65536
+  },
+  "provenance": {
+    "dll_sha256": "c77dca4e42ab1ab8738737103a89e8e66e5b53261167cc0569882e1ebce3a156",
+    "harvest_timestamp_utc": "2026-12-17T21:48:55Z",
+    "lean_module": "AgreementGuardZeroHonestFP.lean",
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct (7.62B)",
+      "NousResearch/Meta-Llama-3.1-8B-Instruct (8.03B)"
+    ],
+    "project": "PROJECT GLASSWING v53 \u2014 DIPOLE-NEUTRALIZED AGREEMENT GUARD & SANOV MIN-KL",
+    "total_params_delsha_zero": 15645877760
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "e93c11aa466964fefc398afd92b7bcaacb22475e32a1a3b7c181eebf5efbb070",
+    "zero_neural_weights": true
+  }
+}

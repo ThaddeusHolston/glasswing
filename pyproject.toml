@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glasswing-crystallography"
-version = "6.0.0"
-description = "Project Glasswing v6.0.0: Neural Crystallography, Project Chrysalis, Soft-Matter Semantic MRI & Formally Verified Active Immune Silicon"
+version = "6.1.0"
+description = "Project Glasswing v6.1.0: Frontier 15.65B Active Immune Aikido, RLHF Paradox Cracker (KL_Ign), Sanov Min-KL Agreement Guard & Neural Crystallography"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"

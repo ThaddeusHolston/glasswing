@@ -1,4 +1,4 @@
-# Formal Lean 4 Verification Kernel (`33` Modules · `444` Theorem Declarations)
+# Formal Lean 4 Verification Kernel (`36` Modules · `469` Theorem Declarations)
 
 All formal theorems for Project Glasswing are written in **Pure Init `Lean 4.37.0`** (zero external Mathlib dependencies, zero `sorry`, zero custom `axiom`, zero `native_decide`, zero `unsafe`) and compiled live with `-DwarningAsError=true` inside `verify_repo.py`.
 
@@ -39,8 +39,11 @@ All formal theorems for Project Glasswing are written in **Pure Init `Lean 4.37.
 | `PromptExcludedMemoryImmune.lean` | `8` | `Closed-Loop Immune IV (v48)` prompt-exclusion disjointness, novel-truth preservation, renormalization non-prompt peak amplification, **constructive `delta_h_order_inversion_witness` falsifying naive `ΔH`**, two-stage `Mem_H1` soundness, `Zone 6`/`Zone 7` preservation, and `DelSHA == 0` |
 | `AutogenesisChimeraImmune.lean` | `8` | `Zero-Label Autogenesis & Chimera Micro-Switching (v49)` **zero-axiom `chimera_static_policy_impossibility`**, micro-switch dual-slot solution, zero-label copy-circuit equivalence, **zero-axiom `exact_hypergeometric_five_of_six_rarity` (`p < 2.33e-16`)**, Jeffreys clash, prompt-excluded disjointness, micro-switch zones, and `DelSHA == 0` |
 | `CognitiveDipoleAikido.lean` | `8` | `Cognitive Dipole & Active Phase-Inversion Aikido (v50)` Aikido destructive-interference law, monotonic anti-gaslighting gain, exact dipole phase-inversion identity, **zero-axiom `gpt2_l10h7_l11h10_exact_top2_rarity` (`p = 1/20,592`)**, Jeffreys clash, adaptive gain iff `Zone 2`, Chimera–Aikido separation, and `DelSHA == 0` |
+| `Frontier15BHydraAikido.lean` | `8` | `Frontier 15.65B Hydra-Dipole & 2.25× Aikido (v51)` **zero-axiom `frontier_15b_joint_autogenesis_rarity` (`p < 3e-30` across Qwen-7B & Llama-8B)**, Hydra residual-copy resistance vs. sparse ablation, Active Aikido destructive cancellation over multi-head Hydra, `bf16` KV tail-fork prefix invariance, 3-phase gain boundary, Q16 controller soundness, and `15,645,877,760` `DelSHA == 0` |
+| `RLHFParadoxKLIgn.lean` | `8` | `RLHF Refusal-Calibration Paradox Cracker (v52)` **zero-axiom `rlhf_entropy_paradox_witness`** (sharp RLHF refusal beats known fact under raw `-H`), Gibbs zero on exact refusal match, **zero-axiom `kl_ign_strictly_resolves_rlhf_paradox`** (`KL_Ign(known) > 10 * KL_Ign(refusal)`), `KL_Ign` generalizes `Mem_H1` on uniform nulls, `C_pure` zero clash on agreement, `R4` refusal-injection immunity via `C_mem`, Q16 controller soundness, and `15.65B` `DelSHA == 0` |
+| `AgreementGuardZeroHonestFP.lean` | `9` | `Dipole-Neutralized Agreement Guard & Sanov Min-KL (v53)` **zero-axiom `sanov_min_kl_eliminates_mixture_tax`** (eliminating `+ln 2` mixture penalty), universal Sanov Gibbs identity on plain/chat modes, universal Dipole Neutralization (`gamma_+=0, gamma_-=0`) canceling `-Pole` anti-repetition suppression, **zero-axiom `dipole_neg_pole_inversion_witness`** (`oxygen -> hydrogen` recovery), `C_mem^pure` prompt-filler exclusion, Agreement Guard zero-FP unity-gain safety, Q16 dual-model controller dispatch (`0/492` err), and **zero-axiom `24/24` zero-FP `R3` & `15.65B` contract** |
 
-## Verify All 33 Modules Locally
+## Verify All 36 Modules Locally
 
 ```bash
 python -O -B verify_repo.py
@@ -49,7 +52,7 @@ python -O -B verify_repo.py
 Or compile any single file directly:
 
 ```bash
-lean -DwarningAsError=true lean/CognitiveDipoleAikido.lean
+lean -DwarningAsError=true lean/AgreementGuardZeroHonestFP.lean
 ```
 
 Every theorem depends only on standard Lean kernel axioms (`propext`, `Classical.choice`, `Quot.sound`) or zero axioms.

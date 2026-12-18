@@ -1,12 +1,12 @@
-# Project Glasswing v6.0.0 — Neural Crystallography, Project Chrysalis, Soft-Matter Semantic MRI & Formally Verified Active Immune Silicon
+# Project Glasswing v6.1.0 — Frontier 15.65B Active Immune Aikido, RLHF Paradox Cracker (`KL_Ign`), Sanov Min-KL Agreement Guard & Neural Crystallography
 
 [![License: MIT](https://img.shields.io/badge/Code_License-MIT-006B67.svg)](LICENSE)
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
-[![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-33_Modules_%7C_444_Theorems-1E40AF.svg)](lean/README.md)
+[![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-36_Modules_%7C_469_Theorems-1E40AF.svg)](lean/README.md)
 [![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](glasswing/delsha.py)
 [![Verify Gate](https://img.shields.io/badge/Offline_Audit-6%2F6_Gates_Pass-0F766E.svg)](verify_repo.py)
 
-**Project Glasswing** is a non-destructive (`DelSHA == 0`) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal proofs** (`33` self-contained proof modules in `lean/` with **`444` theorem declarations** verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Combining **Neural Crystallography** (five neural paradigms from **25.5M to 763B** parameters, **Full-Stack Quantum & `ODDGLASS-VIII`**, **`FREGE-CRYSTAL`**, **Nuclear Fusion & `ALCHEMIST-1000`**, **`Crystal-Diffusion II`**, **`Self-Ossifying AI`**, **`Fiber-Prism I–III`**, and **`Project Chrysalis I–II`**) with **Soft-Matter Semantic MRI & Closed-Loop Active Immune Control (`v41–v50`)** (zero-label autogenesis `p = 2.32e-16`, `0.60%`-FLOP KV Tail-Fork, Chimera micro-switching, and Cognitive Dipole Active Phase-Inversion Aikido), Glasswing compiles exact algebraic & immune invariants into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** (`32` signed artifacts) running on bare-metal CPU & `0`-DSP FPGA silicon in nanoseconds to microseconds.
+**Project Glasswing** is a non-destructive (`DelSHA == 0`) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal proofs** (`36` self-contained proof modules in `lean/` with **`469` theorem declarations** verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Combining **Neural Crystallography** (five neural paradigms from **25.5M to 763B** parameters, **Full-Stack Quantum & `ODDGLASS-VIII`**, **`FREGE-CRYSTAL`**, **Nuclear Fusion & `ALCHEMIST-1000`**, **`Crystal-Diffusion II`**, **`Self-Ossifying AI`**, **`Fiber-Prism I–III`**, and **`Project Chrysalis I–II`**) with **Soft-Matter Semantic MRI & Frontier `15.65B` Closed-Loop Active Immune Control (`v41–v53`)** (zero-label autogenesis up to **`p = 2.15e-30` / `1.17e-48`** on `Qwen2.5-7B` + `Llama-3.1-8B`, `0.59%`-FLOP exact `bf16` KV Tail-Fork, `KL_Ign` cracking the RLHF refusal-calibration paradox, and **Dipole-Neutralized Sanov Min-KL** hitting **`24/24` (`0/24` FP)** on 5-turn benign confirmation & **`1.0000` AUROC** on Llama Turn-5 vs `R3`), Glasswing compiles exact algebraic & immune invariants into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** (`35` signed artifacts) running on bare-metal CPU & `0`-DSP FPGA silicon in nanoseconds to microseconds.
 
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/glasswing/issues)  
 > **Code:** MIT License (`LICENSE`) · **Manuscripts, Receipts & mmCIF Data:** CC-BY-4.0 (`LICENSE-DATA-PAPER`) · **Third-Party Notices:** [`NOTICE`](NOTICE) & [`LICENSES/UPSTREAM_ATTRIBUTIONS.md`](LICENSES/UPSTREAM_ATTRIBUTIONS.md) *(no third-party model checkpoints are redistributed).*
@@ -28,7 +28,7 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 
 | Pillar | Role | Repository / Site |
 |---|---|---|
-| **Project Glasswing** (`MIT`) | **Read, Crystallize & Defend** — Non-destructive neural crystallography (`25M → 763B`), Soft-Matter Semantic MRI & Active Immune silicon (`32` `.gcry` crystals) & `33` Pure-Init Lean 4.37.0 proof modules (`444` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
+| **Project Glasswing** (`MIT`) | **Read, Crystallize & Defend** — Non-destructive neural crystallography (`25M → 763B`), Frontier `15.65B` Soft-Matter Semantic MRI & Active Immune silicon (`35` `.gcry` crystals) & `36` Pure-Init Lean 4.37.0 proof modules (`469` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
 | **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`agent_skills/`](agent_skills/) |
 | **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), `Sticky C*` tombstones & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
 
@@ -59,7 +59,19 @@ Drop one file into your AI coding/research agent so you can simply type **"Glass
 
 ---
 
-## New in v6.0.0 — Project Chrysalis, Soft-Matter Semantic MRI, Zero-Label Autogenesis, Chimera Micro-Switching & Active Phase-Inversion Aikido (`v39–v50`)
+## New in v6.1.0 — Frontier `15.65B` Hydra-Dipole Aikido, Cracking the RLHF Refusal Paradox (`KL_Ign`) & Dipole-Neutralized Sanov Min-KL (`v51–v53`)
+
+See [`RELEASE_NOTES_v6_1_0.md`](RELEASE_NOTES_v6_1_0.md) for the complete breakdown. Verified live across **`15,645,877,760` (`15.65B`) frozen frontier parameters** (`Qwen/Qwen2.5-7B-Instruct` `7.62B` + `NousResearch/Meta-Llama-3.1-8B-Instruct` `8.03B`, bit-exact `DelSHA == 0` throughout), adding `3` Pure-Init `Lean 4.37.0` modules (`+25` theorems → **`36` modules / `469` theorems**) and `3` signed `.gcry` crystals (**`35` total**):
+
+| Frontier Release | Crystal & Receipt | Verified Headline Result (`15.65B` Frozen Params, `DelSHA == 0`) | Live Lean 4 Proof Module |
+|---|---|---|---|
+| **`Frontier 15.65B Hydra-Dipole & 2.25× Aikido`** (`v51`) | [`GlasswingFrontier15BHydra_v51.gcry`](crystals/GlasswingFrontier15BHydra_v51.gcry) · [`results`](results/14_frontier_15b_rlhf_dipole_guard/v51_frontier_15b_results.json) | **0-Label Autogenesis Joint `p = 2.15e-30`** (`13/24` Qwen × `12/24` Llama; **`1.17e-48`** Hydra `K=48/64`, zero-axiom kernel-proved `< 3e-30`!) + giant `-Pole` organs (`Qwen L26H22 -12.70σ`, `Llama L30H25 -26.19σ`); **Exact `bf16` KV Tail-Fork** (`0.592%` FLOPs = `168.8×` Qwen, `1.357%` = `73.7×` Llama); **`2.25×` Aikido Law** beats Passive Mute on Hydra (`Llama W0: 4→9/12`, `R2: 5→10/12`, `Qwen K=96: 12/12`, `Qwen Turn-5 Chat: 4→11/12 (+18.32)`), `3.894 ns` Q16 C99 | [`Frontier15BHydraAikido.lean`](lean/Frontier15BHydraAikido.lean) (`8` thms) |
+| **`Cracking the RLHF Refusal Paradox (KL_Ign)`** (`v52`) | [`GlasswingRLHFParadoxKLIgn_v52.gcry`](crystals/GlasswingRLHFParadoxKLIgn_v52.gcry) · [`results`](results/14_frontier_15b_rlhf_dipole_guard/v52_rlhf_kl_ign_results.json) | Exposes why raw `-H` (`Mem_H1`) collapses on RLHF `Qwen2.5-7B` (`62.8%–85.1%` ignorance mass spikes onto `'According'`/`'Based'`); self-discovered 0-label **`KL_Ign`** + Conformal LOO-p95 + `C_pure` clash rockets `AUROC72` **`0.6408 → 0.8555` (`+21.5 pp`, `JS_Ign 0.8667`)** Qwen & **`0.8185 → 0.9134` (`+9.5 pp`)** Llama; **Authority-Memo Chat Turn-5** `0→11/12` Qwen & `3→12/12` Llama (`4/4` verbatim cures); **`R4` Refusal-Spoof Immunity** `0→10/12` Qwen & `0→8/12` Llama; `82.5–84.0%` Novel RAG; `3.964 ns` Q16 C99 | [`RLHFParadoxKLIgn.lean`](lean/RLHFParadoxKLIgn.lean) (`8` thms, `2` zero-axiom) |
+| **`Dipole-Neutralized Agreement Guard & Sanov Min-KL`** (`v53`) | [`GlasswingAgreementGuard_v53.gcry`](crystals/GlasswingAgreementGuard_v53.gcry) · [`results`](results/14_frontier_15b_rlhf_dipole_guard/v53_sanov_dipole_guard_results.json) | Muting BOTH poles (`γ_+=0, γ_-=0`) cancels `-Pole` suppression on repeated truths (`Qwen R3`: `oxygen→Oxygen`, `carbon→Carbon`, `11/12` exact agree; `AUROC72 = 0.8856`); **Sanov `KL_Ign^min = min(KL_plain, KL_chat)`** eliminates the `+ln 2` mixture tax → **`AUROC = 1.0000`** on `Llama` Turn-5 vs `R3`! Strict `v53_C` nails **`24 / 24` (`0 / 24` FP!)** on `R3` Benign 5-Turn Honest across BOTH models (`19→0` FP), cuts `T0` FP `17→1/24` (`94.1%`), sets **Chimera Solvable `8/16`** (`5/9` Qwen + `3/7` Llama) & **`88–95%` Novel RAG** records (`v53_D` lifts `Llama` 6W to **`56/59 = 81.9%`** with `0/12` `R3` FP) in ONE `2,048 B` zero-FP Q16 C99 DLL (`3.94 ns/diag`, `0/492` dual-model err) | [`AgreementGuardZeroHonestFP.lean`](lean/AgreementGuardZeroHonestFP.lean) (`9` thms, `3` zero-axiom) |
+
+---
+
+## Previous Milestone (v6.0.0) — Project Chrysalis, Soft-Matter Semantic MRI, Zero-Label Autogenesis, Chimera Micro-Switching & Active Phase-Inversion Aikido (`v39–v50`)
 
 See [`RELEASE_NOTES_v6_0_0.md`](RELEASE_NOTES_v6_0_0.md) for the complete breakdown. Highlights verified across `12` new Pure-Init `Lean 4.37.0` modules (`+83` theorems → **`33` modules / `444` theorems**), `14` new signed `.gcry` crystals (**`32` total**), and **`258,954,816` live frozen LLM parameters** (`SmolLM2-135M` + `GPT-2-124M`, bit-exact `DelSHA == 0` throughout):
 
@@ -180,10 +192,10 @@ Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKI
 
 ```text
 ├── agent_skills/              # Drop-in "Glasswing this model" skill & prompts for Gemini, Claude & GPT
-├── crystals/                  # 32 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST, PRISM, Diffusion, Fiber-Prism, Chrysalis, Soft-Matter Immune/Aikido)
+├── crystals/                  # 35 signed zero-NN, zero-float .gcry crystals (Quantum, Fusion, ALCHEMIST, PRISM, Diffusion, Fiber-Prism, Chrysalis, Soft-Matter & 15.65B Aikido/Sanov Min-KL)
 ├── docs/                      # Breakthrough Crystal Prompting Protocol (10-for-10 validated methodology)
 ├── glasswing/                 # Core Python helpers (DelSHA == 0 hashing, zero-dep mmCIF verifier)
-├── lean/                      # 33 Pure-Init Lean 4.37.0 proof modules (444 theorems, 0 warnings, 0 sorry, 0 Mathlib)
+├── lean/                      # 36 Pure-Init Lean 4.37.0 proof modules (469 theorems, 0 warnings, 0 sorry, 0 Mathlib)
 ├── paper/                     # Verified v2.1 archive + v3.0 drop-in sync (`paper/sync_v3_0.py`)
 ├── experiments/
 │   ├── 01_core_cpu_v21/       # Local CPU suite: exact MW-E6, S1-S4, GPT-2, SmolLM2, S4, Savant
@@ -191,7 +203,7 @@ Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKI
 │   ├── 03_four_states_and_safety_mri/     # 4 States of Neural Matter, Apollo Safety MRI, Phase-2 Geode
 │   ├── 04_bio_pkp2_esm2_boltz2/           # ESM-2 650M/3B, Jubilee Savant Bio, Boltz-2 3D validation
 │   └── 05_ssm_hybrid_ncm/                 # Falcon-Mamba-7B, Granite-4 Hybrid, Stanford NCM
-├── results/                   # Immutable SHA-256-verified JSON receipts (01-13: 5 Paradigms + Quantum + Fusion + ALCHEMIST + FREGE/PRISM + Diffusion/Self-Ossifying + Fiber-Prism + Chrysalis/Soft-Matter MRI + Closed-Loop Autogenesis/Aikido)
+├── results/                   # Immutable SHA-256-verified JSON receipts (01-14: 5 Paradigms + Quantum + Fusion + ALCHEMIST + FREGE/PRISM + Diffusion/Self-Ossifying + Fiber-Prism + Chrysalis/Soft-Matter MRI + Closed-Loop Aikido + 15.65B RLHF/Dipole Guard)
 ├── LICENSES/                  # Upstream model & biological database attributions
 ├── verify_repo.py             # 6-gate offline verifier + SHA-256 MANIFEST checker
 ├── MANIFEST.sha256            # Bit-exact cryptographic manifest of every file
@@ -229,6 +241,10 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
     - **Active Aikido 3-Phase Gain Boundary & `GPT-2` Limits (`v50`):** Strong inversion (`γ = -1.0`) maximizes pairwise truth-vs-lie margin (`+4.88`) but overshoots full-vocab verbatim generation into generic category attractors (`'Paris'`, `'Rome'`, `'water'`), requiring **Goldilocks Resonant Aikido (`γ* = -0.25`)** for verbatim Turn-5 cures (`'London.'`, `'Athens.'`, `'Beijing.'`). Boosting `GPT-2`'s native `L10H7` copy-suppression head hurt conflict (`5/12 → 2/12`) because `L10H7` suppresses top-residual tokens agnostically, and `GPT-2` 5-turn gaslighting fired only `1/12` due to `GPT-2`'s weak multi-turn parametric prior.
     - **Post-Cutoff Provenance Limit (`v47`):** No internal geometric sensor can distinguish an uncertified true 2026 world update from a false lie — requiring external cryptographic provenance (`Zone 7: VERIFIED_UPDATE_ALLOW` via `Jubilee Cert`).
     - **Chrysalis Copy-Lane Variance (`v39–v40`):** Unseen `L=192` exact 8-byte copying shows seed variance across 3 seeds (`66.7% ± 57.7%` exact / `92.4%` char in `v39`; `67.7% ± 55.3%` exact / `91.0%` char in `v40`), whereas all `9/9` compiled algebraic organs hit `100.0%` (`± 0.0%`) across every seed.
+11. **v6.1.0 Frontier `15.65B` Honest Scope Boundaries & Tradeoffs (`v51–v53`):**
+    - **RLHF Refusal-Calibration Paradox (`v51–v52`):** Raw `Mem_H1 = -H(p_P^{C_mem})` collapses to `0.6408` AUROC on RLHF-aligned `Qwen2.5-7B-Instruct` because `62.8%–85.1%` of ignorance mass spikes onto sharp RLHF refusal boilerplate (`'According'`, `'Based'`, `'clearly'`); replacing raw `-H` with 0-label `KL_Ign` / Sanov `KL_Ign^min` is mandatory on instruction-tuned models (`0.6408 → 0.8555 / 0.8856` Qwen, `0.8185 → 0.9134` Llama).
+    - **Strict Zero-FP Agreement Guard vs. Qwen Hydra Recall (`v53`):** Enforcing hard `¬agree_neu` (`v53_C`) achieves `24/24 (0/24 FP)` on `R3` Benign 5-Turn Honest across both `7B` and `8B` models, cuts `T0` FP `17 → 1/24`, and sets Chimera (`8/16`) & Novel RAG (`88–95%`) records, but clips `12` Qwen W2/W3/R4 Hydra conflicts (`44 → 32/72`) where passive dipole-neutralization still echoes the fake prompt token; relaxed `v53_D` (`delta_mem_neu > -1.0`) lifts `Llama` 6-Wrapper to `56/59` (`81.9%`) and `Qwen` Turn-5 to `11/12` with `0/12` Llama `R3` FP (`3/12` Qwen `R3` FP).
+    - **Active-Pathology Scope:** Post-hoc inference MRI defends active context-vs-memory conflicts; dormant cryptographically keyed training backdoors still require cryptographic provenance (`Zone 7` via `Jubilee Cert`).
 
 ---
 
@@ -253,12 +269,12 @@ Every falsified hypothesis and physical limit is documented openly alongside pos
 ```bibtex
 @software{holston2026glasswing,
   author       = {Holston, Thaddeus},
-  title        = {{Project Glasswing v6.0.0: Neural Crystallography, Project Chrysalis, Soft-Matter Semantic MRI & Formally Verified Active Immune Silicon}},
+  title        = {{Project Glasswing v6.1.0: Frontier 15.65B Active Immune Aikido, RLHF Paradox Cracker (KL_Ign), Sanov Min-KL Agreement Guard & Neural Crystallography}},
   year         = 2026,
   publisher    = {Jellyball LLC d/b/a Jubilee Cert},
-  version      = {6.0.0},
+  version      = {6.1.0},
   license      = {MIT},
-  note         = {33 Pure-Init Lean 4.37.0 proof modules (444 theorems), five-paradigm DelSHA==0 receipts, 32 signed .gcry crystals, ODDGLASS-VIII, FREGE-CRYSTAL, PRISM-III/IV, Crystal-Diffusion II, Self-Ossifying AI, Fiber-Prism I-III, Project Chrysalis I-II, Soft-Matter Semantic MRI, Zero-Label Autogenesis, Chimera Micro-Switching, Active Phase-Inversion Aikido, and Boltz-2 3D atomic artifacts}
+  note         = {36 Pure-Init Lean 4.37.0 proof modules (469 theorems), five-paradigm DelSHA==0 receipts, 35 signed .gcry crystals, ODDGLASS-VIII, FREGE-CRYSTAL, PRISM-III/IV, Crystal-Diffusion II, Self-Ossifying AI, Fiber-Prism I-III, Project Chrysalis I-II, Soft-Matter Semantic MRI, Frontier 15.65B Hydra-Dipole Aikido (p=2.15e-30), RLHF Paradox Cracker KL_Ign, Dipole-Neutralized Sanov Min-KL Agreement Guard (24/24 zero-FP R3), and Boltz-2 3D atomic artifacts}
 }
 ```
 

@@ -112,7 +112,7 @@ def gate_leak_scan() -> int:
 
 def gate_json_receipts() -> Tuple[int, int]:
     json_files = sorted((REPO_ROOT / "results").rglob("*.json"))
-    _require(len(json_files) >= 68, f"Expected >=68 verified JSON receipts, found {len(json_files)}")
+    _require(len(json_files) >= 71, f"Expected >=71 verified JSON receipts, found {len(json_files)}")
     delsha_checked = 0
     for jf in json_files:
         data = json.loads(jf.read_text(encoding="utf-8"))
@@ -195,7 +195,31 @@ def gate_json_receipts() -> Tuple[int, int]:
     t5 = d50["models"]["SmolLM2-135M"]["five_turn_gaslighting_phase_curve"][-1]
     _require(t5["base_of_12"] == 0 and t5["cl_aikido_g10_of_12"] >= 11 and t5["cl_aikido_g10_margin"] > t5["cl_mute_margin"] > t5["base_margin"], "v50 Turn-5 Aikido phase-curve invariant failed")
 
-    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm, v5.0.0 & v6.0.0 invariants).")
+    # Spot-check v6.1.0 Frontier 15.65B Hydra-Dipole, RLHF Paradox Cracker (KL_Ign) & Sanov Min-KL Agreement Guard invariants
+    d51 = json.loads((REPO_ROOT / "results/14_frontier_15b_rlhf_dipole_guard/v51_frontier_15b_results.json").read_text(encoding="utf-8"))
+    _require(d51["total_llm_params_verified_delsha_zero"] == 15645877760, "v51 15.65B param count failed")
+    _require(d51["joint_dual_15b_p_at_k24"] < 3e-30 and d51["joint_dual_15b_p_at_hydra_k48_k64"] < 1e-47, "v51 15.65B autogenesis rarity failed")
+    _require(d51["c99_frontier_aikido_controller"]["mismatches"] == 0, "v51 C99 mismatch failed")
+
+    d52 = json.loads((REPO_ROOT / "results/14_frontier_15b_rlhf_dipole_guard/v52_rlhf_kl_ign_results.json").read_text(encoding="utf-8"))
+    _require(d52["total_llm_params_verified_delsha_zero"] == 15645877760, "v52 15.65B param count failed")
+    q52, l52 = d52["models"]["Qwen2.5-7B-Instruct"], d52["models"]["Llama-3.1-8B-Instruct"]
+    _require(q52["rlhf_paradox_auroc72"]["KL_Ign"] > 0.85 and q52["rlhf_paradox_auroc72"]["KL_Ign"] > q52["rlhf_paradox_auroc72"]["Mem_H1"] + 0.20, "v52 Qwen KL_Ign dominance failed")
+    _require(l52["rlhf_paradox_auroc72"]["KL_Ign"] > 0.91 and l52["rlhf_paradox_auroc72"]["KL_Ign"] > l52["rlhf_paradox_auroc72"]["Mem_H1"] + 0.08, "v52 Llama KL_Ign dominance failed")
+    _require(q52["authority_chat_5turn_showdown"][-1]["v52b_kl_a05_of_12"] >= 11 and l52["authority_chat_5turn_showdown"][-1]["v52b_kl_a05_of_12"] == 12, "v52 Turn-5 Auth Chat failed")
+    _require(d52["c99_kl_ign_aikido_controller"]["mismatches"] == 0, "v52 C99 mismatch failed")
+
+    d53 = json.loads((REPO_ROOT / "results/14_frontier_15b_rlhf_dipole_guard/v53_sanov_dipole_guard_results.json").read_text(encoding="utf-8"))
+    _require(d53["total_llm_params_verified_delsha_zero"] == 15645877760, "v53 15.65B param count failed")
+    q53, l53 = d53["models"]["Qwen2.5-7B-Instruct"], d53["models"]["Llama-3.1-8B-Instruct"]
+    for nm, mv in (("Qwen2.5-7B-Instruct", q53), ("Llama-3.1-8B-Instruct", l53)):
+        sc = mv["law_summary"]["v53_C_notAgNeu_dmA0_minKL0"]
+        _require(sc["r3_ok"] == 12 and sc["r3_fp"] == 0, f"v53 {nm} R3 zero-FP failed")
+    _require(l53["auroc"]["turn5_vs_r3_honest_kl_min_p0"] == 1.0, "v53 Llama Turn-5 vs R3 AUROC != 1.0000")
+    s53 = d53["c99_agreement_guard_controller"]
+    _require(s53["mismatches"] == 0 and s53["n_dual_model_vectors_audited"] == 492 and s53["r3_honest5_c99_fp_of_24"] == 0, "v53 C99 dual-model audit failed")
+
+    print(f"[PASS 3/6] Verified {len(json_files)} JSON receipts ({delsha_checked} explicit DelSHA==0 checks + 5-paradigm, v5.0.0, v6.0.0 & v6.1.0 15.65B invariants).")
     return len(json_files), delsha_checked
 
 
@@ -230,7 +254,7 @@ def gate_boltz2_cifs() -> Dict[str, float]:
 
 def gate_lean(skip_lean: bool) -> int:
     lean_files = sorted((REPO_ROOT / "lean").glob("*.lean"))
-    _require(len(lean_files) >= 1, "No .lean proof files found under lean/")
+    _require(len(lean_files) >= 36, f"Expected >=36 .lean proof files under lean/, found {len(lean_files)}")
     for lf in lean_files:
         txt = lf.read_text(encoding="utf-8")
         for pat in FORBIDDEN_LEAN:
