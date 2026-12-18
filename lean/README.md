@@ -56,3 +56,8 @@ lean -DwarningAsError=true lean/AgreementGuardZeroHonestFP.lean
 ```
 
 Every theorem depends only on standard Lean kernel axioms (`propext`, `Classical.choice`, `Quot.sound`) or zero axioms.
+
+## Proof-to-Code & Formal Audit Scope
+- **Kernel cleanliness:** Mechanical audit across all `36` files confirms `0` errors, `0` warnings (`-DwarningAsError=true`), `0` `sorry`, `0` custom axioms, `0` `native_decide`, and `0` vacuous theorem hypotheses.
+- **Abstract models vs. silicon:** These Lean modules formalize the mathematical invariants, arithmetic contracts, and lightweight helper/witness lemmas (`469` declarations, `395` distinct statements); freestanding C99 and XC7 Verilog implementations live in the companion lab releases and are validated against Python/Lean via differential test vectors and SAT equivalence miters rather than certified extraction.
+- **Integer division convention:** Lean `Int./` is Euclidean (floor) division, whereas C99 `/` truncates toward zero — negative-input C ports must use explicit bit-shifts or Euclidean helpers rather than raw C `/`.

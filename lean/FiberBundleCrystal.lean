@@ -109,8 +109,15 @@ theorem semidirect_twist_associative {H : Type} (mul : H → H → H) (sigma : H
   rcases x with ⟨a, p⟩
   rcases y with ⟨b, q⟩
   rcases z with ⟨c, r⟩
-  cases p <;> cases q <;> cases r <;>
-    simp [twistMul, applyTwist, hAssoc, hAuto, hInvol]
+  cases p <;> cases q <;> cases r <;> dsimp [twistMul, applyTwist, xor]
+  · rw [hAssoc]; rfl
+  · rw [hAssoc]; rfl
+  · rw [hAssoc]; rfl
+  · rw [hAssoc]; rfl
+  · rw [hAuto, hAssoc]; rfl
+  · rw [hAuto, hAssoc]; rfl
+  · rw [hAuto, hInvol, hAssoc]; rfl
+  · rw [hAuto, hInvol, hAssoc]; rfl
 
 -- ============================================================================
 -- THEOREM 5: FOUR-LANE ORTHOGONAL INTERVENTION INVARIANCE (ZERO AXIOMS!)
