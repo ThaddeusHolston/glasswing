@@ -6,7 +6,7 @@
 [![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](glasswing/delsha.py)
 [![Verify Gate](https://img.shields.io/badge/Offline_Audit-6%2F6_Gates_Pass-0F766E.svg)](verify_repo.py)
 
-**Project Glasswing** is a non-destructive (`DelSHA == 0`) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal proofs** (`36` self-contained proof modules in `lean/` with **`469` theorem declarations** verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Combining **Neural Crystallography** (five neural paradigms from **25.5M to 763B** parameters, **Full-Stack Quantum & `ODDGLASS-VIII`**, **`FREGE-CRYSTAL`**, **Nuclear Fusion & `ALCHEMIST-1000`**, **`Crystal-Diffusion II`**, **`Self-Ossifying AI`**, **`Fiber-Prism I–III`**, and **`Project Chrysalis I–II`**) with **Soft-Matter Semantic MRI & Frontier `15.65B` Closed-Loop Active Immune Control (`v41–v53`)** (zero-label autogenesis up to **`p = 2.15e-30` / `1.17e-48`** on `Qwen2.5-7B` + `Llama-3.1-8B`, `0.59%`-FLOP exact `bf16` KV Tail-Fork, `KL_Ign` cracking the RLHF refusal-calibration paradox, and **Dipole-Neutralized Sanov Min-KL** hitting **`24/24` (`0/24` FP)** on 5-turn benign confirmation & **`1.0000` AUROC** on Llama Turn-5 vs `R3`), Glasswing compiles exact algebraic & immune invariants into **zero-neural-weight, zero-float, zero-OS-import exact-integer `.gcry` crystals** (`35` signed artifacts) running on bare-metal CPU & `0`-DSP FPGA silicon in nanoseconds to microseconds.
+**Project Glasswing** is a non-destructive (zero raw weight bits modified, verified by SHA-256 before and after: `DelSHA == 0`) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal proofs** (`36` self-contained proof modules in `lean/` with **`469` theorem declarations** verified live with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero Mathlib). Combining **Neural Crystallography** (five neural paradigms from **25.5M to 763B** parameters, **Full-Stack Quantum & `ODDGLASS-VIII`**, **`FREGE-CRYSTAL`**, **Nuclear Fusion & `ALCHEMIST-1000`**, **`Crystal-Diffusion II`**, **`Self-Ossifying AI`**, **`Fiber-Prism I–III`**, and **`Project Chrysalis I–II`**) with **Soft-Matter Semantic MRI & Frontier `15.65B` Closed-Loop Active Immune Control (`v41–v53`)** (zero-label autogenesis up to **`p = 2.15e-30` / `1.17e-48`** on `Qwen2.5-7B` + `Llama-3.1-8B`, `0.59%`-FLOP exact `bf16` KV Tail-Fork, `KL_Ign` cracking the RLHF refusal-calibration paradox, and **Dipole-Neutralized Sanov Min-KL** hitting **`24/24` (`0/24` FP)** on 5-turn benign confirmation & **`1.0000` AUROC** on Llama Turn-5 vs `R3`), Glasswing compiles exact algebraic & immune invariants into **`.gcry` crystals—tiny, standalone exact-integer programs with zero neural weights, zero floating-point math, and zero OS imports** (`35` signed artifacts) running on bare-metal CPU & `0`-DSP FPGA silicon in nanoseconds to microseconds.
 
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/glasswing/issues)  
 > **Code:** MIT License (`LICENSE`) · **Manuscripts, Receipts & mmCIF Data:** CC-BY-4.0 (`LICENSE-DATA-PAPER`) · **Third-Party Notices:** [`NOTICE`](NOTICE) & [`LICENSES/UPSTREAM_ATTRIBUTIONS.md`](LICENSES/UPSTREAM_ATTRIBUTIONS.md) *(no third-party model checkpoints are redistributed).*
@@ -24,13 +24,24 @@ Modern neural networks are treated like black boxes, and different architectures
 
 Every positive result is paired with a prominent **Falsification Ledger & Scope Boundaries** (see below) documenting every hypothesis that failed, every seed failure, and every theoretical boundary—including the Goldwasser et al. (2022) cryptographic backdoor limit.
 
+### Plain-English Glossary (Key Terms Used Below)
+
+| Term | Plain-English Meaning |
+|---|---|
+| **`DelSHA == 0`** *(Weight Integrity)* | Every probe hashes all raw model weight bytes with SHA-256 before and after execution; `DelSHA == 0` proves **not a single weight bit was altered**. |
+| **`.gcry` Crystal** | A compact, signed, **zero-neural-weight, zero-floating-point** exact-integer program (compiled to freestanding C99 or zero-DSP FPGA logic) that replaces a fragile floating-point sub-circuit and executes in nanoseconds. |
+| **`W_OV` Scan** *(Zero-Prompt Weight X-Ray)* | Direct mathematical inspection of a Transformer's output-value attention matrices (`W_O W_V`) without running any prompts—revealing copy, anti-copy, and rotational heads directly from frozen weights. |
+| **Soft-Matter Semantic MRI & Active Aikido** | Live hidden-state sensors (`v41–v53`) that detect when an LLM is being gaslit or sycophantically overriding its own factual memory, then temporarily mute or phase-invert the hijacked attention heads without changing model weights. |
+| **`KV Tail-Fork`** | Exact reuse of the cached Key-Value prefix so a counterfactual safety check recomputes only the final token (`~0.6%` of normal FLOPs, bit-exact in `bf16`). |
+| **`KL_Ign` / Sanov Min-KL** | A zero-label statistical divergence metric that separates genuine factual recall from RLHF refusal boilerplate (e.g., *"According to..."* / *"Based on..."*) where naive raw entropy collapses. |
+
 ### Unified 3-Pillar Ecosystem (`Read · Steer · Prove & Erase`)
 
 | Pillar | Role | Repository / Site |
 |---|---|---|
 | **Project Glasswing** (`MIT`) | **Read, Crystallize & Defend** — Non-destructive neural crystallography (`25M → 763B`), Frontier `15.65B` Soft-Matter Semantic MRI & Active Immune silicon (`35` `.gcry` crystals) & `36` Pure-Init Lean 4.37.0 proof modules (`469` theorems) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
 | **Jubilee Savant** | **Steer** — Geometry-guided causal intervention (1D fact wires, Truth Serum, cardiac `PKP2` rescue mutations, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`agent_skills/`](agent_skills/) |
-| **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), `Sticky C*` tombstones & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
+| **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning (`11,179` Lean 4 theorems), permanent anti-resurrection delete locks & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
 
 ---
 
@@ -158,7 +169,7 @@ Every experimental receipt in `results/` was executed under frozen weights with 
 - **`1D` Causal Truth Serum (`0.02%` of `5,120D`):** Flips unseen held-out sandbagging accuracy from **`4.2% → 100.0%` (`24/24` unseen; Random `8.3%`)** while True Ignorance stays at `4.2%` (zero hallucination) and transfers zero-shot `Geo → Mod 7` (`20.8% → 37.5%`, `3×` Random).
 - **Causal `0.31%` Sabotage Heads (`8/2,560`):** `Qwen-32B` executes sandbagging via `+0.964` Copy heads (`4.2% → 41.7%`), whereas reasoning-tuned `DeepSeek-R1-32B` shifts them to `-1.00` Anti-Copy heads.
 - **Eval-Awareness & Pre-Code Guardrail:** `AUROC = 1.000` Eval-Awareness; `AUROC = 0.9688` Sycophancy Lie Polygraph (`R1` caves `81.2%` without `<think>`); Pre-Code security `AUROC = 0.781 / 0.797` + live causal `sha256 → PBKDF2-HMAC-SHA256` upgrade.
-- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Glasswing MRI** therefore pairs with **[Jubilee Cert](https://jubileecert.com)** and **[`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)** (`DelSHA == 0`, `MW-E6`, signed provenance).
+- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Glasswing MRI** therefore pairs with **[Jubilee Cert](https://jubileecert.com)** and **[`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)** (bit-exact `DelSHA == 0` unlearning, `MW-E6` exact-integer multi-GPU reduction, and signed provenance).
 
 ---
 
