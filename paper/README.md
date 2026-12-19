@@ -1,6 +1,9 @@
 # Project Glasswing Manuscripts
 
-This directory houses the verified signed Flagship `v3.0` manuscript, complete compilable LaTeX sources, auto-generated numerical macro tables, and `v2.1` audit logs:
+This directory houses the public `v4.0` breakthroughs whitepaper synthesis, the verified signed Flagship `v3.0` manuscript (with complete compilable LaTeX sources and auto-generated numerical macro tables), and `v2.1` audit logs:
+
+- **`GLASSWING_PUBLIC_BREAKTHROUGHS_WHITEPAPER_V4_0.md` — Public Breakthroughs Whitepaper Synthesis (`v4.0`, MIT / CC-BY-4.0):**
+  - Bridges the sealed `v2.1` NeurIPS and `v3.0` five-paradigm manuscripts with `v4.0–v6.1` public MIT releases (`QUASR` stellarators + Jacobian Nullspace & Buckingham-$\Pi$ discovery + `ALCHEMIST-1000`, `ODDGLASS` Google Willow QEC silicon, Frontier `15.65B` non-destructive conflict detection `KL_Ign` / Sanov Min-KL), the **Four Formation Laws of Neural Crystallography** (`CrystalFormationLaws.lean`), and **Moment-Annihilation Observability & Preclinical Cardiac `PKP2` Assay Design** (`MinBeatAssayV31.lean`, fail-closed preclinical scope), with all hostile-referee tightenings and the complete Falsification Ledger.
 
 - **`v3_0/` — Signed Flagship Preprint Edition (`v3.0.0`, All 5 Neural Paradigms `25M → 763B`, `45` Lean 4 Theorems):**
   - `glasswing_v3_0_preprint.pdf` — Compiled signed flagship preprint (`Thaddeus Holston`, `Jellyball LLC d/b/a Jubilee Cert`).
