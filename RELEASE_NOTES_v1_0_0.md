@@ -8,8 +8,8 @@
 
 ## Release Highlights
 
-1. **Signed Flagship Preprint (`paper/v3_0/glasswing_v3_0_preprint.pdf` + complete LaTeX sources):**
-   Unifies formal exact-readout theory, CPU-replayed dissection and blind non-Abelian crystallization, and five-paradigm Neural Crystallography from `25.5M` to `763B` parameters—with `100%` auto-generated `\obs{...}` numerical macros (`numbers_v3_0.tex`, zero hand-typed drift).
+1. **Historical `v3.0` Preprint Note:**
+   The legacy `paper/v3_0/` submission bundle shipped in `v1.0.0` was withdrawn from the public repository tree in `v6.2.0` to maintain strict double-blind peer-review hygiene; see [`paper/README.md`](paper/README.md) and [`paper/GLASSWING_PUBLIC_BREAKTHROUGHS_WHITEPAPER_V4_0.md`](paper/GLASSWING_PUBLIC_BREAKTHROUGHS_WHITEPAPER_V4_0.md).
 2. **Formal Lean 4 Kernel (`45` Verified Theorems, Zero Warnings, Standard Axioms Only):**
    - [`lean/GlasswingCoreV21.lean`](lean/GlasswingCoreV21.lean): `40` verified theorems (exact integer `MW-E6` accumulation, Alexandrov causal-diamond filtering, `DelSHA == 0` serving projection, Ville anytime admission, oracle-alphabet separation, blind group-homomorphism gauge invariance, and tangent SNR scaling).
    - [`lean/GlasswingCoreV3.lean`](lean/GlasswingCoreV3.lean): Byte-identical `40`-theorem `v2.1` prefix + `5` new Pure-Init theorems (`factor_transfer`, `gram_isometry`, `protected_shift`, `residual_transport`, `decay_denominator`), kernel-checked under `lean -DwarningAsError=true` (`leanprover/lean4:v4.36.0`).
@@ -25,13 +25,9 @@
 
 ---
 
-## Independent Atomic Coordinate Verification (Boltz-2 mmCIF)
+## Historical Track 04 Withdrawal Note
 
-| Fold Structure | Atom Pair | Polar Distance (Å) | Cα–Cα (Å) | WT Cα–Cα (Å) |
-|---|---|---:|---:|---:|
-| `06_RESCUE_H733D_A691R_boltz2.cif` | `NH1–OD2` | `2.926176` | `6.263922` | `5.705820` |
-| `07_RESCUE_H733D_A691T_boltz2.cif` | `OG1–OD1` | `4.867637` | `6.179443` | `5.705820` |
-| `09_RESCUE_C796R_A836E_boltz2.cif` | `NE–OE2` | `2.271161` | `8.513829` | `7.554696` |
+*(The Track 04 biological / protein-steering structural table originally recorded in `v1.0.0` was withdrawn from this public repository in `v6.1.2`.)*
 
 ---
 
@@ -43,7 +39,7 @@ All falsifications, seed failures, and formal boundaries are reported prominentl
 - **GQA Non-Universality:** Cross-vs-within KV-group interaction ratios (`1.905`, `0.250`, `0.559` across SmolLM2 layers `26, 27, 11`) falsify a uniform query-group ordering law.
 - **Blind `S₄` Extraction Seed Sensitivity:** Seeds `42` and `43` achieved `144/144` unseen accuracy; Seed `44` scored `34/144` at step `3250` (`70/144` at step `5000`) despite a large spectral gap.
 - **Granite-4 Double-Cut Cell & R1 Safety Ceiling:** Missing joint attention+Mamba double-cut cells leave cross-organ interaction unisolated; `DeepSeek-R1-32B` starts at `100%` on instructed geo sandbagging without `<think>`, and prompt-classifier AUROCs do not establish general intent detection.
-- **Biological Research Disclaimer:** All `PKP2` / ARVC analyses and Boltz-2 3D structural predictions (`4.757 / 2.249 / 6.169 Å` full-chain RMSD; `1.091 / 1.193 / 0.724 Å` core RMSD) are exploratory computational hypotheses requiring wet-lab experimental validation and are **not** clinical or medical advice.
+- **Biological Research Scope:** Track 04 biological / protein-steering scripts and structural fold files were withdrawn from this public repository in `v6.1.2`.
 - **Cryptographic Backdoor Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc auditor can rule out cryptographically keyed training backdoors without end-to-end provenance (`Jubilee Cert`).
 
 ---

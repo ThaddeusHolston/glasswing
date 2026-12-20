@@ -1,0 +1,311 @@
+{
+  "schema": "glasswing.hypergeom_errata.v6_2",
+  "errata_note": "Raw archived v49/v50/v51 JSON receipts are preserved unmodified. This errata receipt recomputes exact upper-tail hypergeometric p-values using the true scanned layer-subset head pool N_scan (90/48 for v49-v50 final third; 392/512 for v51 final half) instead of the full-model head counts (270/144/784/1024).",
+  "v49_autogenesis_124m_135m": {
+    "models": {
+      "SmolLM2-135M": {
+        "n_layers": 30,
+        "n_heads_per_layer": 9,
+        "l_start_scanned": 20,
+        "n_total_heads_archived": 270,
+        "n_scanned_pool_true": 90,
+        "overlap_k_of_6": 5,
+        "archived_json_p_value": 3.115e-09,
+        "archived_full_pool_exact": {
+          "N": 270,
+          "K": 6,
+          "n": 6,
+          "k_obs": 5,
+          "exact_numerator": "317",
+          "exact_denominator": "101762345727",
+          "p_value": 3.1151011480260353e-09
+        },
+        "corrected_scanned_pool_exact": {
+          "N": 90,
+          "K": 6,
+          "n": 6,
+          "k_obs": 5,
+          "exact_numerator": "101",
+          "exact_denominator": "124522926",
+          "p_value": 8.110956210585672e-07
+        }
+      },
+      "GPT-2-124M": {
+        "n_layers": 12,
+        "n_heads_per_layer": 12,
+        "l_start_scanned": 8,
+        "n_total_heads_archived": 144,
+        "n_scanned_pool_true": 48,
+        "overlap_k_of_6": 5,
+        "archived_json_p_value": 7.439e-08,
+        "archived_full_pool_exact": {
+          "N": 144,
+          "K": 6,
+          "n": 6,
+          "k_obs": 5,
+          "exact_numerator": "829",
+          "exact_denominator": "11143364232",
+          "p_value": 7.439405037299152e-08
+        },
+        "corrected_scanned_pool_exact": {
+          "N": 48,
+          "K": 6,
+          "n": 6,
+          "k_obs": 5,
+          "exact_numerator": "1",
+          "exact_denominator": "48504",
+          "p_value": 2.061685634174501e-05
+        }
+      }
+    },
+    "joint_dual_model": {
+      "archived_json_p_value": 2.317e-16,
+      "archived_full_pool_p_value": 2.317449917232126e-16,
+      "corrected_scanned_pool_exact_numerator": "101",
+      "corrected_scanned_pool_exact_denominator": "6039860002704",
+      "corrected_scanned_pool_p_value": 1.672224189878293e-11
+    }
+  },
+  "v50_gpt2_copy_suppression_top2": {
+    "model": "GPT-2-124M",
+    "rediscovered_top2_neg_pole": [
+      [
+        10,
+        7
+      ],
+      [
+        11,
+        10
+      ]
+    ],
+    "l_start_scanned": 8,
+    "n_total_heads_archived": 144,
+    "n_scanned_pool_true": 48,
+    "ordered_pair_archived_144": {
+      "exact_fraction": "1/20592",
+      "p_value": 4.856254856254856e-05
+    },
+    "ordered_pair_corrected_48": {
+      "exact_fraction": "1/2256",
+      "p_value": 0.0004432624113475177
+    },
+    "unordered_pair_corrected_48": {
+      "exact_fraction": "1/1128",
+      "p_value": 0.0008865248226950354
+    }
+  },
+  "v51_dual_7b_8b_autogenesis": {
+    "models": {
+      "Qwen2.5-7B-Instruct": {
+        "n_layers": 28,
+        "n_heads_per_layer": 28,
+        "l_start_scanned": 14,
+        "n_total_heads_archived": 784,
+        "n_scanned_pool_true": 392,
+        "k_hydra": 48,
+        "overlap_and_rarity_sweep": {
+          "16": {
+            "K": 16,
+            "overlap": 7,
+            "archived_json_p_value": 3.3943834927469478e-09,
+            "archived_full_pool_p_value": 3.3943834927469478e-09,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 16,
+              "n": 16,
+              "k_obs": 7,
+              "exact_numerator": "124237230615594407",
+              "exact_denominator": "306199380439928812502232",
+              "p_value": 4.0573965380693403e-07
+            }
+          },
+          "20": {
+            "K": 20,
+            "overlap": 10,
+            "archived_json_p_value": 1.3282006137893275e-12,
+            "archived_full_pool_p_value": 1.3282006137893277e-12,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 20,
+              "n": 20,
+              "k_obs": 10,
+              "exact_numerator": "2996244851055456479",
+              "exact_denominator": "2354377780040522812270451400",
+              "p_value": 1.2726270509586129e-09
+            }
+          },
+          "24": {
+            "K": 24,
+            "overlap": 13,
+            "archived_json_p_value": 8.751233144204241e-16,
+            "archived_full_pool_p_value": 8.75123314420424e-16,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 24,
+              "n": 24,
+              "k_obs": 13,
+              "exact_numerator": "85284503992773251700811",
+              "exact_denominator": "12574551781466100671807257400043000",
+              "p_value": 6.78230965802502e-12
+            }
+          },
+          "32": {
+            "K": 32,
+            "overlap": 16,
+            "archived_json_p_value": 3.144268789408464e-16,
+            "archived_full_pool_p_value": 3.144268789408464e-16,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 32,
+              "n": 32,
+              "k_obs": 16,
+              "exact_numerator": "2267116963684240165991007223",
+              "exact_denominator": "133077815498775293320027047164546488220",
+              "p_value": 1.7036024788858248e-11
+            }
+          },
+          "48": {
+            "K": 48,
+            "overlap": 25,
+            "archived_json_p_value": 4.816673981659884e-21,
+            "archived_full_pool_p_value": 4.816673981659884e-21,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 48,
+              "n": 48,
+              "k_obs": 25,
+              "exact_numerator": "2547716003254991847843144589588179443341",
+              "exact_denominator": "23220455880670272405526347129307547076156755886929122",
+              "p_value": 1.0971860399070901e-13
+            }
+          },
+          "64": {
+            "K": 64,
+            "overlap": 33,
+            "archived_json_p_value": 4.5807864857868807e-23,
+            "archived_full_pool_p_value": 4.58078648578688e-23,
+            "corrected_scanned_pool_exact": {
+              "N": 392,
+              "K": 64,
+              "n": 64,
+              "k_obs": 33,
+              "exact_numerator": "7557228356406461303110719095418864598863846702643",
+              "exact_denominator": "44299307346700769539275254217021724036423758265698330844434310",
+              "p_value": 1.7059472955775892e-13
+            }
+          }
+        }
+      },
+      "Llama-3.1-8B-Instruct": {
+        "n_layers": 32,
+        "n_heads_per_layer": 32,
+        "l_start_scanned": 16,
+        "n_total_heads_archived": 1024,
+        "n_scanned_pool_true": 512,
+        "k_hydra": 64,
+        "overlap_and_rarity_sweep": {
+          "16": {
+            "K": 16,
+            "overlap": 6,
+            "archived_json_p_value": 3.733522677858369e-08,
+            "archived_full_pool_p_value": 3.733522677858369e-08,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 16,
+              "n": 16,
+              "k_obs": 6,
+              "exact_numerator": "15710571394277949939131",
+              "exact_denominator": "7068415603539143399322701600",
+              "p_value": 2.2226439806979793e-06
+            }
+          },
+          "20": {
+            "K": 20,
+            "overlap": 10,
+            "archived_json_p_value": 9.329238624261572e-14,
+            "archived_full_pool_p_value": 9.329238624261572e-14,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 20,
+              "n": 20,
+              "k_obs": 10,
+              "exact_numerator": "50243136053571975253",
+              "exact_denominator": "552565706746233905738357281600",
+              "p_value": 9.092698920717886e-11
+            }
+          },
+          "24": {
+            "K": 24,
+            "overlap": 12,
+            "archived_json_p_value": 2.4618904745556616e-15,
+            "archived_full_pool_p_value": 2.4618904745556616e-15,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 24,
+              "n": 24,
+              "k_obs": 12,
+              "exact_numerator": "5716841201329000302943297",
+              "exact_denominator": "610199133495294425820862075353367000",
+              "p_value": 9.368812388477583e-12
+            }
+          },
+          "32": {
+            "K": 32,
+            "overlap": 16,
+            "archived_json_p_value": 4.5660605627993816e-18,
+            "archived_full_pool_p_value": 4.5660605627993816e-18,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 32,
+              "n": 32,
+              "k_obs": 16,
+              "exact_numerator": "468219484921720177020333065502698987",
+              "exact_denominator": "1797478909605980115135651699849384951722772036240",
+              "p_value": 2.604867753493459e-13
+            }
+          },
+          "48": {
+            "K": 48,
+            "overlap": 27,
+            "archived_json_p_value": 2.6137560956097137e-27,
+            "archived_full_pool_p_value": 2.6137560956097137e-27,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 48,
+              "n": 48,
+              "k_obs": 27,
+              "exact_numerator": "95805967238671257418215288649254067430530939",
+              "exact_denominator": "310014647997343217891080633694762902696248613264689293332104900",
+              "p_value": 3.090369047319735e-19
+            }
+          },
+          "64": {
+            "K": 64,
+            "overlap": 34,
+            "archived_json_p_value": 2.425737895017241e-28,
+            "archived_full_pool_p_value": 2.425737895017241e-28,
+            "corrected_scanned_pool_exact": {
+              "N": 512,
+              "K": 64,
+              "n": 64,
+              "k_obs": 34,
+              "exact_numerator": "190433282174249920349878282177967674722042662383610439487",
+              "exact_denominator": "73078988497930944469033124208327691218340596875570280447569923861774101000",
+              "p_value": 2.6058554734873155e-18
+            }
+          }
+        }
+      }
+    },
+    "joint_dual_model": {
+      "k24_archived_json_p_value": 2.1544577518332212e-30,
+      "k24_corrected_scanned_pool_exact_numerator": "487557966260793759223930872303970862654541913867",
+      "k24_corrected_scanned_pool_exact_denominator": "7672980601142325503383456669821603606480223565827917194905994781000000",
+      "k24_corrected_scanned_pool_p_value": 6.354218674659596e-23,
+      "hydra_k48_k64_archived_json_p_value": 1.168398860525596e-48,
+      "hydra_k48_k64_corrected_scanned_pool_exact_numerator": "485169920547710091109307213179314205683324584629692887620231956782870056889621574342260025606067",
+      "hydra_k48_k64_corrected_scanned_pool_exact_denominator": "1696927428220215796743854114419798567008086669195259537328570811398617665808096975112692300414188192006990679532407762269322000",
+      "hydra_k48_k64_corrected_scanned_pool_p_value": 2.859108247525763e-31
+    }
+  }
+}

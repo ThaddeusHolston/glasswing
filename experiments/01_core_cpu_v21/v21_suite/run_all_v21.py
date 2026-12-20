@@ -23,7 +23,7 @@ def aggregate(base):
             m=s['checkpoints'][ep]
             group.append(dict(arm=name,seed=j,epoch=int(ep),train=s['train'],test=s['test'],curve=s['curve'],
                 Q=m['Q'],identity=m['identity'],rank=m['rank'],cliff=m['cliff'],model=m['fits']['3']))
-    trace=dict(continuation44=all['extension44']['result']['checkpoints']['5000']['fits']['3'],schema='anonymous.glasswing_trace.v2.1',reference=traces,S4_group=group,
+    trace=dict(continuation44=all['extension44']['result']['checkpoints']['5000']['fits']['3'],schema='glasswing_trace.v2.1',reference=traces,S4_group=group,
         GPT2_neck=all['neck']['result'],SmolLM2_GQA=all['gqa']['result'])
     dump(base/'glasswing_trace_v2_1.json',trace)
     dump(base/'results_v2_1_summary.json',all)

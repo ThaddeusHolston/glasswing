@@ -4,8 +4,9 @@ Pure-Init `Lean 4.37.0` Formal Verification Module (Zero Mathlib, zero placehold
 axioms, kernel-checked decidability only, `-DwarningAsError=true`).
 
 Formally certifies eight information-theoretic, dipole-algebraic, and control-theoretic theorems
-validated live across `15,645,877,760` frozen frontier parameters (`Qwen2.5-7B-Instruct` `7.62B` +
-`Llama-3.1-8B-Instruct` `8.03B`, bit-exact `DelSHA == 0`):
+paired with our two-model evaluation suite (`Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct`
+`8.03B`, `15,645,877,760` combined parameters across two separate frozen models; runtime `DelSHA == 0`
+verified empirically via pre/post SHA-256 parameter hashing):
   1. `sanov_min_kl_eliminates_mixture_tax` (ZERO-AXIOM KERNEL PROOF): Proves constructively that
      mixing two disjoint framing nulls (`0.5 * q_plain + 0.5 * q_chat`) imposes an unavoidable
      `+ln(2)` mixture penalty even on an exact chat-null match, whereas Sanov Information Projection

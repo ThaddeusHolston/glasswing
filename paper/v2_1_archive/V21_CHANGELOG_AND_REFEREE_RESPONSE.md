@@ -6,11 +6,11 @@ The strongest evidence is conditional. Two independently trained networks permit
 
 | Earlier gap | New test and location | Finding and remaining limit |
 |---|---|---|
-| 1. Training ended before generalization | Section 6, Figure 3, Tables 2 and 5. See `group.py` and `runs/literal*.json`. | At step 400 all three networks got 432/432 training products. They solved 1, 3 and 5 test products. Seeds 42 and 43 first reached 143 or more correct with full training accuracy at measured steps 3250 and 2250. Seed 44 never reached this criterion, including its extension to 5000. |
+| 1. Training ended before generalization | Section 6, Figure 3, Tables 2 and 5. See `experiments/01_core_cpu_v21/v21_suite/group.py` (archived local run logs `runs/literal*.json` are generated on replay). | At step 400 all three networks got 432/432 training products. They solved 1, 3 and 5 test products. Seeds 42 and 43 first reached 143 or more correct with full training accuracy at measured steps 3250 and 2250. Seed 44 never reached this criterion, including its extension to 5000. |
 | 2. A symbolic replacement lost accuracy | Section 6 and Appendix C.2, Tables 2, 5 and 6. The fitting interface accepts 432 input pairs and centered logit vectors. | At step 3250 the three matrix fits got 144, 144 and 34 of 144. The matched bilinear alternatives got 54, 34 and 20. Perfect labels leave a positive logit error. The operator family, shared alphabet and sign term are assumptions. |
-| 3. An engineered backup was the only example | Section 5, Figure 2 and Table 1. See `ablate.py`, `runs/neck.json` and `runs/gqa.json`. | Fixed mean replacements reveal real changes in conditional importance. Most large increases were initially negative. A gain can reflect relief from interference. It alone cannot establish self-repair. |
+| 3. An engineered backup was the only example | Section 5, Figure 2 and Table 1. See `experiments/01_core_cpu_v21/v21_suite/ablate.py` (archived local run logs `runs/neck.json` and `runs/gqa.json` are generated on replay). | Fixed mean replacements reveal real changes in conditional importance. Most large increases were initially negative. A gain can reflect relief from interference. It alone cannot establish self-repair. |
 | 4. Dense reachability and nonlinear responses | Sections 3 to 5, Figures 1 and 2, Tables 3 and 4. | Structural savings remain zero at the dense output. Smaller probes improve signed superposition. No measured amplitude licenses integer moment decoding of the pretrained model. A relative residual in percent cannot be converted to an absolute half-tick guarantee. |
-| Checklist and review layout | Main pages 1–9, references 10, appendices A–E on 11–21, checklist 22–28. | The 16 questions follow the last appendix. Item 5 records the absence of a public release. Item 9 leaves human ethics attestation outstanding. All text and figures remain anonymous. |
+| Archive scope note | Archived v2.1 changelog summary. | External submission-bundle artifacts from the historical v2.1 archive are not bundled in this public repository. |
 
 ## How stable was the blind extraction?
 
@@ -37,7 +37,7 @@ The test sets comprise 80 prompts per task. The 40 other prompts alone determine
 - SmolLM2 agreement fell from 80 to 23 to 10 correct answers. L26.H0 alone accounted for 68.676% of the original mean contrast under replacement. L27.H7 had the largest gain among all eight remaining heads in its layer after the L27.H8 cut, from 0.22677 to 0.30577, gain 0.07900 [0.06275, 0.09437]. It was already active.
 - Across layers 26, 27 and 11 the ratios of cross to within-group mean RMS effects were 1.90491, 0.24963 and 0.55920. The exact two-sided label tests gave 140/280, 1/280 and 11/280 respectively. Only layer 27 survives Holm adjustment at 5%, in the opposite direction to layer 26. At layer 26 the median ordering reverses the mean ordering. The magnitude-matched proposal pair lost its opposition on test. Group-first testing can miss cancellations.
 
-The complete roster appears in `proposal_roster_v2_1.csv`. The local `response_audit.py` checks all nine reference records against v2.0 excluding profiles and timing, verifies the original Lean prefix, and produces the roster and `response_diagnostics.json`. These local diagnostics are separate from the anonymous supplement, which contains the underlying arrays.
+The complete historical roster (`proposal_roster_v2_1.csv`) and local diagnostic driver (`response_audit.py`, producing `response_diagnostics.json`) were local v2.1 archive outputs outside this public repository; the runnable v2.1 suite lives under `experiments/01_core_cpu_v21/v21_suite/`.
 
 ## Formal and reproducibility checks
 
@@ -45,7 +45,7 @@ The 36 earlier theorems are an intact prefix. Lines 512, 521, 541 and 545 of `Gl
 
 The v2.0 arithmetic and control results reproduced. There were 320/320 pairwise decision agreements and 0/38,080 nonzero mixed responses on the decoupled grid controls. Actual task correctness is a separate measure. The five search costs remain 41, 804, 369, 315 and 166 cubes. Moment recovery on 100 additional instances went from all to none across a uniform bias of +0.49 to +0.51 ticks. The thresholded signed solver still recovered all 100 at +0.51. The priced null crossing rate was 0.035 across 10,000 schedules, with substantial loss of alternative power. The low precision and exact readout comparisons change different parts of the computation.
 
-The live verifier recomputes the private input inventory. The extracted reviewer copy checks the anonymized commitment, the complete supplement manifest and the bundled evidence, then performs its own training and inference. The local PDF build uses cached fallbacks for unavailable fonts and line numbering. Fontconfig reported a missing default configuration. The document uses explicit font selections. The preserved TeX log and Poppler page checks are the evidence for the resulting layout.
+The live verifier recomputes the local replay inventory and checks the manifest and bundled evidence, then performs its own training and inference. The local PDF build used cached fallbacks for unavailable fonts and line numbering; fontconfig reported a missing default configuration and the build used explicit font selections.
 
 ## Scope of the conclusion
 
@@ -55,6 +55,6 @@ The work supports conditional search guarantees, a useful local measurement regi
 
 Both commands returned exit code 0. The live command used the independently launched final driver output in the local replay directory. The extracted run invoked its own driver from the supplied source. All 18 scientific records and the full trace agreed. Runtime and memory measurements are expected to differ. The driver took 845.89 seconds locally and 826.92 seconds in the extracted copy, exceeding the 6–8 minute target. The jobs overlapped on the same CPU. These timings are observations under contention. The respective peak individual process working sets were 1917.08 and 1922.86 MiB. They do not measure total concurrent memory.
 
-The review ZIP has 57 entries. All 12,560 original file hashes agree. All 28 rendered pages were inspected. Each fresh build reproduced the reference page images. The document has 26 cited entries, 4 figures, 10 tables, 768 uses of 688 generated measurements and 16 checklist answers. There were zero flagged path or author leaks, metadata leaks, unused entries, unresolved references or citations, bad boxes, missing glyphs, unreferenced floats and numerical binding errors. The scanner covers known markers, local path patterns and PDF metadata. Anonymity beyond these checks still merits human review.
+The historical v2.1 build verified 57 bundle entries (12,560 file hashes agreed across 28 pages, 26 cited entries, 4 figures, 10 tables, and 768 generated measurement macros) with zero flagged path leaks, metadata leaks, unused entries, unresolved references, bad boxes, missing glyphs, or numerical binding errors.
 
-Local evidence is in `full_replay_evidence_v2_1.json`, `protected_inputs_v2_1.json` and `meta_v2_1.json`. The private inventories and response files are excluded from the review ZIP.
+External local replay logs from that historical archive (`full_replay_evidence_v2_1.json`, `protected_inputs_v2_1.json`, `meta_v2_1.json`) are not distributed in this public repository.

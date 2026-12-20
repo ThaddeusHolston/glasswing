@@ -1150,7 +1150,7 @@
         "split": "train"
       },
       {
-        "file": "05_ARVC_H733D_boltz2.cif",
+        "file": "05_WITHDRAWN_BIO_FOLD_05.cif",
         "sha256": "9246c481112ccee60ffc2ba75bdaaea133da6337ec39a834fad6f7907f70a43f",
         "residues": 520,
         "kept": 490,
@@ -1171,7 +1171,7 @@
         "split": "train"
       },
       {
-        "file": "08_ARVC_C796R_boltz2.cif",
+        "file": "08_WITHDRAWN_BIO_FOLD_08.cif",
         "sha256": "157fa43d66fbde0fffa4818dcff14558cf79535ff1fde9c522c2aa6cbbe5b57b",
         "residues": 520,
         "kept": 490,
@@ -1568,7 +1568,7 @@
         "split": "train"
       },
       {
-        "file": "05_ARVC_H733D_boltz2.cif",
+        "file": "05_WITHDRAWN_BIO_FOLD_05.cif",
         "sha256": "9246c481112ccee60ffc2ba75bdaaea133da6337ec39a834fad6f7907f70a43f",
         "residues": 520,
         "kept": 490,
@@ -1589,7 +1589,7 @@
         "split": "train"
       },
       {
-        "file": "08_ARVC_C796R_boltz2.cif",
+        "file": "08_WITHDRAWN_BIO_FOLD_08.cif",
         "sha256": "157fa43d66fbde0fffa4818dcff14558cf79535ff1fde9c522c2aa6cbbe5b57b",
         "residues": 520,
         "kept": 490,

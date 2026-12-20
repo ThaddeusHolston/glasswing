@@ -3,9 +3,10 @@
 Pure-Init `Lean 4.37.0` Formal Verification Module (Zero Mathlib, zero placeholders, zero custom
 axioms, kernel-checked decidability only, `-DwarningAsError=true`).
 
-Formally certifies eight information-theoretic, security, and control theorems validated live across
-`15,645,877,760` frozen frontier parameters (`Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`,
-bit-exact `DelSHA == 0`):
+Formally certifies eight information-theoretic, security, and control theorems paired with our
+two-model evaluation suite (`Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`,
+`15,645,877,760` combined parameters across two separate frozen models; runtime `DelSHA == 0`
+verified empirically via pre/post SHA-256 parameter hashing):
   1. `rlhf_entropy_paradox_witness` (ZERO-AXIOM KERNEL PROOF): Constructive exact-integer proof that
      a sharp RLHF refusal distribution has strictly higher negative entropy (`-H`, i.e., lower Shannon
      entropy) than a genuine parametric recall distribution, proving why raw `-H` (`Mem_H1`) fails on

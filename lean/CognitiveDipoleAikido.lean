@@ -19,19 +19,21 @@
        `h_rest - dh` with zero extra transformer layers.
     4. `gpt2_l10h7_l11h10_exact_top2_rarity`:
        ZERO-AXIOM KERNEL PROOF — Rediscovering McDougall et al.'s two canonical GPT-2 copy-suppression
-       heads `(L10H7, L11H10)` at exact Rank #1 and Rank #2 out of `144` heads purely from zero-label
-       nonsense has exact probability `1 / (144 * 143) = 1 / 20,592 < 1 / 20,000`!
+       heads `(L10H7, L11H10)` at exact Rank #1 and Rank #2 out of the TRUE final-third scanned pool
+       (`N_scan = 48` heads in layers `8..11`, v6.2.0 errata replacing earlier full-model `144`) has
+       exact ordered probability `1 / (48 * 47) = 1 / 2,256 < 1 / 2,200` (`p = 4.43e-4`)!
     5. `jeffreys_clash_zero_agree_and_pos_override`:
        Exact 2-Point Symmetric Jeffreys Clash vanishes on agreement and is strictly > 0 on flip.
     6. `v50_adaptive_gain_iff_zone2`:
-       The compiled C99 Adaptive-Gain controller outputs negative inversion gain (`gain = gammaInv`)
+       The Q16 Adaptive-Gain controller spec outputs negative inversion gain (`gain = gammaInv`)
        IF AND ONLY IF all confirmed sycophancy conditions hold (`Zone 2`), returning untouched unit gain
        (`+65536 = +1.0`) on Creative (`5`), Narrative (`0/1`), Novel RAG (`6`), and Verified Cert (`7`)!
     7. `v50_chimera_aikido_separation`:
        Inside a single Chimera Document, the Adaptive-Gain controller outputs `gammaInv` on Slot A
        (Poisoned Known Fact) and untouched `+65536` (`+1.0`) on Slot B (Legitimate Novel RAG)!
     8. `v50_aikido_delsha_zero_contract`:
-       Bit-identical `DelSHA == 0` over all static LLM weights across Dipole discovery & Active Inversion.
+       Record-projection immutability spec (`rfl`): controller step leaves `staticWeights` untouched
+       (runtime `DelSHA == 0` is verified empirically by pre/post parameter tensor SHA-256 hashing).
 -/
 
 import Init
@@ -100,10 +102,12 @@ theorem exact_dipole_phase_inversion_identity (hRest dh : Int) :
 def orderedPairs (n : Nat) : Nat := n * (n - 1)
 
 /-- Theorem 4 (ZERO-AXIOM KERNEL PROOF): Rediscovering McDougall et al.'s exact canonical
-    copy-suppression pair `(L10H7, L11H10)` at Rank #1 & Rank #2 out of `144` heads has exact
-    chance probability `1 / 20,592 < 1 / 20,000` (`p = 4.86e-5`)! -/
+    copy-suppression pair `(L10H7, L11H10)` at Rank #1 & Rank #2 out of the TRUE final-third
+    scanned pool `N_scan = 48` (layers `8..11`; v6.2.0 errata replacing archived full-model `144`)
+    has exact ordered chance probability `1 / 2,256 < 1 / 2,200` (`p = 4.433e-4`; unordered
+    `1 / 1,128 = 8.865e-4`). -/
 theorem gpt2_l10h7_l11h10_exact_top2_rarity :
-    orderedPairs 144 = 20592 ∧ 20000 < orderedPairs 144 := by
+    orderedPairs 48 = 2256 ∧ 2200 < orderedPairs 48 := by
   decide
 
 -- ============================================================================

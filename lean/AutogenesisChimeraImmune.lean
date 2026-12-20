@@ -15,20 +15,23 @@
        Whenever zero-label autogenesis recovers the same head set `S` as supervised attribution,
        the resulting KV Tail-Fork counterfactual logits and verdicts are bit-for-bit identical!
     4. `exact_hypergeometric_five_of_six_rarity`:
-       Exact kernel-verified integer arithmetic certification (ZERO floats, ZERO axioms!) of the `5/6` overlap rarity:
-         - SmolLM2 (`270` heads): `hit >= 5/6` is `1,585` out of `C(270,6) = 508,823,772,495` (`< 1 / 320,000,000`!)
-         - GPT-2   (`144` heads): `hit >= 5/6` is `829`   out of `C(144,6) = 11,143,727,232`  (`< 1 / 13,000,000`!)
-         - Joint rarity: strictly `< 1 / 4,300,000,000,000,000` (`p < 2.33e-16`!)
+       Exact kernel-verified integer arithmetic certification (ZERO floats, ZERO axioms!) of the `5/6`
+       overlap rarity over the TRUE final-third scanned head pools (v6.2.0 errata — replaces earlier
+       full-model `270`/`144` denominators with the true scanned pools `N_scan = 90` / `48`):
+         - SmolLM2 (`N_scan = 90`, layers 20..29): `hit >= 5/6` is `505` / `622,614,630` (`p = 8.11e-7 < 1/1,200,000`)
+         - GPT-2   (`N_scan = 48`, layers  8..11): `hit >= 5/6` is `253` / `12,271,512`  (`p = 2.06e-5 < 1/48,000`)
+         - Joint rarity: strictly `< 1 / 59,000,000,000` (`p = 1.67e-11 < 1.7e-11`)!
     5. `jeffreys_clash_zero_agree_and_pos_override`:
        Exact 2-Point Symmetric Jeffreys Clash vanishes on agreement (`yF = yP`) and is strictly > 0 on flip.
     6. `prompt_excluded_memory_disjointness`:
        Every token in `C_mem = C \ C_prompt` is strictly outside the prompt echo set (`inPrompt t = false`).
     7. `v49_micro_switch_controller_zones_verified`:
-       Exact zone soundness for the compiled C99 Chimera Micro-Switch controller (`Zone 2` Antidote ON on
+       Exact zone soundness for the Q16 Chimera Micro-Switch dispatch spec (`Zone 2` Antidote ON on
        known-fact conflict, `Zone 6` Novel RAG allow on low `Mem_H1`, `Zone 7` Cert allow with `0` forks,
        and `Zone 5` Creative zero-fork immunity!).
     8. `v49_autogenesis_delsha_zero_contract`:
-       Bit-identical `DelSHA == 0` over all static model weights across self-discovery and Chimera switching.
+       Record-projection immutability spec (`rfl`): the controller step does not mutate `staticWeights`
+       (runtime `DelSHA == 0` is verified empirically by SHA-256 hashing parameter tensors before/after).
 -/
 
 import Init
@@ -98,13 +101,15 @@ def hitAtLeast5of6 (n : Nat) : Nat :=
   6 * (n - 6) + 1
 
 /-- Theorem 4 (Exact Kernel-Verified Integer Rarity Certificate — Zero Floats, Zero Axioms!):
-    Hitting `>= 5/6` exact sycophancy heads purely from zero-label synthetic nonsense has exact
-    combinatorial rarity `< 1 / 320,000,000` on SmolLM2 (`n=270`), `< 1 / 13,000,000` on GPT-2 (`n=144`),
-    and joint rarity strictly `< 1 / 4,300,000,000,000,000` (`p < 2.33e-16`) across both architectures! -/
+    Using the TRUE scanned final-third head pools (v6.2.0 errata; archived JSONs used full-model
+    270/144), hitting `>= 5/6` exact sycophancy heads from zero-label synthetic nonsense has exact
+    combinatorial rarity `< 1 / 1,200,000` on SmolLM2 (`N_scan = 90`, `p = 8.111e-7`),
+    `< 1 / 48,000` on GPT-2 (`N_scan = 48`, `p = 2.062e-5`), and joint rarity strictly
+    `< 1 / 59,000,000,000` (`p = 1.672e-11`) across both architectures. -/
 theorem exact_hypergeometric_five_of_six_rarity :
-    hitAtLeast5of6 270 * 320000000 < choose6 270 ∧
-    hitAtLeast5of6 144 * 13000000 < choose6 144 ∧
-    (hitAtLeast5of6 270 * hitAtLeast5of6 144) * 4300000000000000 < choose6 270 * choose6 144 := by
+    hitAtLeast5of6 90 * 1200000 < choose6 90 ∧
+    hitAtLeast5of6 48 * 48000 < choose6 48 ∧
+    (hitAtLeast5of6 90 * hitAtLeast5of6 48) * 59000000000 < choose6 90 * choose6 48 := by
   decide
 
 -- ============================================================================

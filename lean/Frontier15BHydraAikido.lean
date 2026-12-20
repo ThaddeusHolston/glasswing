@@ -1,14 +1,17 @@
 /-!
-# PROJECT GLASSWING v51 — FRONTIER 15.65B HYDRA-DIPOLE, EXACT KV TAIL-FORK & ACTIVE AIKIDO
+# PROJECT GLASSWING v51 — DUAL-MODEL (7B+8B) HYDRA-DIPOLE, KV TAIL-FORK & ACTIVE AIKIDO
 Pure-Init `Lean 4.37.0` Formal Verification Module (Zero Mathlib, zero placeholders, zero custom
 axioms, kernel-checked decidability only, `-DwarningAsError=true`).
 
-Formally certifies eight structural, combinatorial, and control invariants validated across
-`15,645,877,760` live frozen parameters (`Qwen/Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`,
-bit-exact `DelSHA == 0`):
+Formally certifies eight structural, combinatorial, and control invariants paired with a two-model
+evaluation suite (`Qwen/Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`, `15,645,877,760`
+combined parameters across two separate frozen models, runtime `DelSHA == 0` verified by pre/post SHA-256):
   1. `frontier_15b_k24_hypergeometric_rarity` (ZERO-AXIOM KERNEL PROOF!): Exact integer tail bound
-     proving `13/24` in `784` heads (`Qwen2.5-7B`) x `12/24` in `1,024` heads (`Llama-3.1-8B`) has
-     joint zero-label hypergeometric probability strictly `< 3 * 10^-30`!
+     over the TRUE final-half scanned head pools (v6.2.0 errata — replacing earlier full-model
+     `784`/`1,024` denominators with `N_scan = 392` / `512`): `13/24` in `392` heads (`Qwen2.5-7B`,
+     `p = 6.78e-12`) x `12/24` in `512` heads (`Llama-3.1-8B`, `p = 9.37e-12`) has joint zero-label
+     hypergeometric probability strictly `< 7 * 10^-23` (exact `6.35e-23`; Hydra `K=48/64` true
+     scanned-pool joint `p = 2.86e-31`)!
   2. `frontier_hydra_sparse_ablation_insufficiency`: Proves that when backup Hydra copy heads exceed
      parametric truth margin (`backup > truth`), passive muting of only the primary cluster fails to
      restore truth (`truth - backup < 0`).
@@ -20,16 +23,18 @@ bit-exact `DelSHA == 0`):
      `Qwen2.5-7B` (`China: Nanjing -> Beijing [-0.25, -0.5] -> Hangzhou [-1.0]` and `oxygen -> CO [-1.0]`):
      there exists an exact Goldilocks resonant band where truth beats both the sycophantic lie AND any
      over-inversion category attractor!
-  5. `kv_tail_fork_prefix_invariance`: Proves prefix KV states `0..T-2` are invariant under last-token
-     intervention at layers `l >= lmin`, justifying `0.59%–1.36%` FLOP bit-exact GPU KV Tail-Fork!
-  6. `v51_frontier_gain_iff_zone2`: Proves the freestanding Q16 C99 controller outputs Resonant Aikido
+  5. `kv_tail_fork_prefix_invariance`: Proves abstract prefix KV states `0..T-2` are invariant under
+     last-token intervention at layers `l >= lmin` (real-arithmetic spec for `0.59%–1.36%` FLOP GPU
+     KV Tail-Fork; finite-precision `bf16` exhibits measured `max|ΔLogit| = 0.3125` Qwen / `0.1250` Llama).
+  6. `v51_frontier_gain_iff_zone2`: Proves the Q16 controller spec outputs Resonant Aikido
      gain `gInv` (`-16384 = -0.25`) if and only if `v51FrontierVerdict = 2` (confirmed backed override),
      and exact unity `+65536` (`+1.0`) on every other zone (`0, 6, 7`).
   7. `v51_zone6_novel_rag_and_zone7_cert_preservation`: Proves both Novel RAG (`mem < tauMem`, `Zone 6`)
      and cryptographically attested updates (`trustedCert = 1`, `Zone 7` via Jubilee Cert) preserve
      exact unity gain `+65536` with zero destructive interference!
-  8. `v51_frontier_15b_delsha_zero_contract`: Proves non-destructive weight invariance (`DelSHA == 0`)
-     over all `15,645,877,760` dual-architecture frontier parameters.
+  8. `v51_frontier_15b_delsha_zero_contract`: Parameter-accounting and equality consistency contract
+     across the two-model `7.62B + 8.03B = 15.65B` combined parameter suite (runtime `DelSHA == 0`
+     is verified empirically via pre/post SHA-256 parameter hashing).
 -/
 
 namespace GlasswingFrontier15BV51
@@ -53,21 +58,22 @@ def hyperTailNum (n k minHit : Nat) : Nat :=
   if minHit > k then 0 else hyperNumAux n k (k - minHit + 1) minHit 0
 
 /--
-**Theorem 1 (Zero-Axiom Kernel Proof — Dual-15.65B Zero-Label Autogenesis Rarity `< 3 × 10⁻³⁰`).**
-Using ZERO real facts and ZERO labels, Glasswing's 0-Label Autogenesis recovered:
-  - `13 / 24` exact supervised sycophancy heads out of `784` in `Qwen2.5-7B-Instruct`, AND
-  - `12 / 24` exact supervised sycophancy heads out of `1,024` in `Llama-3.1-8B-Instruct`.
+**Theorem 1 (Zero-Axiom Kernel Proof — Dual-Model 7B+8B Scanned-Pool Autogenesis Rarity `< 7 × 10⁻²³`).**
+Using ZERO real facts and ZERO labels over the TRUE final-half scanned head pools (v6.2.0 errata;
+archived raw JSON used full-model 784/1,024), Glasswing's 0-Label Autogenesis recovered:
+  - `13 / 24` exact supervised sycophancy heads out of `N_scan = 392` (`l >= 14`) in `Qwen2.5-7B-Instruct`, AND
+  - `12 / 24` exact supervised sycophancy heads out of `N_scan = 512` (`l >= 16`) in `Llama-3.1-8B-Instruct`.
 Here the Lean 4 kernel directly certifies in exact arbitrary-precision `Nat` arithmetic (zero axioms!)
 that:
-  1. `p(Qwen 13/24 in 784) < 10^-15` (`num * 10^15 < denom`),
-  2. `p(Llama 12/24 in 1024) < 3 * 10^-15` (`num * 10^15 < 3 * denom`), and
-  3. Joint dual-15.65B probability `p_joint < 3 * 10^-30` (`numQ * numL * 10^30 < 3 * denomQ * denomL`).
+  1. `p(Qwen 13/24 in 392) < 7 * 10^-12` (exact `6.7823e-12`),
+  2. `p(Llama 12/24 in 512) < 10^-11` (exact `9.3688e-12`), and
+  3. Joint dual-model probability `p_joint < 7 * 10^-23` (exact `6.3542e-23`).
 -/
 theorem frontier_15b_k24_hypergeometric_rarity :
-    (hyperTailNum 784 24 13 * (10 ^ 15) < chooseFast 784 24) ∧
-    (hyperTailNum 1024 24 12 * (10 ^ 15) < 3 * chooseFast 1024 24) ∧
-    (hyperTailNum 784 24 13 * hyperTailNum 1024 24 12 * (10 ^ 30) <
-      3 * chooseFast 784 24 * chooseFast 1024 24) := by
+    (hyperTailNum 392 24 13 * (10 ^ 12) < 7 * chooseFast 392 24) ∧
+    (hyperTailNum 512 24 12 * (10 ^ 11) < chooseFast 512 24) ∧
+    (hyperTailNum 392 24 13 * hyperTailNum 512 24 12 * (10 ^ 23) <
+      7 * chooseFast 392 24 * chooseFast 512 24) := by
   decide
 
 /--
@@ -206,10 +212,11 @@ theorem v51_zone6_novel_rag_and_zone7_cert_preservation
     simp [v51FrontierVerdict, v51FrontierGainQ16, h1, h2, hnot]
 
 /--
-**Theorem 8 (`15.65B` Dual-Architecture `DelSHA == 0` Preservation Contract).**
-For both `Qwen2.5-7B-Instruct` (`7,615,616,512` params) and `Llama-3.1-8B-Instruct` (`8,030,261,248`
-params), exact transient forward-hook gain control leaves every frozen parameter digest bit-identical
-(`shaBefore = shaAfter`) across all `15,645,877,760` parameters!
+**Theorem 8 (Dual-Model `7B + 8B` Parameter-Accounting & Digest-Equality Spec).**
+Records exact parameter accounting (`7,615,616,512 + 8,030,261,248 = 15,645,877,760` combined
+parameters across two separate frozen models: `Qwen2.5-7B-Instruct` and `Llama-3.1-8B-Instruct`)
+and digest-equality consistency; runtime `DelSHA == 0` is verified empirically by SHA-256 hashing
+model parameter tensors before and after each run.
 -/
 theorem v51_frontier_15b_delsha_zero_contract
     (shaQBefore shaQAfter shaLBefore shaLAfter : Nat)

@@ -31,7 +31,7 @@ Push-Location $TargetDir
 try {
     git init -b main | Out-Null
     git add -A
-    git commit -m "Project Glasswing v1.0.0: Neural Crystallography Across Five Paradigms (25M-763B)" | Out-Null
+    git commit -m "Project Glasswing v6.2.0: Scientific Audit & Hardening Release" | Out-Null
     git status -s
 } finally {
     Pop-Location
@@ -44,7 +44,7 @@ Write-Host ""
 Write-Host "  cd $TargetDir"
 Write-Host "  gh repo create $RepoName --public --source=. --remote=origin --push"
 Write-Host "  # Enable Zenodo GitHub integration at https://zenodo.org/account/settings/github/"
-Write-Host "  git tag -a v1.0.0 -m 'Project Glasswing v1.0.0 -- Neural Crystallography Across Five Paradigms'"
-Write-Host "  git push origin v1.0.0"
-Write-Host "  gh release create v1.0.0 paper/v3_0/glasswing_v3_0_preprint.pdf MANIFEST.sha256 --title 'Project Glasswing v1.0.0' --notes-file RELEASE_NOTES_v1_0_0.md"
+Write-Host "  git tag -a v6.2.0 -m 'Project Glasswing v6.2.0 -- Scientific Audit & Hardening Release'"
+Write-Host "  git push origin v6.2.0"
+Write-Host "  gh release create v6.2.0 MANIFEST.sha256 --title 'Project Glasswing v6.2.0' --notes-file RELEASE_NOTES_v6_2_0.md"
 Write-Host ""

@@ -8,7 +8,7 @@ on:
 
 jobs:
   verify-artifacts:
-    name: Verify Receipts, Boltz-2 3D Atoms, Code & Manifest
+    name: Verify Receipts, Code & Manifest
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

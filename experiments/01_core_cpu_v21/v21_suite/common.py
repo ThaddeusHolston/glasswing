@@ -123,7 +123,7 @@ def trace(name,model,sha,L,H,labels,z,examples,names,effects,gens,swaps,diamond)
             x,y=map(float,(effects[i],effects[j]))
             pairs.append(dict(a=labels[i],b=labels[j],unsigned_sum=x+y,rademacher_energy=x*x+y*y,
                               cancelled=bool(x*y<0 and abs(x+y)<.25*(abs(x)+abs(y)))))
-    return dict(schema="anonymous.glasswing_trace.v1",specimen=dict(name=name,params=sum(p.numel() for p in model.parameters()),
+    return dict(schema="glasswing_trace.v1",specimen=dict(name=name,params=sum(p.numel() for p in model.parameters()),
         layers=L,heads_per_layer=H,base_weight_sha256=sha,post_washout_sha256=after,delsha_zero_verified=sha==after),
         view1_fog_vs_crystal=dict(node_labels=labels,commutator_bf16=specimen(z['bf16']),commutator_mwe6_exact=specimen(z['mw']),
             decoupled_bf16_floor=z['bf16_nonzero'],decoupled_mwe6_floor=z['mw_nonzero'],scale=.001,units="bf16 output, integer product ticks, floors are nonzero rates"),

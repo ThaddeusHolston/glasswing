@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "glasswing-crystallography"
-version = "6.1.2"
-description = "Project Glasswing v6.1.2: Frontier 15.65B Active Immune Aikido, RLHF Paradox Cracker (KL_Ign), Sanov Min-KL Agreement Guard & Neural Crystallography"
+version = "6.2.0"
+description = "Project Glasswing v6.2.0: Neural Crystallography, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
