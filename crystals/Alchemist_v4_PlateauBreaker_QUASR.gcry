@@ -1,0 +1,43 @@
+{
+  "continent": "IV_ContinuousManifolds",
+  "crystal_id": "ALCHEMIST_V4_POLYTOPE_12GEN_QUASR",
+  "crystal_type": "geodesic_manifold_crystal",
+  "description": "12-Gen Compositional Oblique-Polytope Quadratic Recursive Crystal Cascade breaking the v3 Linear-Router Plateau.",
+  "invariants": {
+    "delsha_zero": true,
+    "zero_floats": true,
+    "zero_neural_weights": true,
+    "zero_os_imports": true
+  },
+  "labels": [],
+  "metrics": {
+    "bit_mismatches": 0,
+    "c99_1core_ns": 1912.89,
+    "compression_vs_donor_x": 0.0,
+    "final_auroc": 0.94103,
+    "final_bn_r2": 0.77631,
+    "final_lorentz_r2": 0.76177,
+    "final_mse": 0.19414,
+    "gen1_mse": 0.23115,
+    "heavy_neural_mse": 0.1704,
+    "n_scalars": 4
+  },
+  "params": {
+    "dll_bytes": 1748480,
+    "dll_sha256": "cccd4c6fe0645a9a0bd53e2cff8dcc0904fefb25dc364e25391798b83bd585e8",
+    "n_accepted_generations": 12,
+    "n_leaves": 64,
+    "tree_depth": 6
+  },
+  "provenance": {
+    "dataset": "QUASR 249,179 real 3D coils (49,664 unseen)",
+    "delsha_zero": true,
+    "harvest_timestamp_utc": "2026-12-17T07:57:34Z"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "27c62105965e13806ce9b0fa87ae775ecaafa3b6c114d53371d16a95b39b766f",
+    "zero_neural_weights": true
+  }
+}

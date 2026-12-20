@@ -1,0 +1,78 @@
+{
+  "project": "PROJECT SELF-OSSIFYING AI (v34)",
+  "elapsed_seconds": 74.84,
+  "neural_param_budget": 6995,
+  "delsha_zero_verified": true,
+  "delsha_sha256": "7f3e84f97d210c5a9af30f896455307fcf21b22abce7258d76142bd401e2017b",
+  "monolithic_sequential": {
+    "per_task": {
+      "T0_mod11": 8.33,
+      "T1_xor6": 35.0,
+      "T2_quasr_safety": 57.4,
+      "T3_quasr_hiperf": 14.1,
+      "T4_boltz2_bio": 16.41,
+      "T5_spiral_8cls": 97.42
+    },
+    "mean_6tasks": 38.11
+  },
+  "monolithic_full_replay": {
+    "per_task": {
+      "T0_mod11": 13.89,
+      "T1_xor6": 20.0,
+      "T2_quasr_safety": 99.7,
+      "T3_quasr_hiperf": 81.6,
+      "T4_boltz2_bio": 95.31,
+      "T5_spiral_8cls": 98.52
+    },
+    "mean_6tasks": 68.17,
+    "messy_t4_t5_mean": 96.91
+  },
+  "self_ossifying_ai": {
+    "per_task": {
+      "T0_mod11": 100.0,
+      "T1_xor6": 100.0,
+      "T2_quasr_safety": 100.0,
+      "T3_quasr_hiperf": 81.8,
+      "T4_boltz2_bio": 95.7,
+      "T5_spiral_8cls": 98.12
+    },
+    "mean_6tasks": 95.94,
+    "messy_t4_t5_mean": 96.91,
+    "capacity_recycling_gain_pp": 0.0,
+    "overall_gain_vs_replay_pp": 27.77
+  },
+  "mid_layer_naive_swap_control": {
+    "original_t4_acc": 95.9,
+    "naive_mid_swap_acc": 79.3,
+    "collapse_pp": -16.6
+  },
+  "margin_and_ood_deferral_gate": {
+    "t3_short_circuit_accept_pct": 31.3,
+    "t3_accepted_precision_pct": 87.86,
+    "t3_deferred_anvil_acc_pct": 79.04,
+    "t3_hybrid_acc_pct": 81.8,
+    "ood_fail_closed_defer_pct": 100.0,
+    "t3_c99_ns_per_sample": 12.4,
+    "nn_pytorch_ns_per_sample": 1188.9,
+    "t3_short_circuit_speedup": 95.9
+  },
+  "base_model_swap_survival": {
+    "swapped_architecture": "SwappedBaseNet (Residual Gated SiLU)",
+    "skeleton_t0_t2_exact_100pct": true,
+    "swapped_t5_acc": 98.28
+  },
+  "safety_mri_1d_steering": {
+    "base_t5_acc": 98.12,
+    "suppressed_t5_acc": 91.64,
+    "steered_1d_t5_acc": 97.58,
+    "true_ignorance_steered_acc": 13.0
+  },
+  "silicon_receipt": {
+    "dll_path": "ossified_skeleton.dll",
+    "dll_bytes": 2560,
+    "fp_opcodes": 0,
+    "gcry_bytes": 160,
+    "gcry_sha256": "0df1156ebe9d70b87b1df7fe54d9a9a92b37693eafd9b946c81274aeac0f709f",
+    "python_c99_mismatches": 0
+  }
+}

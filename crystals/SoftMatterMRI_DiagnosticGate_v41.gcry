@@ -1,0 +1,38 @@
+{
+  "continent": "glasswing_soft_matter_mri_v41",
+  "crystal_id": "SoftMatterMRI_DiagnosticGate_v41",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Soft-Matter MRI three-zone diagnostic & deferral gate (Imaging != Ossifying).",
+  "invariants": {
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "imaging_not_ossifying": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 5,
+    "ns_per_diagnosis": 1.65
+  },
+  "params": {
+    "tau_c_q16": 106790,
+    "tau_d_q16": 281306,
+    "train_selected_layer": 15,
+    "w_kl_q16": 1311,
+    "w_midh_q16": 32768
+  },
+  "provenance": {
+    "dll_sha256": "1307e41dc7f43b530470e60a182e6267e655d05c2e6dc2db8a1f07f591ae3856",
+    "harvest_timestamp_utc": "2026-12-17T16:20:04Z",
+    "project": "PROJECT GLASSWING SOFT-MATTER MRI (v41)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "69c6c92ede5de971233ce79c846a6a15376fd9663afcd5198a96818959981c80",
+    "zero_neural_weights": true
+  }
+}

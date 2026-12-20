@@ -1,0 +1,406 @@
+{
+  "project": "Project Helios Mission 2 \u2014 Exact Chronological MAST Inductance Slew-Rate & 50-Shot Lead-Time Audit",
+  "elapsed_seconds": 24.33,
+  "mast_gcry_sha256": "4f2509918d631dc8",
+  "delsha_zero": true,
+  "train_chronology": {
+    "n_train_shots": 199,
+    "n_test_shots": 50,
+    "h_steps_100ms": 15,
+    "step_ms": 6.67
+  },
+  "empirical_train_slew_envelopes": {
+    "n_train_shots": 199,
+    "step_ms": 6.67,
+    "channels": {
+      "pf_active-coil_current": {
+        "channel": 8,
+        "name": "pf_active-coil_current",
+        "train_std": 0.33627,
+        "50ms": {
+          "k_steps": 7,
+          "n_pairs": 8557,
+          "p50": 0.07874,
+          "p90": 0.24523,
+          "p95": 0.30577,
+          "p99": 0.41128
+        },
+        "100ms": {
+          "k_steps": 15,
+          "n_pairs": 6965,
+          "p50": 0.16361,
+          "p90": 0.46928,
+          "p95": 0.5573,
+          "p99": 0.71111
+        },
+        "150ms": {
+          "k_steps": 22,
+          "n_pairs": 5572,
+          "p50": 0.23098,
+          "p90": 0.64393,
+          "p95": 0.73217,
+          "p99": 0.87774
+        },
+        "200ms": {
+          "k_steps": 30,
+          "n_pairs": 3980,
+          "p50": 0.31569,
+          "p90": 0.81146,
+          "p95": 0.90108,
+          "p99": 1.1012
+        }
+      },
+      "pf_active-solenoid_current": {
+        "channel": 9,
+        "name": "pf_active-solenoid_current",
+        "train_std": 0.64053,
+        "50ms": {
+          "k_steps": 7,
+          "n_pairs": 8557,
+          "p50": 0.22934,
+          "p90": 0.41363,
+          "p95": 0.47917,
+          "p99": 0.6061
+        },
+        "100ms": {
+          "k_steps": 15,
+          "n_pairs": 6965,
+          "p50": 0.51677,
+          "p90": 0.81358,
+          "p95": 0.89853,
+          "p99": 1.087
+        },
+        "150ms": {
+          "k_steps": 22,
+          "n_pairs": 5572,
+          "p50": 0.75959,
+          "p90": 1.13771,
+          "p95": 1.23025,
+          "p99": 1.45231
+        },
+        "200ms": {
+          "k_steps": 30,
+          "n_pairs": 3980,
+          "p50": 1.04513,
+          "p90": 1.50417,
+          "p95": 1.60502,
+          "p99": 1.78173
+        }
+      },
+      "gas_injection-total_injected": {
+        "channel": 14,
+        "name": "gas_injection-total_injected",
+        "train_std": 0.70972,
+        "50ms": {
+          "k_steps": 7,
+          "n_pairs": 8557,
+          "p50": 0.03753,
+          "p90": 0.26665,
+          "p95": 0.40454,
+          "p99": 1.03935
+        },
+        "100ms": {
+          "k_steps": 15,
+          "n_pairs": 6965,
+          "p50": 0.09685,
+          "p90": 0.60189,
+          "p95": 0.90367,
+          "p99": 1.03935
+        },
+        "150ms": {
+          "k_steps": 22,
+          "n_pairs": 5572,
+          "p50": 0.16618,
+          "p90": 0.89415,
+          "p95": 1.03935,
+          "p99": 1.37242
+        },
+        "200ms": {
+          "k_steps": 30,
+          "n_pairs": 3980,
+          "p50": 0.24732,
+          "p90": 1.03935,
+          "p95": 1.25955,
+          "p99": 1.82296
+        }
+      },
+      "summary-power_nbi": {
+        "channel": 17,
+        "name": "summary-power_nbi",
+        "train_std": 1.00391,
+        "50ms": {
+          "k_steps": 7,
+          "n_pairs": 8557,
+          "p50": 0.00069,
+          "p90": 0.27468,
+          "p95": 1.32012,
+          "p99": 2.85492
+        },
+        "100ms": {
+          "k_steps": 15,
+          "n_pairs": 6965,
+          "p50": 0.01248,
+          "p90": 1.28755,
+          "p95": 1.66922,
+          "p99": 3.01542
+        },
+        "150ms": {
+          "k_steps": 22,
+          "n_pairs": 5572,
+          "p50": 0.02893,
+          "p90": 1.44484,
+          "p95": 1.80262,
+          "p99": 3.09592
+        },
+        "200ms": {
+          "k_steps": 30,
+          "n_pairs": 3980,
+          "p50": 0.03701,
+          "p90": 1.5655,
+          "p95": 1.9566,
+          "p99": 3.12903
+        }
+      }
+    }
+  },
+  "slew_constrained_healing_curve": {
+    "n_wall2_alarms": 305,
+    "horizons": {
+      "50ms": {
+        "p95_per_channel_lifts": {
+          "pf_active-coil_current": 0.01834,
+          "pf_active-solenoid_current": 0.05071,
+          "gas_injection-total_injected": 0.0,
+          "summary-power_nbi": 0.03134
+        },
+        "percentiles": {
+          "p90": {
+            "rescued_to_wall0": 0,
+            "rescued_to_wall0_pct": 0.0,
+            "downgraded_to_wall1": 75,
+            "downgraded_to_wall1_pct": 24.59,
+            "any_wall2_cleared_pct": 24.59,
+            "spi_still_required": 230,
+            "spi_still_required_pct": 75.41,
+            "mean_physical_ip_lift": 0.065,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.3302
+          },
+          "p95": {
+            "rescued_to_wall0": 0,
+            "rescued_to_wall0_pct": 0.0,
+            "downgraded_to_wall1": 100,
+            "downgraded_to_wall1_pct": 32.79,
+            "any_wall2_cleared_pct": 32.79,
+            "spi_still_required": 205,
+            "spi_still_required_pct": 67.21,
+            "mean_physical_ip_lift": 0.1004,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.2939
+          },
+          "p99": {
+            "rescued_to_wall0": 39,
+            "rescued_to_wall0_pct": 12.79,
+            "downgraded_to_wall1": 120,
+            "downgraded_to_wall1_pct": 39.34,
+            "any_wall2_cleared_pct": 52.13,
+            "spi_still_required": 146,
+            "spi_still_required_pct": 47.87,
+            "mean_physical_ip_lift": 0.1562,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.2352
+          }
+        }
+      },
+      "100ms": {
+        "p95_per_channel_lifts": {
+          "pf_active-coil_current": 0.01373,
+          "pf_active-solenoid_current": 0.10938,
+          "gas_injection-total_injected": 0.0,
+          "summary-power_nbi": 0.04861
+        },
+        "percentiles": {
+          "p90": {
+            "rescued_to_wall0": 31,
+            "rescued_to_wall0_pct": 10.16,
+            "downgraded_to_wall1": 127,
+            "downgraded_to_wall1_pct": 41.64,
+            "any_wall2_cleared_pct": 51.8,
+            "spi_still_required": 147,
+            "spi_still_required_pct": 48.2,
+            "mean_physical_ip_lift": 0.1486,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.2409
+          },
+          "p95": {
+            "rescued_to_wall0": 57,
+            "rescued_to_wall0_pct": 18.69,
+            "downgraded_to_wall1": 112,
+            "downgraded_to_wall1_pct": 36.72,
+            "any_wall2_cleared_pct": 55.41,
+            "spi_still_required": 136,
+            "spi_still_required_pct": 44.59,
+            "mean_physical_ip_lift": 0.1717,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.2174
+          },
+          "p99": {
+            "rescued_to_wall0": 112,
+            "rescued_to_wall0_pct": 36.72,
+            "downgraded_to_wall1": 96,
+            "downgraded_to_wall1_pct": 31.48,
+            "any_wall2_cleared_pct": 68.2,
+            "spi_still_required": 97,
+            "spi_still_required_pct": 31.8,
+            "mean_physical_ip_lift": 0.2411,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.1536
+          }
+        }
+      },
+      "150ms": {
+        "p95_per_channel_lifts": {
+          "pf_active-coil_current": 0.0097,
+          "pf_active-solenoid_current": 0.21232,
+          "gas_injection-total_injected": 0.0,
+          "summary-power_nbi": 0.0557
+        },
+        "percentiles": {
+          "p90": {
+            "rescued_to_wall0": 117,
+            "rescued_to_wall0_pct": 38.36,
+            "downgraded_to_wall1": 96,
+            "downgraded_to_wall1_pct": 31.48,
+            "any_wall2_cleared_pct": 69.84,
+            "spi_still_required": 92,
+            "spi_still_required_pct": 30.16,
+            "mean_physical_ip_lift": 0.2474,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.155
+          },
+          "p95": {
+            "rescued_to_wall0": 145,
+            "rescued_to_wall0_pct": 47.54,
+            "downgraded_to_wall1": 86,
+            "downgraded_to_wall1_pct": 28.2,
+            "any_wall2_cleared_pct": 75.74,
+            "spi_still_required": 74,
+            "spi_still_required_pct": 24.26,
+            "mean_physical_ip_lift": 0.2777,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.1221
+          },
+          "p99": {
+            "rescued_to_wall0": 205,
+            "rescued_to_wall0_pct": 67.21,
+            "downgraded_to_wall1": 62,
+            "downgraded_to_wall1_pct": 20.33,
+            "any_wall2_cleared_pct": 87.54,
+            "spi_still_required": 38,
+            "spi_still_required_pct": 12.46,
+            "mean_physical_ip_lift": 0.3666,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.0362
+          }
+        }
+      },
+      "200ms": {
+        "p95_per_channel_lifts": {
+          "pf_active-coil_current": 0.01556,
+          "pf_active-solenoid_current": 0.33838,
+          "gas_injection-total_injected": 0.0,
+          "summary-power_nbi": 0.0618
+        },
+        "percentiles": {
+          "p90": {
+            "rescued_to_wall0": 226,
+            "rescued_to_wall0_pct": 74.1,
+            "downgraded_to_wall1": 55,
+            "downgraded_to_wall1_pct": 18.03,
+            "any_wall2_cleared_pct": 92.13,
+            "spi_still_required": 24,
+            "spi_still_required_pct": 7.87,
+            "mean_physical_ip_lift": 0.3801,
+            "median_drop_before": 0.3937,
+            "median_drop_after": 0.031
+          },
+          "p95": {
+            "rescued_to_wall0": 251,
+            "rescued_to_wall0_pct": 82.3,
+            "downgraded_to_wall1": 36,
+            "downgraded_to_wall1_pct": 11.8,
+            "any_wall2_cleared_pct": 94.1,
+            "spi_still_required": 18,
+            "spi_still_required_pct": 5.9,
+            "mean_physical_ip_lift": 0.4157,
+            "median_drop_before": 0.3937,
+            "median_drop_after": -0.0033
+          },
+          "p99": {
+            "rescued_to_wall0": 279,
+            "rescued_to_wall0_pct": 91.48,
+            "downgraded_to_wall1": 16,
+            "downgraded_to_wall1_pct": 5.25,
+            "any_wall2_cleared_pct": 96.72,
+            "spi_still_required": 10,
+            "spi_still_required_pct": 3.28,
+            "mean_physical_ip_lift": 0.4947,
+            "median_drop_before": 0.3937,
+            "median_drop_after": -0.0818
+          }
+        }
+      }
+    }
+  },
+  "unseen_50shot_lead_time_audit": {
+    "n_unseen_test_shots": 50,
+    "n_severe_quench_shots": 26,
+    "step_ms": 6.67,
+    "wall1_soft_eccd": {
+      "caught": 23,
+      "recall_pct": 88.46,
+      "median_lead_ms": 206.7,
+      "mean_lead_ms": 215.7,
+      "ge_50ms_pct": 88.46,
+      "ge_100ms_pct": 88.46,
+      "ge_150ms_pct": 69.23,
+      "ge_200ms_pct": 53.85
+    },
+    "wall2_hard_alarm": {
+      "caught": 22,
+      "recall_pct": 84.62,
+      "median_lead_ms": 156.7,
+      "mean_lead_ms": 163.4,
+      "ge_50ms_pct": 84.62,
+      "ge_100ms_pct": 84.62,
+      "ge_150ms_pct": 53.85,
+      "ge_200ms_pct": 7.69
+    },
+    "published_tokamark_shot_baselines": {
+      "lstm": {
+        "tpr": 0.52,
+        "mean_warning_time_ms": 15.161538461537024,
+        "threshold": 0.05,
+        "note": "FAR not computable \u2014 all test shots disruptive"
+      },
+      "transformer": {
+        "tpr": 0.48,
+        "mean_warning_time_ms": 13.15833333333166,
+        "threshold": 0.05,
+        "note": "FAR not computable \u2014 all test shots disruptive"
+      },
+      "cnn": {
+        "tpr": 0.6,
+        "mean_warning_time_ms": 12.566666666664979,
+        "threshold": 0.05,
+        "note": "FAR not computable \u2014 all test shots disruptive"
+      },
+      "xgboost": {
+        "tpr": 0.4,
+        "mean_warning_time_ms": 13.149999999998855,
+        "threshold": 0.05,
+        "note": "FAR not computable \u2014 all test shots disruptive"
+      }
+    }
+  }
+}

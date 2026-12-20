@@ -1,0 +1,1 @@
+AlphaFold Protein Structure Database accessed at 2026-12-16T17:28:28.270739+00:00. Terms: https://alphafold.ebi.ac.uk/

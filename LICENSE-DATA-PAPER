@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0) — Paper, Figures & Artifacts
+
+Copyright (c) 2026 Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert)
+
+All source code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The accompanying research manuscripts, figures, verified experimental JSON receipts,
+interactive visualizer data, and computationally predicted mmCIF structures in
+`paper/`, `results/`, and `visualizers/` are made available under the Creative
+Commons Attribution 4.0 International License (CC-BY-4.0):
+  https://creativecommons.org/licenses/by/4.0/
+
+UPSTREAM ATTRIBUTION & THIRD-PARTY ASSETS
+No third-party neural network weights, checkpoints, or tokenizers are redistributed
+in this repository. Upstream models, codebases, and biological databases referenced
+by our experiment scripts remain subject to their respective licenses (see `LICENSES/`).
+
+BIOLOGICAL / MEDICAL RESEARCH DISCLAIMER
+All computational analyses, suppressor-mutation hypotheses, and 3D structural models
+concerning human cardiac Plakophilin-2 (PKP2 / ARVC) are strictly exploratory
+in-silico research hypotheses. They have NOT been clinically or experimentally
+validated in vitro or in vivo and must NOT be used for medical, diagnostic, or
+therapeutic decisions.

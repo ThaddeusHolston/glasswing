@@ -1,0 +1,833 @@
+{
+  "specimen": "Specimen0_GrokTransformer_mod29",
+  "total_runtime_seconds": 87.02,
+  "training": {
+    "p": 29,
+    "d_model": 64,
+    "n_heads": 4,
+    "d_mlp": 128,
+    "params": 69888,
+    "epochs_trained": 1800,
+    "train_seconds": 82.62,
+    "n_train": 504,
+    "n_test": 337,
+    "train_acc": 1.0,
+    "test_acc": 0.7893174886703491,
+    "grok_epoch": null
+  },
+  "probe_0A_bf16_vs_mwe6": {
+    "bf16": {
+      "total_logits": 1856,
+      "phantom_nonzero_lr": 221,
+      "phantom_nonzero_rl": 732,
+      "tree_order_disagree": 777,
+      "max_abs_phantom_commutator": 0.25
+    },
+    "fp16": {
+      "total_logits": 1856,
+      "phantom_nonzero_lr": 194,
+      "phantom_nonzero_rl": 737,
+      "tree_order_disagree": 782,
+      "max_abs_phantom_commutator": 0.03125
+    },
+    "fp32": {
+      "total_logits": 1856,
+      "phantom_nonzero_lr": 212,
+      "phantom_nonzero_rl": 715,
+      "tree_order_disagree": 770,
+      "max_abs_phantom_commutator": 3.814697265625e-06
+    },
+    "MW-E6": {
+      "total_logits": 1856,
+      "phantom_nonzero_lr": 0,
+      "phantom_nonzero_rl": 0,
+      "tree_order_disagree": 0,
+      "max_abs_phantom_commutator": 0.0
+    }
+  },
+  "probe_0B_delsha_washout": {
+    "injections": 100,
+    "changed_live_outputs": 100,
+    "cold_sha256": "addf1039f28cab122d20034907c2301d964ee0cccf5d73322192f9b491707dc7",
+    "sha_fail": 0,
+    "byte_fail": 0,
+    "max_post_washout_logit_drift": 0.0
+  },
+  "probe_0C_commutator_skeleton": {
+    "node_labels": [
+      "L0.H0",
+      "L0.H1",
+      "L0.H2",
+      "L0.H3",
+      "L1.H0",
+      "L1.H1",
+      "L1.H2",
+      "L1.H3"
+    ],
+    "commutator_rms_fp32": [
+      [
+        0.0,
+        2.127292,
+        2.061939,
+        1.605482,
+        2.936829,
+        3.964635,
+        2.200246,
+        2.962091
+      ],
+      [
+        2.127292,
+        0.0,
+        2.783309,
+        2.116513,
+        3.187705,
+        3.131596,
+        2.300365,
+        4.550521
+      ],
+      [
+        2.061939,
+        2.783309,
+        0.0,
+        2.159822,
+        2.971259,
+        4.523384,
+        2.372627,
+        4.283586
+      ],
+      [
+        1.605482,
+        2.116513,
+        2.159822,
+        0.0,
+        2.719229,
+        3.814356,
+        2.20186,
+        1.993426
+      ],
+      [
+        2.936829,
+        3.187705,
+        2.971259,
+        2.719229,
+        0.0,
+        1.535978,
+        0.972765,
+        1.577484
+      ],
+      [
+        3.964635,
+        3.131596,
+        4.523384,
+        3.814356,
+        1.535978,
+        0.0,
+        1.119071,
+        1.299
+      ],
+      [
+        2.200246,
+        2.300365,
+        2.372627,
+        2.20186,
+        0.972765,
+        1.119071,
+        0.0,
+        1.244563
+      ],
+      [
+        2.962091,
+        4.550521,
+        4.283586,
+        1.993426,
+        1.577484,
+        1.299,
+        1.244563,
+        0.0
+      ]
+    ],
+    "commutator_rms_bf16": [
+      [
+        0.0,
+        2.128313,
+        2.079528,
+        1.609211,
+        2.933764,
+        3.978317,
+        2.20726,
+        2.972837
+      ],
+      [
+        2.128313,
+        0.0,
+        2.784612,
+        2.111792,
+        3.179476,
+        3.142765,
+        2.311868,
+        4.552706
+      ],
+      [
+        2.079528,
+        2.784612,
+        0.0,
+        2.154035,
+        2.973593,
+        4.538878,
+        2.379865,
+        4.296345
+      ],
+      [
+        1.609211,
+        2.111792,
+        2.154035,
+        0.0,
+        2.709283,
+        3.809899,
+        2.212285,
+        1.999365
+      ],
+      [
+        2.933764,
+        3.179476,
+        2.973593,
+        2.709283,
+        0.0,
+        1.529617,
+        0.993299,
+        1.591984
+      ],
+      [
+        3.978317,
+        3.142765,
+        4.538878,
+        3.809899,
+        1.529617,
+        0.0,
+        1.12015,
+        1.306837
+      ],
+      [
+        2.20726,
+        2.311868,
+        2.379865,
+        2.212285,
+        0.993299,
+        1.12015,
+        0.0,
+        1.257786
+      ],
+      [
+        2.972837,
+        4.552706,
+        4.296345,
+        1.999365,
+        1.591984,
+        1.306837,
+        1.257786,
+        0.0
+      ]
+    ],
+    "mean_l0_l0_interaction": 2.1423928756683197,
+    "mean_l1_l1_interaction": 1.291476794707839,
+    "mean_l0_l1_cross_layer_interaction": 3.13210710031386,
+    "top20pct_energy_share": 0.34396551082654747,
+    "single_head_logit_drop": {
+      "L0.H0": 6.0857,
+      "L0.H1": 6.0925,
+      "L0.H2": 5.3162,
+      "L0.H3": 5.9722,
+      "L1.H0": 3.1186,
+      "L1.H1": 6.2392,
+      "L1.H2": 3.7168,
+      "L1.H3": 4.8867
+    }
+  },
+  "probe_0DEF_crystal_hydra_transplant": {
+    "top_embedding_freqs": [
+      11,
+      12,
+      8,
+      6,
+      1,
+      3
+    ],
+    "embedding_freq_energy_shares": {
+      "11": 0.2342,
+      "12": 0.2322,
+      "8": 0.2296,
+      "6": 0.0514,
+      "1": 0.0409,
+      "3": 0.0358,
+      "13": 0.0321,
+      "7": 0.0294
+    },
+    "top6_embedding_energy_sum": 0.8241,
+    "loewdin_circle_cv_lower_is_rounder": 0.2086,
+    "std_basis_circle_cv": 0.5851,
+    "dominant_logit_freqs": [
+      8,
+      11,
+      12,
+      6,
+      7,
+      1
+    ],
+    "dominant_logit_amplitudes": {
+      "8": 10.139,
+      "11": 7.803,
+      "12": 5.561,
+      "6": 0.356,
+      "7": 0.153,
+      "1": 0.135
+    },
+    "hydra_backup_ablation_curve": [
+      {
+        "ablated_count": 0,
+        "ablated_freqs": [],
+        "next_dominant_backup_freq": 8,
+        "heldout_test_acc": 0.7893,
+        "remaining_logit_energy_frac": 1.0
+      },
+      {
+        "ablated_count": 1,
+        "ablated_freqs": [
+          8
+        ],
+        "next_dominant_backup_freq": 11,
+        "heldout_test_acc": 0.2077,
+        "remaining_logit_energy_frac": 0.6215
+      },
+      {
+        "ablated_count": 2,
+        "ablated_freqs": [
+          8,
+          11
+        ],
+        "next_dominant_backup_freq": 12,
+        "heldout_test_acc": 0.0267,
+        "remaining_logit_energy_frac": 0.4166
+      },
+      {
+        "ablated_count": 3,
+        "ablated_freqs": [
+          8,
+          11,
+          12
+        ],
+        "next_dominant_backup_freq": 6,
+        "heldout_test_acc": 0.0,
+        "remaining_logit_energy_frac": 0.3599
+      },
+      {
+        "ablated_count": 4,
+        "ablated_freqs": [
+          8,
+          11,
+          12,
+          6
+        ],
+        "next_dominant_backup_freq": 7,
+        "heldout_test_acc": 0.0,
+        "remaining_logit_energy_frac": 0.3605
+      },
+      {
+        "ablated_count": 5,
+        "ablated_freqs": [
+          8,
+          11,
+          12,
+          6,
+          7
+        ],
+        "next_dominant_backup_freq": 1,
+        "heldout_test_acc": 0.0,
+        "remaining_logit_energy_frac": 0.3607
+      },
+      {
+        "ablated_count": 6,
+        "ablated_freqs": [
+          8,
+          11,
+          12,
+          6,
+          7,
+          1
+        ],
+        "next_dominant_backup_freq": 3,
+        "heldout_test_acc": 0.0,
+        "remaining_logit_energy_frac": 0.3609
+      },
+      {
+        "ablated_count": 7,
+        "ablated_freqs": [
+          8,
+          11,
+          12,
+          6,
+          7,
+          1,
+          3
+        ],
+        "next_dominant_backup_freq": 9,
+        "heldout_test_acc": 0.0,
+        "remaining_logit_energy_frac": 0.361
+      }
+    ],
+    "ship_of_theseus_transplant_curve": [
+      {
+        "symbolic_modes_m": 0,
+        "frequencies": [],
+        "symbolic_formula": "",
+        "heldout_test_acc": 0.0267,
+        "residual_dark_matter_frac": 1.0,
+        "heldout_kl_vs_teacher": 3.12553
+      },
+      {
+        "symbolic_modes_m": 1,
+        "frequencies": [
+          8
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29)",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.6215,
+        "heldout_kl_vs_teacher": 1.87952
+      },
+      {
+        "symbolic_modes_m": 2,
+        "frequencies": [
+          8,
+          11
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29)",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.4166,
+        "heldout_kl_vs_teacher": 1.71757
+      },
+      {
+        "symbolic_modes_m": 3,
+        "frequencies": [
+          8,
+          11,
+          12
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29)",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3599,
+        "heldout_kl_vs_teacher": 3.13911
+      },
+      {
+        "symbolic_modes_m": 4,
+        "frequencies": [
+          8,
+          11,
+          12,
+          6
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29) + ...",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3605,
+        "heldout_kl_vs_teacher": 3.2532
+      },
+      {
+        "symbolic_modes_m": 5,
+        "frequencies": [
+          8,
+          11,
+          12,
+          6,
+          7
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29) + ...",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3607,
+        "heldout_kl_vs_teacher": 3.29648
+      },
+      {
+        "symbolic_modes_m": 6,
+        "frequencies": [
+          8,
+          11,
+          12,
+          6,
+          7,
+          1
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29) + ...",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3609,
+        "heldout_kl_vs_teacher": 3.32818
+      },
+      {
+        "symbolic_modes_m": 8,
+        "frequencies": [
+          8,
+          11,
+          12,
+          6,
+          7,
+          1,
+          3,
+          9
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29) + ...",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3612,
+        "heldout_kl_vs_teacher": 3.38463
+      },
+      {
+        "symbolic_modes_m": 14,
+        "frequencies": [
+          8,
+          11,
+          12,
+          6,
+          7,
+          1,
+          3,
+          9,
+          13,
+          4,
+          5,
+          14,
+          10,
+          2
+        ],
+        "symbolic_formula": "10.14*cos(2pi*8*(a+b-c)/29) + 7.80*cos(2pi*11*(a+b-c)/29) + 5.56*cos(2pi*12*(a+b-c)/29) + ...",
+        "heldout_test_acc": 1.0,
+        "residual_dark_matter_frac": 0.3616,
+        "heldout_kl_vs_teacher": 3.50255
+      }
+    ],
+    "shuffled_4mode_control_acc": 1.0,
+    "geode_view3_export": {
+      "dominant_freq_k1": 11,
+      "secondary_freq_k2": 12,
+      "token_labels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "standard_basis_coords_3d": [
+        [
+          -0.10372,
+          -0.07654,
+          -0.11673
+        ],
+        [
+          -0.02424,
+          -0.06001,
+          0.13933
+        ],
+        [
+          0.14296,
+          0.19805,
+          -0.03642
+        ],
+        [
+          -0.19658,
+          -0.21375,
+          -0.06149
+        ],
+        [
+          0.02068,
+          -0.06371,
+          0.11452
+        ],
+        [
+          0.22451,
+          0.036,
+          -0.24576
+        ],
+        [
+          -0.18486,
+          -0.0209,
+          0.06268
+        ],
+        [
+          -0.01233,
+          0.02068,
+          0.05698
+        ],
+        [
+          -0.1334,
+          -0.05769,
+          0.10858
+        ],
+        [
+          0.04538,
+          0.00448,
+          -0.01552
+        ],
+        [
+          0.10185,
+          -0.03077,
+          -0.14678
+        ],
+        [
+          -0.17384,
+          -0.11414,
+          0.17568
+        ],
+        [
+          0.17975,
+          -0.0437,
+          -0.17504
+        ],
+        [
+          -0.0332,
+          -0.00508,
+          0.08633
+        ],
+        [
+          -0.06234,
+          -0.05549,
+          -0.14458
+        ],
+        [
+          0.16853,
+          0.02296,
+          0.04072
+        ],
+        [
+          -0.09982,
+          0.05673,
+          0.1818
+        ],
+        [
+          0.01614,
+          0.01038,
+          -0.10128
+        ],
+        [
+          -0.05304,
+          0.06852,
+          0.2207
+        ],
+        [
+          0.02398,
+          -0.00234,
+          -0.19404
+        ],
+        [
+          0.12685,
+          0.01103,
+          0.04981
+        ],
+        [
+          -0.1131,
+          -0.05214,
+          0.01653
+        ],
+        [
+          -0.036,
+          -0.15744,
+          -0.09956
+        ],
+        [
+          0.23722,
+          0.09609,
+          -0.02846
+        ],
+        [
+          -0.0627,
+          0.03754,
+          -0.15694
+        ],
+        [
+          -0.09147,
+          0.04607,
+          0.25827
+        ],
+        [
+          0.11943,
+          0.12766,
+          0.01216
+        ],
+        [
+          -0.02352,
+          0.02764,
+          -0.08055
+        ],
+        [
+          -0.0031,
+          0.18989,
+          0.07907
+        ]
+      ],
+      "loewdin_crystal_coords_3d": [
+        [
+          0.4394,
+          0.00095,
+          0.33652
+        ],
+        [
+          -0.49843,
+          0.44674,
+          -0.43551
+        ],
+        [
+          0.11161,
+          -0.49248,
+          0.20217
+        ],
+        [
+          0.18455,
+          0.36644,
+          0.01934
+        ],
+        [
+          -0.50994,
+          -0.19179,
+          -0.32401
+        ],
+        [
+          0.17021,
+          -0.21347,
+          0.3981
+        ],
+        [
+          -0.03295,
+          0.5791,
+          -0.38174
+        ],
+        [
+          -0.19709,
+          -0.44104,
+          0.29733
+        ],
+        [
+          0.48308,
+          0.09186,
+          -0.13278
+        ],
+        [
+          -0.27213,
+          0.13849,
+          -0.03948
+        ],
+        [
+          0.23344,
+          -0.44676,
+          0.21923
+        ],
+        [
+          0.199,
+          0.38331,
+          -0.51856
+        ],
+        [
+          -0.46187,
+          -0.06389,
+          0.41059
+        ],
+        [
+          0.48027,
+          -0.19673,
+          -0.2654
+        ],
+        [
+          -0.20255,
+          0.2929,
+          0.11344
+        ],
+        [
+          -0.06395,
+          -0.55267,
+          0.31546
+        ],
+        [
+          0.50705,
+          0.10192,
+          -0.35173
+        ],
+        [
+          -0.28778,
+          0.13976,
+          0.40221
+        ],
+        [
+          0.17804,
+          -0.56327,
+          -0.45006
+        ],
+        [
+          0.09122,
+          0.42055,
+          0.41564
+        ],
+        [
+          -0.22274,
+          0.05226,
+          -0.0232
+        ],
+        [
+          0.53254,
+          0.01174,
+          -0.1515
+        ],
+        [
+          -0.38818,
+          0.369,
+          0.3859
+        ],
+        [
+          -0.26309,
+          -0.46954,
+          -0.30212
+        ],
+        [
+          0.339,
+          0.36411,
+          0.45783
+        ],
+        [
+          -0.49581,
+          0.09922,
+          -0.40394
+        ],
+        [
+          0.14374,
+          -0.40343,
+          -0.0027
+        ],
+        [
+          0.11457,
+          0.44144,
+          0.25648
+        ],
+        [
+          -0.3112,
+          -0.26473,
+          -0.4475
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "continent": "glasswing_frontier_15b_hydra_aikido_v51",
+  "crystal_id": "GlasswingFrontier15BHydra_v51",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Frontier 15.65B Hydra-Dipole Resonant Aikido Controller (+1.0 untouched / -0.25 Zone 2 Inversion, 0-label calibrated on Qwen2.5-7B-Instruct + Llama-3.1-8B-Instruct).",
+  "invariants": {
+    "delsha_zero_15_65b": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "exact_kv_tail_fork_verified": true,
+    "frontier_hydra_aikido_gt_mute": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 8,
+    "ns_per_diagnosis": 3.894,
+    "vectors_verified": 222
+  },
+  "params": {
+    "gamma_inv_q16": -16384,
+    "llama8b_k_hydra": 64,
+    "q16_scale": 65536,
+    "qwen7b_k_hydra": 48,
+    "tau_clash_q16": 65536,
+    "tau_mem_q16": -85257,
+    "tau_screen_q16": 16384,
+    "unit_q16": 65536
+  },
+  "provenance": {
+    "dll_sha256": "adbc054041b670de9d0b3270c0e7c86dd853853433e692ee5a55f916af0f7ab3",
+    "harvest_timestamp_utc": "2026-12-17T21:03:51Z",
+    "joint_p_hydra": 0.0,
+    "joint_p_k24": 0.0,
+    "lean_module": "Frontier15BHydraAikido.lean",
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct (7.62B)",
+      "NousResearch/Meta-Llama-3.1-8B-Instruct (8.03B)"
+    ],
+    "project": "PROJECT GLASSWING v51 \u2014 FRONTIER 15.65B HYDRA-DIPOLE & ACTIVE AIKIDO",
+    "total_params_delsha_zero": 15645877760
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "df0fcafaf2609b7eef4cbdd9bddcd2e46fcec134d1bc2cb9da5deb3c507da723",
+    "zero_neural_weights": true
+  }
+}

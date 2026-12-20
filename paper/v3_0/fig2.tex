@@ -1,0 +1,16 @@
+\plate
+\titleat{0}{4.13}{a\quad Attention effective rank}
+\titleat{7}{4.13}{b\quad Falcon-Mamba}
+\keyat{0}{3.64}{teal}{ESM}\keyat{1.44}{3.64}{rust}{Qwen}\keyat{3.07}{3.64}{navy}{Flash}\keyat{4.62}{3.64}{gold}{Sudoku}
+\keyat{7.06}{3.64}{teal}{half-life}\keyat{9.12}{3.64}{rust}{skip}\keyat{10.65}{3.64}{navy}{decay}
+\begin{scope}[shift={(.5,.54)},x=5.74cm,y=2.62cm]
+\gridlines{1}
+\plotdata{teal}{line19}\plotdata{rust}{line15}\plotdata{navy}{line16}\plotdata{gold,dashed}{line32}
+\end{scope}
+\begin{scope}[shift={(7.52,.54)},x=5.74cm,y=2.62cm]
+\gridlines{1}
+\plotdata{navy,dotted}{ratesline}\plotdata{rust}{skipline}\plotdata{teal}{halfline}
+\end{scope}
+\foreach \x in {.5,7.52}{\node[anchor=west] at (\x,.1){input};\node[anchor=east] at (\x+5.74,.1){output};}
+\stopplate
+\capfig{Each series is divided by its own maximum and indexed by fractional layer depth. The Sudoku endpoint is a maximum. In the state-space model the central peak is in nominal half-life, while the skip magnitude grows late. Curves use all recorded layers.}

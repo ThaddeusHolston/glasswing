@@ -1,0 +1,36 @@
+name: Verify Glasswing Repository & Lean Proofs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-artifacts:
+    name: Verify Receipts, Boltz-2 3D Atoms, Code & Manifest
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run zero-dependency repository verifier
+        run: python -O -B verify_repo.py --skip-lean
+
+  verify-lean:
+    name: Kernel-Check Lean 4 Theorems
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean 4 toolchain
+        run: |
+          TOOLCHAIN=$(tr -d '\r\n' < lean/lean-toolchain)
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain "$TOOLCHAIN"
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Compile all Lean 4 proofs with -DwarningAsError=true
+        run: |
+          for f in lean/*.lean; do
+            echo "Checking $f ..."
+            lean -DwarningAsError=true "$f"
+          done

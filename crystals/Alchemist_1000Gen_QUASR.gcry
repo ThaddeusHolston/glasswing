@@ -1,0 +1,38 @@
+{
+  "continent": "IV_ContinuousManifolds",
+  "crystal_id": "ALCHEMIST_1000GEN_444ACC_QUASR",
+  "crystal_type": "geodesic_manifold_crystal",
+  "description": "1,000-Generation Recursive Crystal Mining cascade (444 accepted exact-integer polytope crystals, 41 destroyed Neural Diamond Anvils).",
+  "invariants": {
+    "delsha_zero": true,
+    "zero_floats": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "compression_vs_donor_x": 0.0,
+    "final_auroc": 0.95083,
+    "final_bn_r2": 0.8191,
+    "final_lorentz_r2": 0.77654,
+    "final_mse": 0.16654,
+    "heavy_neural_mse": 0.1704,
+    "n_scalars": 3
+  },
+  "params": {
+    "anvil_refreshes": 41,
+    "n_accepted": 444,
+    "n_generations_run": 1000,
+    "unseen_pred_int64_sha256": "eccd1f5edcba5aa0fe83e572f6840f981d6e175f0c4dd0f8bc530d9093515e58"
+  },
+  "provenance": {
+    "dataset": "QUASR 249,179 real 3D coils (49,664 unseen)",
+    "delsha_zero": true,
+    "harvest_timestamp_utc": "2026-12-17T08:24:59Z"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "1de5b74a5ab64a544747c14d685e00a8fd0553c56258df2057c9faca8d54a4b2",
+    "zero_neural_weights": true
+  }
+}

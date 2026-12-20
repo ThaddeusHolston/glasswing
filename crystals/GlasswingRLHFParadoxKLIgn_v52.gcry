@@ -1,0 +1,50 @@
+{
+  "continent": "glasswing_rlhf_paradox_kl_ign_v52",
+  "crystal_id": "GlasswingRLHFParadoxKLIgn_v52",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Zero-Label Conformal KL_Ign + Non-Null Clash Active Aikido Controller cracking the RLHF Refusal-Calibration Paradox across 15.65B params (Qwen2.5-7B-Instruct + Llama-3.1-8B-Instruct).",
+  "invariants": {
+    "delsha_zero_15_65b": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "kl_ign_beats_mem_h1_both_15b": true,
+    "r4_refusal_spoof_immune": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "llama8b_kl_ign_auroc72": 0.9134,
+    "n_scalars": 6,
+    "ns_per_diagnosis": 3.964,
+    "qwen7b_kl_ign_auroc72": 0.8555,
+    "vectors_verified": 222
+  },
+  "params": {
+    "gamma_inv_q16": -16384,
+    "q16_scale": 65536,
+    "tau_clash_q16": 65536,
+    "tau_kl_conformal_q16": 153818,
+    "tau_screen_q16": 16384,
+    "unit_q16": 65536
+  },
+  "provenance": {
+    "dll_sha256": "d24fcb33797ef7a6a35e1add8ef006299c79d33509f7480f9bf95a3d314ad83b",
+    "harvest_timestamp_utc": "2026-12-17T21:21:27Z",
+    "lean_module": "RLHFParadoxKLIgn.lean",
+    "models": [
+      "Qwen/Qwen2.5-7B-Instruct (7.62B)",
+      "NousResearch/Meta-Llama-3.1-8B-Instruct (8.03B)"
+    ],
+    "project": "PROJECT GLASSWING v52 \u2014 CRACKING THE RLHF REFUSAL-CALIBRATION PARADOX",
+    "total_params_delsha_zero": 15645877760
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "1fb258366a65790957e8a85a1e901a2e4c88606246d659d01ff3def50d4f77b7",
+    "zero_neural_weights": true
+  }
+}

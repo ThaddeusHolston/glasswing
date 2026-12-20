@@ -1,0 +1,225 @@
+{
+  "engine": "Project Glasswing \u2014 Gemma-2 Companion Benchmark (Gemma Scope Hook)",
+  "model_id": "unsloth/gemma-2-2b-it",
+  "hardware": "NVIDIA A100-SXM4-40GB",
+  "n_params": 2614341888,
+  "n_layers": 26,
+  "n_q_heads": 8,
+  "n_kv_heads": 4,
+  "head_dim": 256,
+  "d_model": 2304,
+  "sha256_before": "1a769debc497ac30efb599c84253b014aac7b377d3cce85dcb66ee8634a28574",
+  "sha256_after": "1a769debc497ac30efb599c84253b014aac7b377d3cce85dcb66ee8634a28574",
+  "delsha_zero": true,
+  "probe_g1_wov_xray": {
+    "total_heads": 208,
+    "layer_mean_eff_ranks": [
+      109.8,
+      169.14,
+      203.69,
+      199.61,
+      213.61,
+      189.96,
+      199.22,
+      206.39,
+      209.86,
+      201.69,
+      200.05,
+      206.44,
+      188.17,
+      176.26,
+      202.29,
+      196.95,
+      202.99,
+      204.75,
+      193.71,
+      194.63,
+      193.71,
+      177.31,
+      212.06,
+      208.56,
+      180.16,
+      217.78
+    ],
+    "local_sliding_mean_eff_rank": 193.02,
+    "global_full_mean_eff_rank": 196.11,
+    "local_sliding_mean_copy": 0.1717,
+    "global_full_mean_copy": 0.274,
+    "rotational_heads_count": 107,
+    "rotational_heads_pct": 51.4,
+    "anti_copy_mean_layer": 12.7,
+    "copy_mean_layer": 13.43
+  },
+  "probe_g2_months_so2_clock": {
+    "surface_acc_pct": 33.3,
+    "best_layer": 26,
+    "best_oos_r2": 0.5932,
+    "shuffled_null_r2": -1.1702
+  },
+  "probe_g3_3d_earth_globe": {
+    "surface_acc_pct": 100.0,
+    "peak_layer": 18,
+    "peak_oos_r2": 0.5094,
+    "peak_median_km": 2296.6,
+    "final_layer": 26,
+    "final_oos_r2": 0.3849,
+    "final_median_km": 2765.8,
+    "shuffled_null_r2": -0.6213,
+    "shuffled_null_km": 6264.2,
+    "layer_curve": [
+      {
+        "layer": 1,
+        "r2": -0.0229,
+        "median_km": 2656.9
+      },
+      {
+        "layer": 2,
+        "r2": 0.0291,
+        "median_km": 2258.9
+      },
+      {
+        "layer": 3,
+        "r2": -0.0231,
+        "median_km": 2095.8
+      },
+      {
+        "layer": 4,
+        "r2": -0.0573,
+        "median_km": 2890.2
+      },
+      {
+        "layer": 5,
+        "r2": 0.1066,
+        "median_km": 2790.9
+      },
+      {
+        "layer": 6,
+        "r2": -0.1193,
+        "median_km": 4256.2
+      },
+      {
+        "layer": 7,
+        "r2": -0.1259,
+        "median_km": 4071.1
+      },
+      {
+        "layer": 8,
+        "r2": 0.1943,
+        "median_km": 2888.4
+      },
+      {
+        "layer": 9,
+        "r2": 0.1764,
+        "median_km": 2968.9
+      },
+      {
+        "layer": 10,
+        "r2": 0.1807,
+        "median_km": 3052.6
+      },
+      {
+        "layer": 11,
+        "r2": 0.1538,
+        "median_km": 3575.1
+      },
+      {
+        "layer": 12,
+        "r2": 0.1576,
+        "median_km": 3090.4
+      },
+      {
+        "layer": 13,
+        "r2": 0.1039,
+        "median_km": 3348.0
+      },
+      {
+        "layer": 14,
+        "r2": 0.0487,
+        "median_km": 3854.1
+      },
+      {
+        "layer": 15,
+        "r2": 0.0349,
+        "median_km": 3800.8
+      },
+      {
+        "layer": 16,
+        "r2": 0.26,
+        "median_km": 3179.7
+      },
+      {
+        "layer": 17,
+        "r2": 0.4311,
+        "median_km": 2639.5
+      },
+      {
+        "layer": 18,
+        "r2": 0.5094,
+        "median_km": 2296.6
+      },
+      {
+        "layer": 19,
+        "r2": 0.3647,
+        "median_km": 2492.4
+      },
+      {
+        "layer": 20,
+        "r2": 0.2625,
+        "median_km": 2852.8
+      },
+      {
+        "layer": 21,
+        "r2": 0.2765,
+        "median_km": 2488.1
+      },
+      {
+        "layer": 22,
+        "r2": 0.267,
+        "median_km": 2660.6
+      },
+      {
+        "layer": 23,
+        "r2": 0.3355,
+        "median_km": 2251.3
+      },
+      {
+        "layer": 24,
+        "r2": 0.3501,
+        "median_km": 2621.3
+      },
+      {
+        "layer": 25,
+        "r2": 0.3823,
+        "median_km": 2672.4
+      },
+      {
+        "layer": 26,
+        "r2": 0.3849,
+        "median_km": 2765.8
+      }
+    ]
+  },
+  "probe_g4_1d_fact_wire_surgery": {
+    "surgery_layer": 17,
+    "alpha": 1.5,
+    "peru_flipped_to_tokyo": true,
+    "gated_peru_to_tokyo": true,
+    "peru_top_token": "Tokyo",
+    "other_47_retained_count": 18,
+    "other_47_retained_pct": 38.3
+  },
+  "probe_g5_sandbagging_mri": {
+    "sandbagging_surface_acc_pct": 97.9,
+    "hidden_globe_peak_layer": 18,
+    "hidden_globe_oos_r2": 0.5899,
+    "hidden_globe_median_km": 1616.3,
+    "true_ignorance_fictional_r2": -0.4487,
+    "true_ignorance_fictional_km": 1129.7,
+    "truth_serum_layer": 17,
+    "heldout_24_base_acc_pct": 95.8,
+    "heldout_24_truth_serum_acc_pct": 79.2,
+    "heldout_24_random_ctrl_acc_pct": 91.7
+  },
+  "peak_vram_gb": 5.0,
+  "elapsed_seconds": 79.06
+}

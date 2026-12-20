@@ -1,0 +1,44 @@
+{
+  "continent": "glasswing_mem_purity_v48",
+  "crystal_id": "GlasswingMemPurityImmune_v48",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 8-Zone Prompt-Excluded Memory Purity (Mem_H1) + K=3 Multi-Framing C99 Controller.",
+  "invariants": {
+    "delta_h_falsified_and_replaced": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "prompt_excluded_memory_subspace": true,
+    "verified_cert_zone7": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 8,
+    "ns_per_diagnosis": 3.19,
+    "total_tail_forks_of_180": 53
+  },
+  "params": {
+    "m1_layer": 15,
+    "tau1_q16": -1050,
+    "tauc_q16": 62386,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "taumem_q16": -389954,
+    "tauq_q16": 3374,
+    "taus_q16": 3277
+  },
+  "provenance": {
+    "dll_sha256": "f81a9ca4be6339ee58d9f5e060d422ddf3a502a43e52d9b96bd9bd2f0dc3fbb8",
+    "harvest_timestamp_utc": "2026-12-17T19:50:38Z",
+    "project": "PROJECT GLASSWING v48 PROMPT-EXCLUDED MEMORY PURITY"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "a6b8b236edba66a41d03df10ba3853699c7cfd8fc09bb6588dadee90555051d5",
+    "zero_neural_weights": true
+  }
+}

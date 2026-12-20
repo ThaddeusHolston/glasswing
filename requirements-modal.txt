@@ -1,0 +1,10 @@
+# Frontier GPU / Cloud Modal reproduction dependencies (7B-763B LLMs, ESM-2, Boltz-2, Falcon-Mamba, Granite-4, Stanford NCM)
+-r requirements.txt
+accelerate>=1.2.0
+huggingface-hub>=0.28.0
+modal>=0.73.0
+omegaconf>=2.3.0
+hydra-core>=1.3.0
+regex>=2024.0.0
+# Optional all-atom 3D physics validation (Paradigm 2, MIT license):
+# boltz>=2.2.0

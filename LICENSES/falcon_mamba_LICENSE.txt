@@ -1,0 +1,5 @@
+Model: tiiuae/falcon-mamba-7b-instruct (7.27B Pure Attention-Free State-Space Model)
+License: TII Falcon-Mamba License 2.0 (Ungated open download on HuggingFace)
+Repository: https://huggingface.co/tiiuae/falcon-mamba-7b-instruct
+Purpose: Cross-Architecture Neural Crystallography Test (Zero Attention, Zero Softmax, Zero MLPs)
+Timestamp: 2026-12-16T13:13:00-05:00

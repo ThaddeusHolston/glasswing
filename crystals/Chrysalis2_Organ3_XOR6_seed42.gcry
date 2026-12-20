@@ -1,0 +1,38 @@
+{
+  "continent": "project_chrysalis_ii_v40",
+  "crystal_id": "Chrysalis2_Organ3_XOR6_seed42",
+  "crystal_type": "bilinear_group_crystal",
+  "description": "Unmarked Wave-3 Walsh-Hadamard self-healed XOR-6 organ (seed=42).",
+  "invariants": {
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "arity": 6,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 4
+  },
+  "params": {
+    "flip_out": 1,
+    "mask6": 63,
+    "symbols": [
+      379,
+      380
+    ]
+  },
+  "provenance": {
+    "dll_sha256": "5871727f2aedaedb34ee941aea9563a87978bb1edb56fa47b981fb7018eac60a",
+    "harvest_timestamp_utc": "2026-12-17T16:09:23Z",
+    "project": "PROJECT CHRYSALIS II (v40)",
+    "seed": 42
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "7f867c504d6c3b0c6def591cff8ce27d23058365cea04e9f387c479e48514c92",
+    "zero_neural_weights": true
+  }
+}

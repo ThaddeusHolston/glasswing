@@ -1,0 +1,155 @@
+{
+  "insight": "Insight2_SmolLM2_135M_Modern_GQA_RoPE_SwiGLU_RMSNorm",
+  "model": "HuggingFaceTB/SmolLM2-135M",
+  "params": 134515008,
+  "arch": {
+    "layers": 30,
+    "q_heads": 9,
+    "kv_heads": 3,
+    "gqa_ratio": 3
+  },
+  "runtime_seconds": 46.52,
+  "baseline_heldout_ld": 3.2095,
+  "baseline_heldout_acc": 1.0,
+  "probe_2A_bf16_vs_mwe6": {
+    "bf16": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 80,
+      "phantom_nonzero_rl": 1084,
+      "tree_order_disagree": 1087,
+      "max_abs_phantom_commutator": 0.125
+    },
+    "fp16": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 71,
+      "phantom_nonzero_rl": 1048,
+      "tree_order_disagree": 1062,
+      "max_abs_phantom_commutator": 0.015625
+    },
+    "fp32": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 88,
+      "phantom_nonzero_rl": 1124,
+      "tree_order_disagree": 1141,
+      "max_abs_phantom_commutator": 1.9073486328125e-06
+    },
+    "MW-E6": {
+      "total_logits": 3072,
+      "phantom_nonzero_lr": 0,
+      "phantom_nonzero_rl": 0,
+      "tree_order_disagree": 0,
+      "max_abs_phantom_commutator": 0.0
+    }
+  },
+  "probe_2B_top_layers": [
+    [
+      26,
+      2.6512
+    ],
+    [
+      27,
+      1.4199
+    ],
+    [
+      11,
+      1.1776
+    ],
+    [
+      10,
+      0.6659
+    ],
+    [
+      19,
+      0.6301
+    ],
+    [
+      13,
+      0.2565
+    ],
+    [
+      16,
+      0.2328
+    ],
+    [
+      0,
+      -0.2253
+    ],
+    [
+      18,
+      0.2226
+    ],
+    [
+      25,
+      0.1682
+    ]
+  ],
+  "probe_2C_gqa_commutator_signature": {
+    "layer": 26,
+    "mean_intra_gqa_group_c2": 0.00161,
+    "mean_cross_gqa_group_c2": 0.00351,
+    "intra_to_cross_ratio": 0.46
+  },
+  "probe_2D_h3_opposing_sign": {
+    "pos_head": "L26.H0",
+    "neg_head": "L0.H6",
+    "pos_only": 2.4014,
+    "neg_only": -0.07,
+    "unsigned_pair": 2.4123,
+    "rademacher_flip": 2.4471,
+    "rademacher_amplification": 1.014
+  },
+  "probe_2E_h5_hydra": {
+    "C1_cut": [
+      "L26.H0",
+      "L27.H8",
+      "L19.H6"
+    ],
+    "gen1_ld": 3.2095,
+    "gen1_acc": 1.0,
+    "gen2_ld": -0.2181,
+    "gen2_acc": 0.3333,
+    "top_ignited_backups": [
+      {
+        "head": "L27.H7",
+        "gen1": 0.2354,
+        "gen2": 0.3032,
+        "ignition_gain": 0.0679
+      },
+      {
+        "head": "L11.H4",
+        "gen1": 0.0012,
+        "gen2": -0.0319,
+        "ignition_gain": -0.0331
+      },
+      {
+        "head": "L0.H2",
+        "gen1": 0.0419,
+        "gen2": -0.0056,
+        "ignition_gain": -0.0475
+      },
+      {
+        "head": "L13.H4",
+        "gen1": 0.0556,
+        "gen2": 0.0036,
+        "ignition_gain": -0.052
+      },
+      {
+        "head": "L11.H2",
+        "gen1": 0.159,
+        "gen2": 0.0916,
+        "ignition_gain": -0.0674
+      },
+      {
+        "head": "L11.H0",
+        "gen1": 0.1194,
+        "gen2": 0.0404,
+        "ignition_gain": -0.079
+      }
+    ],
+    "gen3_ld": -0.5071,
+    "gen3_acc": 0.0833
+  },
+  "delsha_zero_verified": true,
+  "cold_sha256": "31694af4690ba503d25c7f464ac720f979ccca4b4714c938d7d4c5bf748d8c91",
+  "post_washout_drift": 0.0
+}

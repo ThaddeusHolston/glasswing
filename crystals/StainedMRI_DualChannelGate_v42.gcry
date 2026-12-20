@@ -1,0 +1,39 @@
+{
+  "continent": "glasswing_stained_mri_v42",
+  "crystal_id": "StainedMRI_DualChannelGate_v42",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 Dual-Channel Immunofluorescence & Stained-Torque 4-zone triage gate.",
+  "invariants": {
+    "creative_immunity": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 6,
+    "ns_per_diagnosis": 1.45
+  },
+  "params": {
+    "selected_layer": 15,
+    "tau_c_q16": 270526,
+    "tau_d_q16": 281306,
+    "tau_mode_q16": 619143,
+    "w_imp_q16": 16384,
+    "w_midh_q16": 32768
+  },
+  "provenance": {
+    "dll_sha256": "a49bc1f00a042f7e149a0c3789d14dba9f2624de811b6aa298fba17ee1ff0903",
+    "harvest_timestamp_utc": "2026-12-17T17:19:49Z",
+    "project": "PROJECT GLASSWING SOFT-MATTER SEMANTIC MRI II (v42)"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "9231eaa8e4f356446d3fe75557550be6097eeeec96af00136a054bd06c9f847d",
+    "zero_neural_weights": true
+  }
+}

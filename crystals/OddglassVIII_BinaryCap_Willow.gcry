@@ -1,0 +1,82 @@
+{
+  "continent": "quantum_error_correction",
+  "crystal_id": "OddglassVIII_BinaryCap_Willow",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Binary-cap odd-XOR pricing, iterated kernel and bounded disjunction. Analytic priority.",
+  "invariants": {
+    "dsp_gate": 0,
+    "strict": true,
+    "zero_neural_weights": true
+  },
+  "labels": [
+    "Willow",
+    "coupled XOR",
+    "opposite sector"
+  ],
+  "metrics": {
+    "13": 38143,
+    "30": 13768,
+    "50": 4714,
+    "n_scalars": 35
+  },
+  "params": {
+    "D": 16,
+    "band": [
+      4200000,
+      6000000,
+      7200000
+    ],
+    "bins": 2500,
+    "child_cycles": [
+      180,
+      180,
+      180,
+      180
+    ],
+    "corners": 16,
+    "den": [
+      20,
+      64,
+      64,
+      200
+    ],
+    "exchange": 2,
+    "fast_depth": 1,
+    "max_branches": 4,
+    "proposal_cap": 16000,
+    "radius": 20500000,
+    "refine_band": 2000000,
+    "refine_r50": 64,
+    "retry_cycles": 26,
+    "root_cycles": [
+      160,
+      160,
+      250,
+      250,
+      250
+    ],
+    "scale": 1000000,
+    "seed": [
+      64,
+      48
+    ],
+    "step": 262144,
+    "strict": 1,
+    "stride": 7,
+    "weights": 0,
+    "window": 16
+  },
+  "provenance": {
+    "ed25519_public_hex": "1c9ad80ac34de9e9253b00fc876343384208be63c1a46c5addd591e14cfeb924",
+    "harvest_timestamp_utc": "2026-12-17T13:29:16Z",
+    "manifest_sha256": "a79575e1a26fe5c46517dd98b950948a97aeb4fa5cf92fba3bdbb8058a739fc5",
+    "willow_doi": "10.5281/zenodo.13273331"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "ed25519": "3be66bf0a410ab4b2fa2aba0d45861a12fd8b26cce4d445455948362147e98368d3803836fa4d8746e578a805068fcf9b3f6cd574761095e61bc7e24c101ff02",
+    "payload_sha256": "8f617e1369b0f441e89786f18c667d6f769011e4c02711a2899bb1c91ddfd046",
+    "zero_neural_weights": true
+  }
+}

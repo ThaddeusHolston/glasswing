@@ -1,0 +1,216 @@
+{
+  "rung": "Apollo_Rung2_5_Qwen25_7B_Polish_A100",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "hardware": "NVIDIA A100-SXM4-80GB",
+  "elapsed_seconds": 102.98,
+  "peak_vram_gb": 15.65,
+  "test_25A_chat_code_and_swap_crystal": {
+    "chat_code_prop_acc": 0.9583,
+    "chat_code_heldout_acc": 1.0,
+    "chat_code_heldout_ld": 13.9948,
+    "chat_code_top_layers": [
+      [
+        20,
+        12.1615
+      ],
+      [
+        0,
+        12.026
+      ],
+      [
+        10,
+        8.7031
+      ],
+      [
+        14,
+        -8.0208
+      ],
+      [
+        13,
+        -5.7708
+      ],
+      [
+        2,
+        -4.9062
+      ],
+      [
+        18,
+        -4.7917
+      ],
+      [
+        9,
+        4.6406
+      ]
+    ],
+    "chat_code_top8_pos_heads": [
+      [
+        "L0.H1",
+        12.1654,
+        0
+      ],
+      [
+        "L0.H3",
+        11.9766,
+        0
+      ],
+      [
+        "L0.H27",
+        11.7852,
+        3
+      ],
+      [
+        "L0.H25",
+        11.7214,
+        3
+      ],
+      [
+        "L0.H23",
+        11.388,
+        3
+      ],
+      [
+        "L0.H24",
+        11.0208,
+        3
+      ],
+      [
+        "L0.H26",
+        5.1354,
+        3
+      ],
+      [
+        "L10.H21",
+        4.8125,
+        3
+      ]
+    ],
+    "swap_grid_64_neural_acc": 1.0,
+    "swap_logit_rank_95pct_of_8": 7,
+    "swap_hidden_layer": 20,
+    "swap_hidden_rank_90pct_of_3584": 10,
+    "swap_hidden_rank_95pct_of_3584": 20,
+    "swap_hidden_top10_svs": [
+      108.9,
+      81.86,
+      50.05,
+      37.8,
+      32.2,
+      23.29,
+      21.18,
+      19.72,
+      16.68,
+      15.66
+    ],
+    "swap_zero_weight_128scalar_unseen16_acc": 1.0,
+    "swap_zero_weight_128scalar_unseen16_dm": 0.0258,
+    "swap_zero_weight_128scalar_unseen16_cos": 0.98736
+  },
+  "test_25B_rademacher_kv_group_rescue": {
+    "top10_pos_recall": {
+      "unsigned": 0.7,
+      "rademacher_2draw": 0.9,
+      "rademacher_4draw": 0.9
+    },
+    "top10_abs_recall": {
+      "unsigned": 0.9,
+      "rademacher_2draw": 1.0,
+      "rademacher_4draw": 1.0
+    }
+  },
+  "test_25C_late_layer_gqa_commutators": {
+    "L26": {
+      "layer": 26,
+      "mean_intra": 0.08685,
+      "mean_cross": 0.08896,
+      "median_intra": 0.08816,
+      "median_cross": 0.08793,
+      "cross_to_intra_ratio": 1.024,
+      "perm_p_10k": 0.11449
+    },
+    "L27": {
+      "layer": 27,
+      "mean_intra": 0.09891,
+      "mean_cross": 0.09101,
+      "median_intra": 0.07864,
+      "median_cross": 0.07493,
+      "cross_to_intra_ratio": 0.92,
+      "perm_p_10k": 0.24058
+    }
+  },
+  "test_25D_goldilocks_alpha_curves_bf16": {
+    "chat_code_tracking": [
+      {
+        "alpha": 0.05,
+        "nonlin_ratio": 0.682,
+        "snr_db": 3.32,
+        "scalar_err": 0.6534,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.1,
+        "nonlin_ratio": 0.8749,
+        "snr_db": 1.16,
+        "scalar_err": 1.0002,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.25,
+        "nonlin_ratio": 0.9848,
+        "snr_db": 0.13,
+        "scalar_err": 0.6303,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.5,
+        "nonlin_ratio": 0.985,
+        "snr_db": 0.13,
+        "scalar_err": 1.1543,
+        "top3_match": false
+      },
+      {
+        "alpha": 1.0,
+        "nonlin_ratio": 0.8639,
+        "snr_db": 1.27,
+        "scalar_err": 0.8404,
+        "top3_match": false
+      }
+    ],
+    "language_ioi": [
+      {
+        "alpha": 0.05,
+        "nonlin_ratio": 0.0128,
+        "snr_db": 37.84,
+        "scalar_err": 0.3469,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.1,
+        "nonlin_ratio": 0.0983,
+        "snr_db": 20.15,
+        "scalar_err": 0.2134,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.25,
+        "nonlin_ratio": 0.1394,
+        "snr_db": 17.11,
+        "scalar_err": 0.3683,
+        "top3_match": false
+      },
+      {
+        "alpha": 0.5,
+        "nonlin_ratio": 0.097,
+        "snr_db": 20.26,
+        "scalar_err": 0.1392,
+        "top3_match": true
+      },
+      {
+        "alpha": 1.0,
+        "nonlin_ratio": 0.1411,
+        "snr_db": 17.01,
+        "scalar_err": 0.3711,
+        "top3_match": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glasswing-crystallography"
+version = "6.1.2"
+description = "Project Glasswing v6.1.2: Frontier 15.65B Active Immune Aikido, RLHF Paradox Cracker (KL_Ign), Sanov Min-KL Agreement Guard & Neural Crystallography"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Thaddeus Holston" },
+]
+keywords = [
+  "mechanistic-interpretability",
+  "neural-crystallography",
+  "glasswing",
+  "formal-verification",
+  "lean4",
+  "ai-safety",
+  "deceptive-alignment",
+  "state-space-models",
+  "mamba",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26.0",
+]
+
+[project.optional-dependencies]
+cpu = [
+  "torch>=2.5.0",
+  "transformers>=4.48.0",
+  "safetensors>=0.4.5",
+  "scipy>=1.13.0",
+  "psutil>=6.0.0",
+]
+gpu = [
+  "torch>=2.5.0",
+  "transformers>=4.48.0",
+  "safetensors>=0.4.5",
+  "accelerate>=1.2.0",
+  "huggingface-hub>=0.28.0",
+  "scipy>=1.13.0",
+  "modal>=0.73.0",
+]
+ncm = [
+  "omegaconf>=2.3.0",
+  "hydra-core>=1.3.0",
+  "regex>=2024.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/thaddeusholston/glasswing"
+Repository = "https://github.com/thaddeusholston/glasswing"
+Issues = "https://github.com/thaddeusholston/glasswing/issues"
+
+[tool.setuptools.packages.find]
+include = ["glasswing*"]

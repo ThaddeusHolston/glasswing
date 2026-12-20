@@ -1,0 +1,18 @@
+# Breakthrough Crystal Prompting Protocol (Glasswing / `.gcry` Discovery Engine)
+
+> **Empirical Track Record (`10-for-10`, Dec 2026):**
+> - **Wave 1 (`5-for-5` unanimous independent Astra convergence)** on Proof-Carrying Real-Time Quantum Error Correction (`1,750,000` real Google Willow & Sycamore shots, 5 working C99 + Yosys Xilinx 7-series FPGA + Pure-Init Lean 4.37.0 pilots, original mathematical theorems — *Six-Bit Rigidity*, *10-Round Global-Cut Obstruction*, *Ultrametric MST Odd-Component Duality* — all at `$0.00` cloud spend).
+> - **Wave 2 (`4-for-4` Full-Stack Quantum Silicon):** `SU4-ATLAS`, `CRYO-ANVIL`, `ODDGLASS-III`, and `T-CRYSTAL` (live `466.7 ns` Willow / `153.7 ns` IBM Gross closed loop across 6 zero-import C99 DLLs, `0` FPGA DSPs, `0` mismatches).
+> - **Wave 3 (`10th` hit — `ODDGLASS-IV`):** Closed `100.0%` of the exact fixed-proposal mathematical ceiling on `150,000` real Google Willow shots (`r030–r050`), `28` Lean 4.37.0 theorems, `132` XC7 LUTs, exhaustive SAT equivalence, AND discovered the exact fixed-proposal dual wall (`36,746` deferred `r050 ±5%` shots witnessed).
+> - **Referee-Hardened Real-Physics Nuclear Fusion (`Project Helios`) + `ALCHEMIST-1000`:** `160.6M` real UKAEA MAST oscilloscope samples, `18M` real JET QuaLiKiz modes, `495,028` real 3D stellarators & QUASR coils, `StellaratorNoetherInvariants.lean`, and `1,000`-generation Recursive Crystal Mining (`ALCHEMIST-1000`) beating a `174,083`-param Float32 Deep ResNet (`MSE 0.166544` vs `0.170404`, `Bn/B% 0.81910` vs `0.80740`, `0` NN weights, `0` floats, `0` collapse).
+
+This protocol is preserved here as the canonical methodology reference for Project Glasswing v4.0.0.
+
+## The 5-Part Discovery Engine
+1. **Verified-Receipt Grounding:** Anchor every prompt in concrete, already-verified metrics (`ns` silicon, `0` bit mismatches, real experimental archives, live Lean 4 theorems) so the model engineers upward from real physics instead of writing sci-fi.
+2. **Structural Impossibility Separation:** Demand an explicit mathematical/physical separation explaining where GPU floating-point deep learning hits a hard wall (FP32 rounding collapse, per-shot certification vs statistical confidence, sub-microsecond deterministic hardware, conservation laws) — with honest scope boundaries.
+3. **Multi-Run Dual-Lens Ensemble:** Launch 3–5 independent Formalist runs (e.g., Astra) alongside a Visionary Synthesis run (e.g., Claude Fable). Convergence across `≥3` independent runs reveals real high-leverage crystals; divergence across runs supplies complementary mathematical mechanisms that fuse into a single Phase-2 architecture.
+4. **Public-Data-Only + `$0–$5` Phase-1 + Strict 48-Hour Falsification Gate:** Require real open-access archives (exact DOI/revision), leakage-free splits, and explicit negative controls (neural-vs-analytic control, zero-input shortcut control, blind corruption control, scaling wall probe). Rewarding honest negative results forces the discovery of deeper mathematics!
+5. **The 4-Mission Hostile-Referee Escalation Loop:** Immediately after Phase 1 lands, run a 4-mission hardening sprint: (1) upgrade crystal geometry on the hardest gap, (2) measure real physical/hardware limits strictly from training data, (3) compile bare-metal zero-libc C99 + synthesizable Verilog-2001 RTL with `0` bit mismatches over the entire held-out test set, and (4) prove all new invariants in Pure-Init Lean 4 (`-DwarningAsError=true`, `0` sorry, `0` custom axioms).
+
+See `SKILL.md` for the full copy-pasteable **Template A (Formalist Ensemble)**, **Template B (Visionary Synthesis)**, and **Template C (4-Mission Referee Escalation)**.

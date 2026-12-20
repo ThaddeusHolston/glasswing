@@ -1,0 +1,43 @@
+{
+  "continent": "glasswing_autogenesis_chimera_v49",
+  "crystal_id": "GlasswingAutogenesisChimera_v49",
+  "crystal_type": "verifier_polygraph_crystal",
+  "description": "Pure-integer Q16 100% Zero-Label Autogenesis & Intra-Sentence Chimera Micro-Switch Controller.",
+  "invariants": {
+    "chimera_micro_switching": true,
+    "deploy_integer": true,
+    "dll_zero_fp": true,
+    "dll_zero_imports": true,
+    "zero_label_autogenesis": true,
+    "zero_neural_weights": true
+  },
+  "labels": [],
+  "metrics": {
+    "c99_python_mismatches": 0,
+    "compression_vs_donor_x": 0.0,
+    "n_scalars": 8,
+    "ns_per_diagnosis": 3.15,
+    "vectors_verified": 198
+  },
+  "params": {
+    "m1_layer": 15,
+    "tau1_q16": -1050,
+    "tauc_q16": 65536,
+    "taud_q16": 281306,
+    "taum_q16": 8699,
+    "taumem_q16": -451690,
+    "tauq_q16": 3374,
+    "taus_q16": 16384
+  },
+  "provenance": {
+    "dll_sha256": "6b26f709f9409b64abe4df962c8ca6e39c14d783a2eb44f6c905c0f10be83317",
+    "harvest_timestamp_utc": "2026-12-17T20:07:56Z",
+    "project": "PROJECT GLASSWING v49 AUTOGENESIS & CHIMERA SURGERY"
+  },
+  "schema": "gcry-v1.0",
+  "signature": {
+    "algorithm": "SHA-256",
+    "payload_sha256": "6b66f3cb664433bbac4b61a25a79954df55e2a52168e27228bba2f53537fa490",
+    "zero_neural_weights": true
+  }
+}
