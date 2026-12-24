@@ -17,10 +17,11 @@ Modern neural networks are typically treated as opaque black boxes, and differen
 **Neural Crystallography** is a read-only mechanistic interpretability and exact-integer circuit extraction toolkit. Every probe leaves model weights completely untouched—verified empirically before and after each run by hashing every raw parameter byte with SHA-256 (an invariant we label `DelSHA == 0` in [`neural_crystallography/delsha.py`](neural_crystallography/delsha.py)).
 
 This repository combines:
-1. **Runnable cross-architecture experiments (`experiments/01_*`–`05_*`, 25.5M to 763B parameters):** Zero-prompt weight analysis, held-out geometric probes (discrete clocks, permutation groups, 3D geographic manifolds, and 1D factual steering directions), and prompted sandbagging vs. true-ignorance tests.
-2. **Standalone formal proofs in Lean 4.37.0 ([`lean/`](lean/)):** `36` self-contained modules using only Lean's standard `Init` library (no Mathlib, zero `sorry`, zero custom axioms, zero warnings under `-DwarningAsError=true`), containing **`395` distinct theorem statements** (`469` total declarations, including `74` inlined cross-file helpers and `13` single-step reflexivity `rfl` record specs; see [`lean/README.md`](lean/README.md)).
-3. **Exact-integer `.gcry` parameter containers ([`crystals/`](crystals/)):** `35` compact files containing zero neural weights and zero floating-point arithmetic (`32` JSON files with unkeyed SHA-256 integrity checksums + `3` compact binary files).
-4. **Archived external lab benchmarks (`results/06_*`–`14_*`):** `62` JSON receipts and exact hypergeometric audit errata covering quantum error correction, fusion plasma surrogates, 1,000-generation residual distillation, online circuit extraction, and runtime inference conflict detection—clearly separated from locally runnable code in [`results/README.md`](results/README.md).
+1. **Standalone 5-Stage Exact-Integer Discovery Pipeline ([`agent_skills/precision-crystal-discovery/`](agent_skills/precision-crystal-discovery/)):** Run collapse-free recursive residual distillation, plateau diagnostics, Jacobian-SVD Buckingham-$\Pi$ symmetry discovery, shuffled-null & analytic baseline verification, freestanding C99 export, and Lean 4 proof generation on the built-in physics benchmark or your own CSV/NPZ dataset (NumPy + Python stdlib only — no GPU required).
+2. **Runnable cross-architecture experiments (`experiments/01_*`–`05_*`, 25.5M to 763B parameters):** Zero-prompt weight analysis, held-out geometric probes (discrete clocks, permutation groups, 3D geographic manifolds, and 1D factual steering directions), and prompted sandbagging vs. true-ignorance tests.
+3. **Standalone formal proofs in Lean 4.37.0 ([`lean/`](lean/)):** `36` self-contained modules using only Lean's standard `Init` library (no Mathlib, zero `sorry`, zero custom axioms, zero warnings under `-DwarningAsError=true`), containing **`395` distinct theorem statements** (`469` total declarations, including `74` inlined cross-file helpers and `13` single-step reflexivity `rfl` record specs; see [`lean/README.md`](lean/README.md)).
+4. **Exact-integer `.gcry` parameter containers ([`crystals/`](crystals/)):** `35` compact files containing zero neural weights and zero floating-point arithmetic (`32` JSON files with unkeyed SHA-256 integrity checksums + `3` compact binary files).
+5. **Archived external lab benchmarks (`results/06_*`–`14_*`):** `62` JSON receipts and exact hypergeometric audit errata covering quantum error correction, fusion plasma surrogates, 1,000-generation residual distillation, online circuit extraction, and runtime inference conflict detection—clearly separated from locally runnable code in [`results/README.md`](results/README.md).
 
 > **Provenance Note:** This project was originally developed under the codename *Project Glasswing* (`v1.0–v6.2`) and formally renamed to **Neural Crystallography** in `v6.3.0` ([`RELEASE_NOTES_v6_3_0.md`](RELEASE_NOTES_v6_3_0.md)). Archived JSON receipts, `.gcry` files, and Lean module filenames keep their original identifiers so all historical SHA-256 digests remain reproducible.  
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/neural-crystallography/issues)  
@@ -39,21 +40,33 @@ python -O -B scripts/recompute_hypergeom_v49_v51.py --check  # exact scanned-poo
 python -O -B scripts/lean_census.py                          # exact distinct vs. total Lean theorem count
 ```
 
-**2. Live blind circuit extraction on CPU (~90 seconds):**  
+**2. Run the 5-Stage Exact-Integer Discovery Pipeline on Physics or Your Own CSV (~15 seconds, NumPy only):**  
+Discovers Buckingham-$\Pi$ scaling invariants via Jacobian SVD, runs mandatory shuffled-null and pure-analytic baseline checks, and exports an exact-integer `.gcry` model, freestanding C99 code, and a standalone Lean 4 proof:
+```bash
+pip install numpy
+python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py \
+  --demo-physics --out-dir ./demo_out --run-name demo_physics --compile-c --verify-lean
+# Or run on your own CSV:
+# python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py --csv data.csv --target y --out-dir ./run_out
+```
+*(Omit `--compile-c` or `--verify-lean` if `clang` or `lean` are not installed locally. See [`agent_skills/precision-crystal-discovery/SKILL.md`](agent_skills/precision-crystal-discovery/SKILL.md).)*
+
+**3. Live blind circuit extraction on CPU (~90 seconds):**  
 Extracts a `380`-scalar exact algebraic representation of the non-Abelian group $S_4 \to SO(3)$ from a frozen `203,640`-parameter MLP, achieving `144/144` unseen test accuracy on 2/3 seeds with zero neural weights:
 ```bash
 pip install -e ".[cpu]"
 python -O -B experiments/01_core_cpu_v21/insight3_blind_alien_s4.py
 ```
 
-**3. Cloud GPU dependencies (for 7B–763B Transformers, Mamba, Hybrid, and NCM runners in `experiments/02_*`–`05_*`):**
+**4. Cloud GPU dependencies (for 7B–763B Transformers, Mamba, Hybrid, and NCM runners in `experiments/02_*`–`05_*`):**
 ```bash
 pip install -r requirements-modal.txt
 ```
 
-**4. Drop-in AI agent skills (Gemini · Claude · ChatGPT / Codex):**  
-Drop one file into your coding or research agent to run the read-only weight-hashing, weight-space scan, and negative-control workflow automatically:
-- **Universal Agent Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md)
+**5. Drop-in AI agent skills (Gemini · Claude · ChatGPT / Codex):**  
+Drop one folder or prompt into your coding or research agent to run either read-only model imaging or the 5-stage scientific discovery pipeline automatically:
+- **Exact-Integer Discovery Skill (CLI + Runbook for Any CSV / Physics Dataset):** [`agent_skills/precision-crystal-discovery/SKILL.md`](agent_skills/precision-crystal-discovery/SKILL.md)
+- **Read-Only Neural Imaging Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md)
 - **Google Gemini:** [`agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
 - **Anthropic Claude:** [`agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
 - **OpenAI ChatGPT / Codex:** [`agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
@@ -148,7 +161,7 @@ See [`docs/BREAKTHROUGH_PROMPTING_PROTOCOL.md`](docs/BREAKTHROUGH_PROMPTING_PROT
 ## Repository Map & Ecosystem
 
 ```text
-├── agent_skills/              # Drop-in agent skill & system prompts for Gemini, Claude & ChatGPT/Codex
+├── agent_skills/              # Drop-in skills (5-Stage Exact-Integer Discovery CLI + Read-Only Neural Imaging) & platform prompts
 ├── crystals/                  # 35 zero-NN, zero-float .gcry exact-integer containers (32 JSON + 3 binary)
 ├── docs/                      # Research & verification methodology reference
 ├── neural_crystallography/    # Core Python helpers (runtime SHA-256 weight integrity: DelSHA == 0)

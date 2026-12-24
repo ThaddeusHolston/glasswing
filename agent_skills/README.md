@@ -6,9 +6,10 @@ Drop one file into **Google Gemini**, **Anthropic Claude**, or **OpenAI ChatGPT 
 
 ## 30-Second Setup by Platform
 
-| Platform | File to Use | How to Install / Use |
+| Skill / Platform | File to Use | How to Install / Use |
 |---|---|---|
-| **Antigravity · Claude Code · Codex · Cursor** *(Universal Agent Skill)* | [`neural-crystallography/SKILL.md`](neural-crystallography/SKILL.md) | Copy the `neural-crystallography/` folder into your agent's skills directory (e.g. `~/.claude/skills/`, `~/.gemini/config/skills/`, `.agents/skills/`, or `.cursor/skills/`). |
+| **Exact-Integer Discovery Pipeline** *(Universal Skill + Standalone CLI for CSV/NPZ/Physics)* | [`precision-crystal-discovery/SKILL.md`](precision-crystal-discovery/SKILL.md) | Copy the entire `precision-crystal-discovery/` folder (including `scripts/` and `references/`) into your agent's skills directory, or run `scripts/precision_crystal_pipeline.py` directly with NumPy. |
+| **Read-Only Neural Imaging** *(Antigravity · Claude Code · Codex · Cursor)* | [`neural-crystallography/SKILL.md`](neural-crystallography/SKILL.md) | Copy the `neural-crystallography/` folder into your agent's skills directory (e.g. `~/.claude/skills/`, `~/.gemini/config/skills/`, `.agents/skills/`, or `.cursor/skills/`). |
 | **Google Gemini** *(Gems / AI Studio / System Prompt)* | [`GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) | Paste into a **Gemini Gem** or AI Studio **System Instructions**. |
 | **Anthropic Claude** *(Projects / Custom Instructions)* | [`CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) | Paste into a **Claude Project** instruction or upload alongside your repo. |
 | **OpenAI ChatGPT / Codex** *(Custom GPT / `AGENTS.md`)* | [`GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) | Paste into a **Custom GPT** instruction box or your repo's `AGENTS.md`. |
