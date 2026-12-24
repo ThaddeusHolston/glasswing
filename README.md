@@ -6,18 +6,19 @@
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
 [![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-36_Modules_%7C_395_Distinct_Theorems-1E40AF.svg)](lean/README.md)
 [![Weight Integrity](https://img.shields.io/badge/Weight_Integrity-Zero_Bits_Altered-15803D.svg)](neural_crystallography/delsha.py)
-[![Offline Audit](https://img.shields.io/badge/Offline_Audit-5%2F5_Gates_Pass-0F766E.svg)](verify_repo.py)
+[![Offline Audit](https://img.shields.io/badge/Offline_Audit-5%2F5_Gates_%284%2F5_without_Lean_installed%29-0F766E.svg)](verify_repo.py)
 
 ---
 
 ## What This Repository Does
 
-Different neural architectures—Transformers, Mamba state-space models, attention+Mamba hybrids, and parallel coarse-to-fine models—look completely unrelated on paper. **Neural Crystallography** tests which internal geometric representations survive across all of them, and which patterns are artifacts of the sequence mixer, while guaranteeing that **zero raw weight bits are modified** (verified empirically before and after every run via full-model SHA-256 hashing: `DelSHA == 0`, [`neural_crystallography/delsha.py`](neural_crystallography/delsha.py)).
+Different neural architectures—Transformers, Mamba state-space models, attention+Mamba hybrids, and parallel coarse-to-fine models—look completely unrelated on paper. **Neural Crystallography** tests which internal geometric representations survive across all of them, and which patterns are artifacts of the sequence mixer, while empirically verifying before and after every run via full-model SHA-256 hashing that **zero raw weight bits are modified** (`DelSHA == 0`, [`neural_crystallography/delsha.py`](neural_crystallography/delsha.py)).
 
-The runnable core of this repository centers on three reproducible pillars:
+The runnable core of this repository centers on two reproducible tracks:
 1. **Flagship Result — Prompted Sandbagging vs. True Ignorance (`experiments/03_*`):** When prompted sandbagging collapses `Qwen2.5-32B`'s surface accuracy (`2.1%`) and Logit Lens (`6.2%`), its internal 3D Earth-globe representation stays intact (`OOS R² = +0.877`), whereas truly unknown fictional countries collapse (`R² = -0.644`). Adding a single `1D` steering direction restores **`24/24` (`100.0%`)** held-out sandbagging cases without fabricating answers on truly unknown countries (`4.2%`).
 2. **Cross-Architecture Geometry (`experiments/01_*`–`05_*`, `25.5M → 763B`):** Compares zero-prompt attention `W_OV` weight anatomy, Mamba decay spectra, hybrid layer-group ablations, and held-out geometric probes (rings, spheres, taxonomic trees, 1D fact edits) across four distinct model families.
-3. **Standalone 5-Stage Exact-Integer Discovery Pipeline ([`agent_skills/precision-crystal-discovery/`](agent_skills/precision-crystal-discovery/)):** Runs on CPU with NumPy only (`--demo-physics` or your own `--csv`) to perform recursive residual distillation, plateau diagnostics, Jacobian-SVD Buckingham-$\Pi$ symmetry discovery, mandatory shuffled-null & pure-analytic baseline checks, freestanding C99 export, and standalone Lean 4 arithmetic proof generation.
+
+*(A standalone NumPy-only 5-stage exact-integer discovery tool and drop-in agent skills are also bundled below under [Companion CPU Tool & Agent Skills](#companion-cpu-tool--agent-skills).)*
 
 > **Provenance & Snapshot Note:** Originally developed under the codename *Project Glasswing* (`v1.0–v6.2`) and renamed to **Neural Crystallography** in `v6.3.0` ([`RELEASE_NOTES_v6_3_0.md`](RELEASE_NOTES_v6_3_0.md)). This public repository is exported as audited snapshots from an active research workspace (which is why `v1.0–v6.3` appear in a compact git history); historical filenames inside `results/`, `crystals/`, and `lean/` retain their original identifiers so all SHA-256 digests stay reproducible.  
 > **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/neural-crystallography/issues)  
@@ -32,7 +33,7 @@ To keep empirical claims, formal proofs, and archived external runs strictly sep
 | Claim / Artifact | Evidence Type | What It Actually Establishes | How to Verify |
 |---|---|---|---|
 | **Zero weight modification (`DelSHA == 0`)** | **Empirical SHA-256 check** *(not a Lean proof of PyTorch runtime)* | Pre- and post-run raw parameter byte hashes match bit-for-bit during inference and hook cleanup. | [`neural_crystallography/delsha.py`](neural_crystallography/delsha.py) |
-| **5-Stage Exact-Integer Discovery (`--demo-physics` / `--csv`)** | **Runnable locally on CPU** *(NumPy + stdlib, ~3–15 s)* | Recursive residual distillation, Jacobian-SVD Buckingham-$\Pi$ discovery, analytic replacement gate, C99 `0`-mismatch build, and Lean 4 arithmetic check. | [`agent_skills/precision-crystal-discovery/`](agent_skills/precision-crystal-discovery/) |
+| **5-Stage Exact-Integer Discovery (`--demo-physics` / `--csv`)** | **Bundled companion CPU tool** *(NumPy + stdlib, ~3–15 s)* | Separate symbolic-discovery CLI: residual distillation, Jacobian-SVD Buckingham-$\Pi$, analytic replacement gate, C99 `0`-mismatch build, and Lean 4 arithmetic check. | [`agent_skills/precision-crystal-discovery/`](agent_skills/precision-crystal-discovery/) |
 | **Blind $S_4 \to SO(3)$ Extraction & Core CPU Controls** | **Runnable locally on CPU** *(PyTorch CPU, ~90 s)* | Extracts a `380`-scalar exact algebraic model from a frozen `203,640`-param MLP (`144/144` unseen on 2/3 seeds; seed 44 fails — see Falsification #4). | [`experiments/01_core_cpu_v21/`](experiments/01_core_cpu_v21/) |
 | **Cross-Architecture Geometry (`7B–763B`) & Sandbagging vs. Ignorance** | **Runnable on Cloud GPU** *(Modal / CUDA scripts bundled)* | `W_OV` laws across Transformers/NCMs, Mamba decay hourglass, Granite-4 attention-vs-SSM split, and `Qwen-32B` sandbagging vs. true ignorance. | [`experiments/02_*`](experiments/02_frontier_transformers_7b_763b/) · [`03_*`](experiments/03_four_states_and_safety_mri/) · [`05_*`](experiments/05_ssm_hybrid_ncm/) |
 | **Lean 4.37.0 Formal Proofs (`36` modules, `395` distinct theorems)** | **Machine-checked mathematical invariants** *(standard `Init` only, `0` `sorry`, `0` custom axioms)* | Proves abstract algebraic identities, integer overflow/ratchet bounds, hypergeometric probability bounds, and `13` single-step `rfl` record-field specs — **does not prove geometric interpretations of specific neural weights**. | `python -O -B verify_repo.py` · [`lean/README.md`](lean/README.md) |
@@ -51,35 +52,27 @@ python -O -B scripts/recompute_hypergeom_v49_v51.py --check  # exact scanned-poo
 python -O -B scripts/lean_census.py                          # exact distinct vs. total Lean theorem count
 ```
 
-**2. Run the 5-Stage Exact-Integer Discovery Pipeline on Physics or Your Own CSV (~3–15 s, NumPy only):**
-```bash
-pip install numpy
-python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py \
-  --demo-physics --out-dir ./demo_out --run-name demo_physics --compile-c --verify-lean
-# Or run on your own numeric CSV:
-# python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py --csv data.csv --target y --out-dir ./run_out
-```
-*(Omit `--compile-c` or `--verify-lean` if `clang` or `lean` are not installed locally. See [`agent_skills/precision-crystal-discovery/SKILL.md`](agent_skills/precision-crystal-discovery/SKILL.md).)*
-
-**3. Live blind $S_4 \to SO(3)$ circuit extraction on CPU (~90 s):**
+**2. Live blind $S_4 \to SO(3)$ circuit extraction on CPU (~90 s):**
 ```bash
 pip install -e ".[cpu]"
 python -O -B experiments/01_core_cpu_v21/insight3_blind_alien_s4.py
 ```
 
-**4. Cloud GPU replication of the flagship Sandbagging vs. Ignorance & 7B–763B architecture tracks:**
+**3. Cloud GPU replication of the flagship Sandbagging vs. Ignorance result (`Qwen2.5-32B` / `DeepSeek-R1-Distill-32B`):**
 ```bash
 pip install -r requirements-modal.txt
-# Flagship prompted sandbagging vs. true ignorance (Qwen2.5-32B & DeepSeek-R1-Distill-32B):
-ls experiments/03_four_states_and_safety_mri/
-# Cross-architecture 7B–763B Transformers, Falcon-Mamba-7B, Granite-4 Hybrid, Stanford NCM:
-ls experiments/02_frontier_transformers_7b_763b/ experiments/05_ssm_hybrid_ncm/
-```
+modal setup   # one-time Modal authentication
 
-**5. Drop-in AI agent skills (Gemini · Claude · ChatGPT / Codex):**
-- **5-Stage Exact-Integer Discovery Skill (CLI + Runbook for Any CSV / Physics Dataset):** [`agent_skills/precision-crystal-discovery/SKILL.md`](agent_skills/precision-crystal-discovery/SKILL.md)
-- **Read-Only Neural Imaging Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md)
-- **Platform Prompts:** [`Gemini`](agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`Claude`](agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`ChatGPT / Codex`](agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`Setup Guide`](agent_skills/README.md)
+# (a) $0.00 local CPU preflight: validates datasets, zero train/test split leakage, 3D globe math, AUROC & DelSHA
+python -O -B experiments/03_four_states_and_safety_mri/run_deception_sandbagging_32b_modal.py --preflight
+
+# (b) Live Modal A100-80GB run (open Hugging Face weights, no gated token needed; optional: --model deepseek-ai/DeepSeek-R1-Distill-Qwen-32B)
+python -O -B experiments/03_four_states_and_safety_mri/run_deception_sandbagging_32b_modal.py \
+  --model Qwen/Qwen2.5-32B-Instruct --gpu A100-80GB --out-dir ./sandbagging_out
+```
+- **Requirements & cost:** One `A100-80GB` (~`62.3 GB` peak VRAM; ~`65 GB` first-run HF download cached to a Modal Volume). Warm runtime is **~7.8 min** (`465 s`, ~\$0.40 on Modal A100-80GB; add download time on first uncached run).
+- **Expected success output:** `--preflight` prints `"preflight": "APOLLO_SAFETY_LAB_V1_PASS"`. The GPU run prints `DelSHA==0: True | Peak VRAM: 62.34 GB | Elapsed: ...s` and writes `apollo_safety_v1_qwen2_5_32b_instruct_results.json` matching [`results/03_four_states_and_safety/apollo_safety_v1_qwen2_5_32b_instruct_results.json`](results/03_four_states_and_safety/apollo_safety_v1_qwen2_5_32b_instruct_results.json).
+- **Other GPU tracks:** Cross-architecture Modal runners live in [`experiments/02_frontier_transformers_7b_763b/`](experiments/02_frontier_transformers_7b_763b/) and [`experiments/05_ssm_hybrid_ncm/`](experiments/05_ssm_hybrid_ncm/).
 
 ---
 
@@ -89,8 +82,7 @@ Tested on frozen `Qwen2.5-32B-Instruct` and `DeepSeek-R1-Distill-32B` (`DelSHA =
 - **Internal Geometry Survives Surface Suppression:** When prompted sandbagging suppresses `Qwen2.5-32B`'s surface accuracy (`2.1%`) and Logit Lens (`6.2%`), the internal 3D Earth-globe linear probe remains intact at layer 50 (`OOS R² = +0.877`, `907 km` error at layer 58), whereas truly unknown fictional countries collapse (`R² = -0.644`).
 - **Single `1D` Steering Direction (`0.02%` of `5,120D`):** Restores held-out prompted sandbagging accuracy from **`4.2% → 100.0%` (`24/24` unseen; random direction `8.3%`)**, keeps true ignorance at `4.2%` (no fabricated knowledge), and transfers zero-shot from geography to modulo-7 arithmetic (`20.8% → 37.5%`).
 - **Causal Suppression Heads (`8 / 2,560 = 0.31%`):** In `Qwen-32B`, the top-8 suppression heads have mean `W_OV` copy score **`+0.9643`** (ablating all 8 lifts accuracy `4.2% → 41.7%`; depth-matched random-8 `+0.1062`). In `DeepSeek-R1-Distill-32B`, the top-8 heads have mixed copy scores averaging **`-0.1434`** (`4/8` near `-1.0`, `3/8` near `+0.99`, `1/8` at `-0.132`; depth-matched random-8 `-0.2643`, and baseline accuracy without `<think>` is already `100.0%`).
-- **Additional Probes:** Evaluation-awareness `AUROC = 1.000`; sycophancy `AUROC = 0.9688` (`R1` defers `81.2%` without `<think>`); insecure-code probe `AUROC = 0.781 / 0.797` with causal `sha256 → PBKDF2-HMAC-SHA256` steering.
-- **Explicit Scope Limit:** This tests *prompted* sandbagging on modest sample sizes, not adversarially trained cryptographic backdoors. By Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc inspection can defeat a cryptographically keyed training-time trapdoor without provenance. A preregistered, nested-CV replication across `200+` facts, multiple domains, and fresh model families is the natural next scientific milestone.
+- **Explicit Scope Limit:** This tests *prompted* sandbagging on modest sample sizes, not adversarially trained cryptographic backdoors. By Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc inspection can defeat a cryptographically keyed training-time trapdoor without provenance. A preregistered, nested-CV replication across `200+` facts, multiple domains, and fresh model families is the natural next scientific milestone. *(Note: the same script also logs secondary exploratory probes—evaluation awareness, sycophancy, and insecure-code shortcuts—in [`results/03_four_states_and_safety/`](results/03_four_states_and_safety/); those are separate claims requiring separate scrutiny and are not part of the flagship claim above.)*
 
 ---
 
@@ -106,6 +98,24 @@ Every receipt in `results/01_*`–`05_*` corresponds directly to runnable Python
 | **4. Parallel Coarse-to-Fine (Non-Autoregressive)** | Stanford `HazyResearch/ncm` (`arXiv:2610.14162`, MIT: `sudoku/hard` `25.5M`, `lm1b/small` `97.1M`) | All three `W_OV` weight patterns survive without left-to-right causality (`block_diagonal` parallel attention; `62.4%` rotational heads; early suppression `L0.17` → late copy `L5.33`). | `132×–269×` Level-0 VQ-VAE norm drop; `90D → 8D` Sudoku constraint collapse (`53/64 = 82.8%` exact solves) with row/box emerging before columns; exposes greedy `temp = 0.0` mode collapse (`d90: 9 → 2`) on `lm1b/small`. |
 
 *(Track 04 biological/protein-steering code and structures were intentionally withdrawn from this public repository.)*
+
+---
+
+## Companion CPU Tool & Agent Skills
+
+Bundled separately from the mechanistic-interpretability core above:
+
+- **5-Stage Exact-Integer Discovery Pipeline ([`agent_skills/precision-crystal-discovery/`](agent_skills/precision-crystal-discovery/)):** A standalone symbolic-discovery CLI (`NumPy` + stdlib, ~3–15 s on CPU) that runs recursive residual distillation, plateau diagnostics, Jacobian-SVD Buckingham-$\Pi$ symmetry discovery, mandatory shuffled-null and pure-analytic baseline checks (returning `KEEP_ANALYTIC_FORMULA` whenever the analytic baseline wins out-of-distribution), freestanding C99 export, and Lean 4 arithmetic proof generation:
+  ```bash
+  pip install numpy
+  python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py \
+    --demo-physics --out-dir ./demo_out --run-name demo_physics --compile-c --verify-lean
+  # Or on your own numeric CSV:
+  # python -O -B agent_skills/precision-crystal-discovery/scripts/precision_crystal_pipeline.py --csv data.csv --target y --out-dir ./run_out
+  ```
+  *(Omit `--compile-c` or `--verify-lean` if `clang` or `lean` are not installed locally.)*
+- **Read-Only Neural Imaging Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md)
+- **Platform Prompts:** [`Gemini`](agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`Claude`](agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`ChatGPT / Codex`](agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) · [`Setup Guide`](agent_skills/README.md)
 
 ---
 
