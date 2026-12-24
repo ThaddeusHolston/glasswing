@@ -1,4 +1,6 @@
-# Neural Crystallography v6.3.0 — Non-Destructive (`DelSHA == 0`) Neural Imaging, Dual-Model (`7B + 8B`) Active Immune Control, RLHF `KL_Ign` & Sanov Min-KL Guard
+# Neural Crystallography
+
+**Non-destructive imaging and exact-integer extraction of hidden geometry inside frozen neural networks, backed by Lean 4 proofs.**
 
 [![License: Apache-2.0](https://img.shields.io/badge/Code_License-Apache--2.0-006B67.svg)](LICENSE)
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
@@ -305,7 +307,7 @@ Every falsified hypothesis, audit erratum, and physical limit is documented open
 ```bibtex
 @software{holston2026neuralcrystallography,
   author       = {Holston, Thaddeus},
-  title        = {{Neural Crystallography v6.3.0: Non-Destructive (DelSHA == 0) Mechanistic Interpretability, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard}},
+  title        = {{Neural Crystallography: Non-Destructive Imaging and Exact-Integer Extraction of Hidden Geometry Inside Frozen Neural Networks}},
   year         = 2026,
   publisher    = {Jellyball LLC d/b/a Jubilee Cert},
   version      = {6.3.0},

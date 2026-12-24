@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Neural Crystallography, the Lean 4 formal modules, or the archived experimental receipts in your research, please cite this artifact."
 type: software
-title: "Neural Crystallography v6.3.0: Non-Destructive (DelSHA == 0) Mechanistic Interpretability, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard"
+title: "Neural Crystallography: Non-Destructive Imaging and Exact-Integer Extraction of Hidden Geometry Inside Frozen Neural Networks"
 version: "6.3.0"
 date-released: "2026-12-24"
 license: Apache-2.0
