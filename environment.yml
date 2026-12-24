@@ -1,4 +1,4 @@
-name: glasswing
+name: neural-crystallography
 channels:
   - conda-forge
   - defaults

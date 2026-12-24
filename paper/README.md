@@ -1,4 +1,4 @@
-# Project Glasswing Manuscripts (`v6.2.0`)
+# Neural Crystallography Manuscripts (`v6.3.0`)
 
 This directory houses the public `v4.0` breakthroughs whitepaper synthesis (updated in `v6.2.0` to remove external non-repo citations and align every metric with verified receipts) and the `v2.1` baseline audit logs:
 

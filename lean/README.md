@@ -1,6 +1,6 @@
 # Formal Lean 4 Verification Kernel (`36` Standalone Modules · `469` Total Declarations · `395` Distinct Statements)
 
-All formal theorems for Project Glasswing are written in **Pure-Init `Lean 4.37.0`** (zero external Mathlib dependencies, zero `sorry`, zero custom `axiom`, zero `native_decide`, zero `unsafe`) and compiled live individually with `-DwarningAsError=true` inside [`../verify_repo.py`](../verify_repo.py).
+All formal theorems for Neural Crystallography are written in **Pure-Init `Lean 4.37.0`** (zero external Mathlib dependencies, zero `sorry`, zero custom `axiom`, zero `native_decide`, zero `unsafe`) and compiled live individually with `-DwarningAsError=true` inside [`../verify_repo.py`](../verify_repo.py).
 
 ## Exact Theorem Census & Proof-Scope Transparency (`v6.2.0`)
 
@@ -14,7 +14,7 @@ Reproducible locally via `python -O -B scripts/lean_census.py`:
 | Cross-file inlined duplicates | **`74`** | `40` shared `v2.1` prefix theorems between `GlasswingCoreV21.lean` & `GlasswingCoreV3.lean`, `29` matching/summation helpers inlined across `Oddglass*` & `CryoAnvil`, `3` copies of `jeffreys_clash_zero_agree_and_pos_override` across `v47–v50`, and `2` conservation/bound helpers — kept inlined so every module compiles standalone without cross-file imports. |
 | Single-step `rfl` declarations | **`13`** | Includes the `v41–v50` `*_delsha_zero_contract` record-projection immutability specifications (see below). |
 
-> **Important Scope Clarification on `DelSHA == 0`:** Record-field `rfl` lemmas (e.g., `v49_autogenesis_delsha_zero_contract`) and parameter-equality consistency specs (`v51`/`v52`/`v53`) formalize **abstract state-transition record immutability**, *not* a formal proof of Python/PyTorch GPU execution. Runtime `DelSHA == 0` weight immutability is verified **empirically** by SHA-256 hashing all raw model parameter tensor bytes before and after each experimental run (`glasswing/delsha.py`).
+> **Important Scope Clarification on `DelSHA == 0`:** Record-field `rfl` lemmas (e.g., `v49_autogenesis_delsha_zero_contract`) and parameter-equality consistency specs (`v51`/`v52`/`v53`) formalize **abstract state-transition record immutability**, *not* a formal proof of Python/PyTorch GPU execution. Runtime `DelSHA == 0` weight immutability is verified **empirically** by SHA-256 hashing all raw model parameter tensor bytes before and after each experimental run (`neural_crystallography/delsha.py`).
 
 ## Verified Modules
 

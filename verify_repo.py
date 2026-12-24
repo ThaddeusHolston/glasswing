@@ -1,4 +1,4 @@
-"""Project Glasswing v6.2.0 — Zero-Dependency Offline Repository Verification Gate.
+"""Neural Crystallography v6.3.0 — Zero-Dependency Offline Repository Verification Gate.
 
 Verifies five independent gates without requiring PyTorch, GPU hardware, or network access:
   1. Python AST syntax check on every .py file in the repository.
@@ -308,7 +308,7 @@ def gate_manifest() -> int:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Verify Project Glasswing standalone repository integrity.")
+    parser = argparse.ArgumentParser(description="Verify Neural Crystallography standalone repository integrity.")
     parser.add_argument("--write-manifest", action="store_true", help="Regenerate MANIFEST.sha256 before exiting.")
     parser.add_argument("--skip-lean", action="store_true", help="Skip live Lean binary execution (static audit still runs).")
     args = parser.parse_args()
@@ -322,7 +322,7 @@ def main() -> int:
     gate_json_receipts()
     gate_lean(skip_lean=args.skip_lean)
     gate_manifest()
-    print("\nALL 5 GLASSWING REPOSITORY VERIFICATION GATES PASSED (EXIT 0).")
+    print("\nALL 5 NEURAL CRYSTALLOGRAPHY REPOSITORY VERIFICATION GATES PASSED (EXIT 0).")
     return 0
 
 

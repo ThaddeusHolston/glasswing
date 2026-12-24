@@ -1,5 +1,5 @@
 {
-  "title": "Project Glasswing v6.2.0: Neural Crystallography, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard",
+  "title": "Neural Crystallography v6.3.0: Non-Destructive (DelSHA == 0) Mechanistic Interpretability, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard",
   "upload_type": "software",
   "description": "Non-destructive (runtime DelSHA == 0) mechanistic interpretability & active immune framework: 36 standalone Pure-Init Lean 4.37.0 modules (395 distinct theorem statements / 469 total declarations, 13 rfl record specs), runnable non-bio Neural Crystallography tracks (01-05, 25M-763B) + archived external-run lab receipts (06-14: Quantum Silicon, Project Helios & ALCHEMIST-1000, FREGE/PRISM, Crystal-Diffusion II, Self-Ossifying AI, Fiber-Prism I-III, Project Chrysalis I-II, and Dual-Model 7B+8B Active Immune Control v41-v53 with v6.2.0 exact scanned-pool hypergeometric errata: v49 p=1.67e-11, v51 K=24 p=6.35e-23 / Hydra p=2.86e-31), 35 exact-integer .gcry parameter containers with unkeyed SHA-256 integrity checksums, 62 JSON receipts/errata, deterministic audit scripts, and drop-in Gemini/Claude/GPT agent skills.",
   "creators": [
@@ -12,7 +12,6 @@
   "access_right": "open",
   "keywords": [
     "Neural Crystallography",
-    "Project Glasswing",
     "Mechanistic Interpretability",
     "Lean 4 Formal Verification",
     "AI Safety MRI",

@@ -1,4 +1,4 @@
-# Project Glasswing Experimental Receipts & Reproducibility Inventory (`v6.2.0`)
+# Neural Crystallography Experimental Receipts & Reproducibility Inventory (`v6.3.0`)
 
 This directory contains `62` JSON files: `61` archived experimental receipts across 13 research tracks plus `1` exact-arithmetic v6.2.0 hypergeometric errata receipt ([`14_frontier_15b_rlhf_dipole_guard/v49_v51_hypergeom_errata_v6_2.json`](14_frontier_15b_rlhf_dipole_guard/v49_v51_hypergeom_errata_v6_2.json)).
 

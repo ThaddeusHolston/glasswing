@@ -1,4 +1,4 @@
-"""Deterministic Lean 4 theorem census for Project Glasswing (v6.2.0).
+"""Deterministic Lean 4 theorem census for Neural Crystallography (v6.3.0).
 
 Counts:
   - Total standalone `.lean` modules under `lean/`

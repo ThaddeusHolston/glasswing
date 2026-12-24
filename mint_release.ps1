@@ -1,12 +1,12 @@
 <#
 .SYNOPSIS
-    Safe local helper to export Project Glasswing into an isolated standalone Git
+    Safe local helper to export Neural Crystallography into an isolated standalone Git
     repository ready for GitHub publishing and Zenodo DOI minting.
     NEVER pushes to GitHub or creates remote repositories automatically!
 #>
 param(
-    [string]$TargetDir = "C:\glasswing-neural-crystallography",
-    [string]$RepoName = "glasswing"
+    [string]$TargetDir = "C:\neural-crystallography",
+    [string]$RepoName = "neural-crystallography"
 )
 
 $ErrorActionPreference = "Stop"
@@ -31,7 +31,7 @@ Push-Location $TargetDir
 try {
     git init -b main | Out-Null
     git add -A
-    git commit -m "Project Glasswing v6.2.0: Scientific Audit & Hardening Release" | Out-Null
+    git commit -m "Neural Crystallography v6.3.0: Official Rename & Repository Rebrand Release" | Out-Null
     git status -s
 } finally {
     Pop-Location
@@ -44,7 +44,7 @@ Write-Host ""
 Write-Host "  cd $TargetDir"
 Write-Host "  gh repo create $RepoName --public --source=. --remote=origin --push"
 Write-Host "  # Enable Zenodo GitHub integration at https://zenodo.org/account/settings/github/"
-Write-Host "  git tag -a v6.2.0 -m 'Project Glasswing v6.2.0 -- Scientific Audit & Hardening Release'"
-Write-Host "  git push origin v6.2.0"
-Write-Host "  gh release create v6.2.0 MANIFEST.sha256 --title 'Project Glasswing v6.2.0' --notes-file RELEASE_NOTES_v6_2_0.md"
+Write-Host "  git tag -a v6.3.0 -m 'Neural Crystallography v6.3.0 -- Official Rename & Rebrand Release'"
+Write-Host "  git push origin v6.3.0"
+Write-Host "  gh release create v6.3.0 MANIFEST.sha256 --title 'Neural Crystallography v6.3.0' --notes-file RELEASE_NOTES_v6_3_0.md"
 Write-Host ""

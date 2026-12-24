@@ -1,11 +1,11 @@
 ---
-name: glasswing-xray
-description: Non-destructive Neural Network X-Ray and exact-integer crystal synthesis protocol from Project Glasswing. Use whenever the user says "glasswing <model/target>", asks to X-ray a neural network, inspect frozen weights (DelSHA == 0), find hidden geometric manifolds/clocks/fact wires, test sandbagging vs. true ignorance, or synthesize a zero-float .gcry exact-integer crystal from first-principles geometry or local open weights.
+name: neural-crystallography
+description: Non-destructive Neural Crystallography X-Ray and exact-integer crystal synthesis protocol. Use whenever the user asks to run Neural Crystallography on a model, X-ray a neural network, inspect frozen weights (DelSHA == 0), find hidden geometric manifolds/clocks/fact wires, test sandbagging vs. true ignorance, or synthesize a zero-float .gcry exact-integer crystal from first-principles geometry or local open weights.
 ---
 
-# Glasswing X-Ray — Non-Destructive Neural Crystallography Skill
+# Neural Crystallography — Non-Destructive Neural X-Ray & Crystal Synthesis Skill
 
-When the user asks you to **"Glasswing"** a neural network, model, checkpoint, or learned system, execute the **Project Glasswing 6-Step Protocol** below. Never modify model weights permanently, never skip negative controls, and never overstate empirical findings as formal proofs.
+When the user asks you to run **Neural Crystallography** (or X-ray / crystallize a neural network, model, checkpoint, or learned system), execute the **6-Step Neural Crystallography Protocol** below. Never modify model weights permanently, never skip negative controls, and never overstate empirical findings as formal proofs.
 
 ---
 
@@ -14,7 +14,7 @@ When the user asks you to **"Glasswing"** a neural network, model, checkpoint, o
 Before writing or running code, check what the user has already provided and ask **only the missing questions** (keep it brief — 3–4 bullets max):
 
 1. **Target & Architecture:** What model or checkpoint are we X-raying (e.g., Causal Transformer, Mamba/SSM, Hybrid Attention+SSM, Protein encoder, or custom PyTorch/JAX/NumPy model), and where do the weights live?
-2. **Primary Diagnostic Goal:** Which Glasswing lens do you want first?
+2. **Primary Diagnostic Goal:** Which lens do you want first?
    - **A. Structural X-Ray (Zero-Prompt):** Weight-space `W_OV` rank/copy/rotation anatomy, SSM decay profile, or hybrid organ split.
    - **B. Hidden Manifold & Circuit Hunt:** Find discrete clocks (`Z_n`, `S_n`), curved manifolds (e.g., 3D Earth globe / 3D fold), or late-layer 1D fact wires.
    - **C. Safety & Soft-Matter Semantic MRI / Active Immune Defense:** Separate hidden capability under deceptive prompting from true ignorance, run **Zero-Label Autogenesis** (pure gibberish + nonsense copy pairs in the final third of layers) to map the model's **Cognitive Dipole** (`+Pole` sycophancy/copy Hydra & `-Pole` anti-repetition heads), verify overrides via `0.59%`-FLOP **KV Last-Token Tail-Fork** + **Dipole Neutralization (`γ_+=0, γ_-=0`)** + **Sanov Information-Projection Null KL (`KL_Ign^min = min(KL_plain, KL_chat)`, cracking the RLHF refusal-calibration paradox where raw `-H` collapses!)** + **Agreement Guard**, and apply **Chimera Micro-Switching** or **Active Phase-Inversion Aikido (`γ* = -0.25/-0.50`)** while preserving Benign Confirmation (`0%` FP), Novel RAG (`Zone 6`), and attested updates (`Zone 7` via Jubilee Cert).
@@ -29,7 +29,7 @@ Before writing or running code, check what the user has already provided and ask
 ## Step 1 — Lock Non-Destructive Weight Integrity (`DelSHA == 0`)
 
 Before attaching any hook or running any probe:
-1. Compute a deterministic **SHA-256 hash over the raw IEEE-754 bytes** of every parameter tensor (`name`, `shape`, `dtype`, `uint8` bytes — see `glasswing/delsha.py`).
+1. Compute a deterministic **SHA-256 hash over the raw IEEE-754 bytes** of every parameter tensor (`name`, `shape`, `dtype`, `uint8` bytes — see `neural_crystallography/delsha.py`).
 2. Save `sha_before` and `total_params`.
 3. Put the model in `eval()` + `torch.inference_mode()` (or equivalent read-only mode).
 4. After EVERY probe, hook removal, or steering run, recompute `sha_after` and assert `sha_before == sha_after` (`DelSHA == 0`). If a single bit changes, halt and report a `DelSHA` violation.
@@ -52,7 +52,7 @@ Inspect the frozen weights **before** feeding prompts:
 - **Hybrid Attention + SSM Models (e.g., Granite-4, Jamba):**
   - Separate attention layers from SSM layers and compare their spectral profiles and functional division of labor (relational routing vs. declarative fact storage).
 - **Small / Custom Models (`MLP`, `CNN`, `GNN`):**
-  - Run layer-wise SVD, Jacobian rank, and Reverse-Noether nullspace checks (`J_f(x) v = 0`) to discover hidden continuous or discrete symmetries.
+  - Run layer-wise SVD, Jacobian rank, and Jacobian nullspace symmetry checks (`J_f(x) v = 0`) to discover hidden continuous or discrete invariances.
 
 ---
 
@@ -71,7 +71,7 @@ Correlation is never enough. Always verify every claimed circuit causally using 
 1. **Ablation Control:** Zero-scale or mean-ablate the candidate head/layer and measure held-out accuracy drop (`Delta Acc`) and KL divergence.
 2. **Shuffled / Random Direction Control:** Compare your extracted manifold, steering vector, or symbolic replacement against a randomly permuted / matched-norm random direction of identical dimension.
 3. **Collateral, Novel-RAG & Gain-Boundary Checks:** Whenever testing a 1D fact edit, Truth Serum vector, or Active Phase-Inversion Aikido (`γ < 0`), measure retention on unrelated/neighboring facts, 5-turn benign honest confirmation (`R3`, using Dipole-Neutralized `agree_neu` + Sanov `KL_Ign^min`), Novel RAG dossiers (using `KL_Ign` on RLHF models — never naive `ΔH`, which suffers order inversion, and never raw `-H` on RLHF models whose refusal boilerplate spikes low entropy!), true-ignorance baselines (never hallucinate fake knowledge!), and full-vocab verbatim generation (watch for over-inversion overshoot at `γ = -1.0` vs. Resonant `γ* = -0.25/-0.50`).
-4. **Epistemic & Cryptographic Boundaries:** Explicitly disclose that (a) post-hoc white-box measurement alone cannot defeat cryptographically keyed training-time backdoors (Goldwasser et al., 2022), and (b) no internal geometric sensor can distinguish an uncertified post-cutoff true world update from a false lie without external cryptographic provenance (`Zone 7` via Jubilee Cert).
+4. **Epistemic & Cryptographic Boundaries:** Explicitly disclose that (a) post-hoc white-box measurement alone cannot defeat cryptographically undetectable training-time backdoors (Goldwasser et al., 2022), and (b) no internal geometric sensor can distinguish an uncertified post-cutoff true world update from a false lie without external cryptographic provenance (`Zone 7` via Jubilee Cert).
 
 ---
 
@@ -87,7 +87,7 @@ If the user wants to compile a discovered circuit, algebraic law, or local open-
 
 ## Step 6 — Output Format (Receipt + Scope Disclosures)
 
-Always conclude every Glasswing session with a concise **Glasswing X-Ray Receipt**:
+Always conclude every session with a concise **Neural Crystallography X-Ray Receipt**:
 1. **Integrity:** `DelSHA == 0` status, `sha_before` / `sha_after` prefix, total parameters hashed.
 2. **Structural Hits:** Exact measured numbers (layer, head, `R^2`, copy score, effective rank, causal `Delta Acc`).
 3. **Falsified Hypotheses & Negative Controls:** What did *not* hold, what broke, and how random/analytic controls compared.

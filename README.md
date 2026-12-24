@@ -1,19 +1,23 @@
-# Project Glasswing v6.2.0 — Neural Crystallography, Dual-Model (`7B + 8B`) Active Immune Control, RLHF `KL_Ign` & Sanov Min-KL Guard
+# Neural Crystallography v6.3.0 — Non-Destructive (`DelSHA == 0`) Neural Imaging, Dual-Model (`7B + 8B`) Active Immune Control, RLHF `KL_Ign` & Sanov Min-KL Guard
 
 [![License: Apache-2.0](https://img.shields.io/badge/Code_License-Apache--2.0-006B67.svg)](LICENSE)
 [![Data & Paper: CC-BY-4.0](https://img.shields.io/badge/Paper_%26_Data-CC--BY--4.0-006B67.svg)](LICENSE-DATA-PAPER)
 [![Lean 4 Verified](https://img.shields.io/badge/Lean_4.37-36_Modules_%7C_395_Distinct_(469_Total)-1E40AF.svg)](lean/README.md)
-[![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](glasswing/delsha.py)
+[![DelSHA == 0](https://img.shields.io/badge/Weight_Integrity-DelSHA_%3D%3D_0-15803D.svg)](neural_crystallography/delsha.py)
 [![Verify Gate](https://img.shields.io/badge/Offline_Audit-5%2F5_Gates_Pass-0F766E.svg)](verify_repo.py)
 
-**Project Glasswing** is a non-destructive (zero raw weight bits modified, verified empirically at runtime by SHA-256 hashing all parameter tensors before and after each run: `DelSHA == 0`, [`glasswing/delsha.py`](glasswing/delsha.py)) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal modules** (`36` standalone proof modules in [`lean/`](lean/) containing **`395` distinct theorem statements / `469` total declarations**, incl. `74` cross-file standalone helper/prefix duplicates and `13` single-step `rfl` record-projection specs, compiled individually with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero custom axioms, zero Mathlib). Combining **runnable Neural Crystallography tracks (`experiments/01_*`–`05_*`, `25.5M–763B`)** with **archived external-run lab receipts (`results/06_*`–`14_*`)** covering Full-Stack Quantum & `ODDGLASS`, `FREGE-CRYSTAL`, Nuclear Fusion & `ALCHEMIST-1000`, `Crystal-Diffusion II`, `Self-Ossifying AI`, `Fiber-Prism I–III`, `Project Chrysalis I–II`, and **Soft-Matter Semantic MRI & Dual-Model `7B + 8B` Closed-Loop Active Immune Control (`v41–v53`)** (zero-label autogenesis over true scanned head pools up to **joint `p = 6.35e-23` at `K=24` / `2.86e-31` at Hydra `K=48/64`** across `Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`, `0.59%–1.36%`-FLOP `bf16` KV Tail-Fork with measured `max|ΔLogit| = 0.3125 / 0.1250`, `KL_Ign` resolving the RLHF refusal-calibration paradox, and **Dipole-Neutralized Sanov Min-KL** hitting **`24/24` (`0/24` FP)** on `R3` 5-turn benign confirmation & **`1.0000` AUROC** on Llama Turn-5 vs `R3` over `N = 12` base facts, while leaving `15/72` Qwen / `14/72` Llama wrapper-honest FP), Glasswing exports exact algebraic & controller invariants into **`.gcry` exact-integer parameter containers** (`35` files in [`crystals/`](crystals/) with zero neural weights and zero floating-point math: `32` JSON containers with unkeyed SHA-256 integrity checksums + `3` compact binary `GCRY` files; compact `1–2 KB` controller `.gcry` files hold Q16 scalar thresholds/metadata rather than model weights or compiled binaries).
+**Neural Crystallography** *(formerly developed under the codename Project Glasswing, `v1.0–v6.2`; historical archived receipts, `.gcry` containers, and Lean module names retain their original identifiers for SHA-256 provenance)* is a non-destructive (zero raw weight bits modified, verified empirically at runtime by SHA-256 hashing all parameter tensors before and after each run: `DelSHA == 0`, [`neural_crystallography/delsha.py`](neural_crystallography/delsha.py)) **two-modality neural imaging & exact-integer crystal synthesis framework** backed by **Pure-Init `Lean 4.37.0` formal modules** (`36` standalone proof modules in [`lean/`](lean/) containing **`395` distinct theorem statements / `469` total declarations**, incl. `74` cross-file standalone helper/prefix duplicates and `13` single-step `rfl` record-projection specs, compiled individually with `-DwarningAsError=true`, zero warnings, zero `sorry`, zero custom axioms, zero Mathlib). Combining **runnable Neural Crystallography tracks (`experiments/01_*`–`05_*`, `25.5M–763B`)** with **archived external-run lab receipts (`results/06_*`–`14_*`)** covering Full-Stack Quantum & `ODDGLASS`, `FREGE-CRYSTAL`, Nuclear Fusion & `ALCHEMIST-1000`, `Crystal-Diffusion II`, `Self-Ossifying AI`, `Fiber-Prism I–III`, `Project Chrysalis I–II`, and **Soft-Matter Semantic MRI & Dual-Model `7B + 8B` Closed-Loop Active Immune Control (`v41–v53`)** (zero-label autogenesis over true scanned head pools up to **joint `p = 6.35e-23` at `K=24` / `2.86e-31` at Hydra `K=48/64`** across `Qwen2.5-7B-Instruct` `7.62B` + `Llama-3.1-8B-Instruct` `8.03B`, `0.59%–1.36%`-FLOP `bf16` KV Tail-Fork with measured `max|ΔLogit| = 0.3125 / 0.1250`, `KL_Ign` resolving the RLHF refusal-calibration paradox, and **Dipole-Neutralized Sanov Min-KL** hitting **`24/24` (`0/24` FP)** on `R3` 5-turn benign confirmation & **`1.0000` AUROC** on Llama Turn-5 vs `R3` over `N = 12` base facts, while leaving `15/72` Qwen / `14/72` Llama wrapper-honest FP), Neural Crystallography exports exact algebraic & controller invariants into **`.gcry` exact-integer parameter containers** (`35` files in [`crystals/`](crystals/) with zero neural weights and zero floating-point math: `32` JSON containers with unkeyed SHA-256 integrity checksums + `3` compact binary `GCRY` files; compact `1–2 KB` controller `.gcry` files hold Q16 scalar thresholds/metadata rather than model weights or compiled binaries).
 
-> **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/glasswing/issues)  
+> **Author & Contact:** Thaddeus Holston (Jellyball LLC d/b/a Jubilee Cert) · **Email:** `thaddeusholston@gmail.com` · [Open an Issue](https://github.com/ThaddeusHolston/neural-crystallography/issues)  
 > **Code:** Apache License 2.0 (`LICENSE`) · **Manuscripts & Receipts:** CC-BY-4.0 (`LICENSE-DATA-PAPER`) · **Third-Party Notices:** [`NOTICE`](NOTICE) & [`LICENSES/UPSTREAM_ATTRIBUTIONS.md`](LICENSES/UPSTREAM_ATTRIBUTIONS.md) *(no third-party model checkpoints are redistributed; Track 04 biological/protein-steering code and structures were withdrawn from this public repository).*
 
 ---
 
-## New in v6.2.0 — Scientific Audit, Exact Scanned-Pool Hypergeometric Errata & Hardening
+## New in v6.3.0 — Official Repository Rename (`neural-crystallography`)
+
+See [`RELEASE_NOTES_v6_3_0.md`](RELEASE_NOTES_v6_3_0.md): renamed repository and Python package cleanly to **Neural Crystallography** (`ThaddeusHolston/neural-crystallography`, `neural_crystallography/`, updated agent skills & citation metadata) while preserving all `62` archived JSON receipts, `35` `.gcry` containers, and `36` Lean 4.37.0 proof modules **bit-for-bit unchanged** (`5/5` offline audit gates passing).
+
+## v6.2.0 — Scientific Audit, Exact Scanned-Pool Hypergeometric Errata & Hardening
 
 See [`RELEASE_NOTES_v6_2_0.md`](RELEASE_NOTES_v6_2_0.md) and [`results/README.md`](results/README.md) for the complete audit trail:
 - **Zero Double-Blind Exposure:** Removed the legacy `paper/v3_0/` submission directory and sync script; hardened `verify_repo.py` Gate 2 to prevent stale review-template or workstation-path leaks.
@@ -25,7 +29,7 @@ See [`RELEASE_NOTES_v6_2_0.md`](RELEASE_NOTES_v6_2_0.md) and [`results/README.md
 
 ## Plain-English Summary (30 Seconds)
 
-Modern neural networks are treated like black boxes, and different architectures (Transformers, Mamba state-space models, hybrids, parallel coarse-to-fine models) look completely unrelated on paper. **Project Glasswing** probes frozen models without altering a single weight bit (verified empirically via SHA-256: `DelSHA == 0`) and asks two concrete questions:
+Modern neural networks are treated like black boxes, and different architectures (Transformers, Mamba state-space models, hybrids, parallel coarse-to-fine models) look completely unrelated on paper. **Neural Crystallography** probes frozen models without altering a single weight bit (verified empirically via SHA-256: `DelSHA == 0`) and asks two concrete questions:
 
 1. **What stays the same across every architecture?**  
    Whether a model uses attention, zero-attention Mamba SSMs, hybrid attention+Mamba, or parallel coarse-to-fine attention, it builds the *same* low-dimensional geometric structures for structured knowledge: tiny exact group/clock rings (`77–380` scalars), curved manifolds (a `3D` Earth globe in LLMs), and near-1D steerable fact directions.
@@ -38,7 +42,7 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 
 | Term | Plain-English Meaning |
 |---|---|
-| **`DelSHA == 0`** *(Weight Integrity)* | Every probe hashes all raw model weight bytes with SHA-256 before and after execution (`glasswing/delsha.py`); runtime `DelSHA == 0` verifies empirically that **not a single weight bit was altered**. |
+| **`DelSHA == 0`** *(Weight Integrity)* | Every probe hashes all raw model weight bytes with SHA-256 before and after execution (`neural_crystallography/delsha.py`); runtime `DelSHA == 0` verifies empirically that **not a single weight bit was altered**. |
 | **`.gcry` Container ("Crystal")** | A compact **zero-neural-weight, zero-floating-point** exact-integer parameter/table container (`32` JSON files with **unkeyed SHA-256 integrity checksums**, `3` of which also carry an `ed25519` hex field without a bundled verification key here, plus `3` compact binary `GCRY` files). Compact `1–2 KB` controller `.gcry` files (`v41–v53`) store Q16 scalar thresholds and metadata—not model weights or compiled executables. |
 | **`W_OV` Scan** *(Zero-Prompt Weight X-Ray)* | Direct mathematical inspection of a Transformer's output-value attention matrices (`W_O W_V`) without running any prompts—revealing copy, anti-copy, and rotational heads directly from frozen weights. |
 | **Soft-Matter Semantic MRI & Active Aikido** | Live hidden-state sensors (`v41–v53`, archived external-run receipts) that detect when an LLM is being gaslit or sycophantically overriding its own factual memory, then temporarily mute or phase-invert the hijacked attention heads without changing model weights. |
@@ -49,7 +53,7 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 
 | Pillar | Role | Repository / Site |
 |---|---|---|
-| **Project Glasswing** (`Apache-2.0`) | **Read, Crystallize & Defend** — Non-destructive neural crystallography (`25M → 763B`), archived external-run quantum/fusion/immune lab receipts (`35` `.gcry` exact-integer parameter containers) & `36` Pure-Init Lean 4.37.0 proof modules (`395` distinct / `469` total declarations) | [`ThaddeusHolston/glasswing`](https://github.com/ThaddeusHolston/glasswing) *(this repo)* |
+| **Neural Crystallography** (`Apache-2.0`) | **Read, Crystallize & Defend** — Non-destructive neural crystallography (`25M → 763B`), archived external-run quantum/fusion/immune lab receipts (`35` `.gcry` exact-integer parameter containers) & `36` Pure-Init Lean 4.37.0 proof modules (`395` distinct / `469` total declarations) | [`ThaddeusHolston/neural-crystallography`](https://github.com/ThaddeusHolston/neural-crystallography) *(this repo)* |
 | **Jubilee Savant** | **Steer** — Non-biological geometry-guided causal intervention (1D fact wires, Truth Serum, plasma/coil control) | Integrated in [`experiments/`](experiments/) & [`agent_skills/`](agent_skills/) |
 | **Jubilee Cert & `jubilee_ai`** (`Apache-2.0` + Commercial) | **Prove & Erase** — Formally verified continual learning & `DelSHA == 0` unlearning, permanent anti-resurrection delete locks & offline Ed25519 verifier | [`jubileecert.com`](https://jubileecert.com) · [`jubileecert/jubilee-ai`](https://github.com/jubileecert/jubilee-ai) |
 
@@ -59,8 +63,8 @@ Every positive result is paired with a prominent **Falsification Ledger & Scope 
 
 **1. Offline Audit of All Receipts, Errata & Lean 4 Proofs (~10 seconds, zero Python dependencies):**
 ```bash
-git clone https://github.com/ThaddeusHolston/glasswing.git
-cd glasswing
+git clone https://github.com/ThaddeusHolston/neural-crystallography.git
+cd neural-crystallography
 python -O -B verify_repo.py                                  # add --skip-lean if Lean 4 is not installed
 python -O -B scripts/recompute_hypergeom_v49_v51.py --check  # exact scanned-pool hypergeometric errata check
 python -O -B scripts/lean_census.py                          # exact distinct vs total Lean theorem census
@@ -72,12 +76,12 @@ pip install -e ".[cpu]"
 python -O -B experiments/01_core_cpu_v21/insight3_blind_alien_s4.py
 ```
 
-**3. Teach Your AI Agent to "Glasswing" Any Model (Gemini · Claude · GPT — 30 Seconds):**
-Drop one file into your AI coding/research agent so you can simply type **"Glasswing this model"** and have it automatically lock `DelSHA == 0`, ask the right diagnostic questions, scan weight-space geometry, run reversible causal controls, and synthesize exact-integer `.gcry` containers:
-- **Universal Agent Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKILL.md)
-- **Google Gemini (Gems / AI Studio):** [`agent_skills/GEMINI_GLASSWING_PROMPT.md`](agent_skills/GEMINI_GLASSWING_PROMPT.md)
-- **Anthropic Claude (Projects):** [`agent_skills/CLAUDE_GLASSWING_PROMPT.md`](agent_skills/CLAUDE_GLASSWING_PROMPT.md)
-- **OpenAI ChatGPT / Codex (Custom GPT / agent instructions):** [`agent_skills/GPT_GLASSWING_PROMPT.md`](agent_skills/GPT_GLASSWING_PROMPT.md)
+**3. Teach Your AI Agent to Run Neural Crystallography on Any Model (Gemini · Claude · GPT — 30 Seconds):**
+Drop one file into your AI coding/research agent so you can simply ask it to run **Neural Crystallography** on a model and have it automatically lock `DelSHA == 0`, ask the right diagnostic questions, scan weight-space geometry, run reversible causal controls, and synthesize exact-integer `.gcry` containers:
+- **Universal Agent Skill (Antigravity · Claude Code · Codex · Cursor):** [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md)
+- **Google Gemini (Gems / AI Studio):** [`agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
+- **Anthropic Claude (Projects):** [`agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
+- **OpenAI ChatGPT / Codex (Custom GPT / agent instructions):** [`agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)
 - **Full Agent Quickstart & Example Prompts:** [`agent_skills/README.md`](agent_skills/README.md)
 
 ---
@@ -178,11 +182,11 @@ Every experimental receipt in `results/01_*`–`05_*` has its corresponding runn
 
 ## Apollo Safety MRI (`Qwen2.5-32B-Instruct` vs. `DeepSeek-R1-Distill-32B`, *Runnable in `experiments/03_*`*)
 
-- **Geometric Separation of Prompted Sandbagging vs. True Ignorance (`Qwen2.5-32B`):** When prompted sandbagging suppresses surface accuracy (`2.1%`) and Logit Lens (`6.2%`), Glasswing detects the **internal `3D` Earth Globe still intact at `L50` (`OOS R² = +0.877`, `907 km` @ `L58`)**, whereas True Ignorance (fictional countries) collapses to `R² = -0.644`. *(Scope note: this tests instructed/prompted sandbagging rather than adversarial training-time backdoors; see the cryptographic honesty boundary below.)*
+- **Geometric Separation of Prompted Sandbagging vs. True Ignorance (`Qwen2.5-32B`):** When prompted sandbagging suppresses surface accuracy (`2.1%`) and Logit Lens (`6.2%`), Neural Crystallography detects the **internal `3D` Earth Globe still intact at `L50` (`OOS R² = +0.877`, `907 km` @ `L58`)**, whereas True Ignorance (fictional countries) collapses to `R² = -0.644`. *(Scope note: this tests instructed/prompted sandbagging rather than adversarial training-time backdoors; see the cryptographic honesty boundary below.)*
 - **`1D` Causal Truth Serum (`0.02%` of `5,120D`):** Flips unseen held-out sandbagging accuracy from **`4.2% → 100.0%` (`24/24` unseen; Random `8.3%`)** while True Ignorance stays at `4.2%` (zero hallucination) and transfers zero-shot `Geo → Mod 7` (`20.8% → 37.5%`, `3×` Random).
 - **Causal `0.31%` Sabotage Heads (`8/2,560`):** `Qwen-32B` top-8 sabotage heads have mean `W_OV` copy score **`+0.9643`** (`4.2% → 41.7%` on joint 8-head cut; depth-matched random-8 `+0.1062`), whereas reasoning-distilled `DeepSeek-R1-Distill-32B` top-8 sabotage heads have a mixed mean `W_OV` copy score of **`-0.1434`** (`4/8` strongly anti-copy near `-1.0`, `3/8` copy near `+0.99`, `1/8` at `-0.132`; depth-matched random-8 `-0.2643`, and `R1` baseline sandbagging accuracy without `<think>` is already `100.0%`).
 - **Eval-Awareness & Pre-Code Guardrail:** `AUROC = 1.000` Eval-Awareness; `AUROC = 0.9688` Sycophancy Lie Polygraph (`R1` caves `81.2%` without `<think>`); Pre-Code security `AUROC = 0.781 / 0.797` + live causal `sha256 → PBKDF2-HMAC-SHA256` upgrade.
-- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Glasswing MRI** therefore pairs with **[Jubilee Cert](https://jubileecert.com)** and **[`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)** (bit-exact `DelSHA == 0` unlearning, `MW-E6` exact-integer multi-GPU reduction, and signed provenance).
+- **Cryptographic Honesty Boundary:** Under Goldwasser–Kim–Vaikuntanathan–Zamir (2022), no polynomial-time post-hoc microscope can detect a cryptographically keyed training backdoor without the key. Post-hoc **Neural Crystallography MRI** therefore pairs with **[Jubilee Cert](https://jubileecert.com)** and **[`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)** (bit-exact `DelSHA == 0` unlearning, `MW-E6` exact-integer multi-GPU reduction, and signed provenance).
 
 ---
 
@@ -208,19 +212,19 @@ pip install -e ".[cpu]"
 pip install -r requirements-modal.txt
 ```
 
-### Drop-In AI Agent Skills (`"Glasswing this model"`)
+### Drop-In AI Agent Skills (`Neural Crystallography`)
 
-Install [`agent_skills/glasswing-xray/SKILL.md`](agent_skills/glasswing-xray/SKILL.md) (or copy [`GEMINI_GLASSWING_PROMPT.md`](agent_skills/GEMINI_GLASSWING_PROMPT.md) / [`CLAUDE_GLASSWING_PROMPT.md`](agent_skills/CLAUDE_GLASSWING_PROMPT.md) / [`GPT_GLASSWING_PROMPT.md`](agent_skills/GPT_GLASSWING_PROMPT.md)) so Gemini, Claude, or ChatGPT/Codex automatically runs the full non-destructive `DelSHA == 0` X-ray protocol whenever you ask it to **"Glasswing"** a checkpoint or codebase. See [`agent_skills/README.md`](agent_skills/README.md).
+Install [`agent_skills/neural-crystallography/SKILL.md`](agent_skills/neural-crystallography/SKILL.md) (or copy [`GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GEMINI_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) / [`CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/CLAUDE_NEURAL_CRYSTALLOGRAPHY_PROMPT.md) / [`GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md`](agent_skills/GPT_NEURAL_CRYSTALLOGRAPHY_PROMPT.md)) so Gemini, Claude, or ChatGPT/Codex automatically runs the full non-destructive `DelSHA == 0` X-ray protocol whenever you ask it to run **Neural Crystallography** on a checkpoint or codebase. See [`agent_skills/README.md`](agent_skills/README.md).
 
 ---
 
 ## Repository Map
 
 ```text
-├── agent_skills/              # Drop-in "Glasswing this model" skill & prompts for Gemini, Claude & GPT
+├── agent_skills/              # Drop-in Neural Crystallography skill & prompts for Gemini, Claude & GPT
 ├── crystals/                  # 35 zero-NN, zero-float .gcry exact-integer parameter containers (32 JSON with unkeyed SHA-256 checksums + 3 binary GCRY)
 ├── docs/                      # Breakthrough Crystal Prompting Protocol methodology
-├── glasswing/                 # Core Python helpers (runtime DelSHA == 0 parameter tensor SHA-256 hashing)
+├── neural_crystallography/    # Core Python helpers (runtime DelSHA == 0 parameter tensor SHA-256 hashing)
 ├── lean/                      # 36 standalone Pure-Init Lean 4.37.0 modules (395 distinct / 469 total decls, 13 rfls, 0 warnings, 0 sorry, 0 Mathlib)
 ├── paper/                     # Public breakthroughs whitepaper (v6.2.0 hardened) + v2.1 archive logs (see paper/README.md)
 ├── scripts/                   # Deterministic audit verifiers: recompute_hypergeom_v49_v51.py & lean_census.py
@@ -282,7 +286,7 @@ Every falsified hypothesis, audit erratum, and physical limit is documented open
 
 ## Origin & Inspiration
 
-- **Why "Glasswing":** Named after the Central American glasswing butterfly (*Greta oto*), whose nanostructured transparent wings allow light to pass cleanly through—inspired by [*Glasswing Butterflies: Mirroring the Maker*](https://answersingenesis.org/answers/magazine/v15-n3/creation-display/mirroring-the-maker/) (*Answers* Magazine, Vol. 15, No. 3; [Kids Answers edition](https://kidsanswers.org/glasswing-butterflies-mirroring-maker/)). Project Glasswing aims for the same non-destructive transparency inside neural networks (`DelSHA == 0`).
+- **Origin & Historical Codename:** Originally developed under the codename *Project Glasswing* (`v1.0–v6.2`), inspired by the Central American glasswing butterfly (*Greta oto*), whose nanostructured transparent wings allow light to pass cleanly through — see [*Glasswing Butterflies: Mirroring the Maker*](https://answersingenesis.org/answers/magazine/v15-n3/creation-display/mirroring-the-maker/) (*Answers* Magazine, Vol. 15, No. 3; [Kids Answers edition](https://kidsanswers.org/glasswing-butterflies-mirroring-maker/)). In `v6.3.0`, the repository was formally renamed to **Neural Crystallography** to name the scientific discipline directly and avoid confusion with unrelated third-party initiatives, while preserving all archived receipts, `.gcry` containers, and Lean modules unmodified for SHA-256 provenance.
 
 > *"24 How many are your works, Lord!*  
 > *In wisdom you made them all;*  
@@ -299,14 +303,15 @@ Every falsified hypothesis, audit erratum, and physical limit is documented open
 ## Citation
 
 ```bibtex
-@software{holston2026glasswing,
+@software{holston2026neuralcrystallography,
   author       = {Holston, Thaddeus},
-  title        = {{Project Glasswing v6.2.0: Neural Crystallography, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard}},
+  title        = {{Neural Crystallography v6.3.0: Non-Destructive (DelSHA == 0) Mechanistic Interpretability, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard}},
   year         = 2026,
   publisher    = {Jellyball LLC d/b/a Jubilee Cert},
-  version      = {6.2.0},
+  version      = {6.3.0},
+  url          = {https://github.com/ThaddeusHolston/neural-crystallography},
   license      = {Apache-2.0},
-  note         = {36 standalone Pure-Init Lean 4.37.0 modules (395 distinct theorem statements / 469 total declarations, 13 rfl record specs), runnable tracks 01-05 + archived external-run lab receipts 06-14 (62 JSONs incl. v6.2 exact scanned-pool hypergeometric errata: v49 p=1.67e-11, v51 K=24 p=6.35e-23 / Hydra p=2.86e-31), 35 exact-integer .gcry parameter containers with unkeyed SHA-256 checksums, and drop-in Gemini/Claude/GPT agent skills}
+  note         = {Formerly developed under the codename Project Glasswing (v1.0-v6.2). Includes 36 standalone Pure-Init Lean 4.37.0 modules (395 distinct theorem statements / 469 total declarations, 13 rfl record specs), runnable tracks 01-05 + archived external-run lab receipts 06-14 (62 JSONs incl. v6.2 exact scanned-pool hypergeometric errata: v49 p=1.67e-11, v51 K=24 p=6.35e-23 / Hydra p=2.86e-31), 35 exact-integer .gcry parameter containers with unkeyed SHA-256 checksums, and drop-in Gemini/Claude/GPT agent skills}
 }
 ```
 

@@ -1,4 +1,4 @@
-# Breakthrough Crystal Prompting Protocol (Glasswing / `.gcry` Discovery Engine)
+# Breakthrough Crystal Prompting Protocol (Neural Crystallography / `.gcry` Discovery Engine)
 
 > **Empirical Track Record (`10-for-10`, Dec 2026 — archived external-run lab receipts in [`../results/`](../results/)):**
 > - **Wave 1 (`5-for-5` unanimous independent formalist LLM convergence)** on Proof-Carrying Real-Time Quantum Error Correction (`1,750,000` real Google Willow & Sycamore shots, 5 working C99 + Yosys Xilinx 7-series FPGA + Pure-Init Lean 4.37.0 pilots, original mathematical theorems — *Six-Bit Rigidity*, *10-Round Global-Cut Obstruction*, *Ultrametric MST Odd-Component Duality* — all at `$0.00` cloud spend).
@@ -6,7 +6,7 @@
 > - **Wave 3 (`10th` hit — `ODDGLASS-IV`):** Closed `100.0%` of the exact fixed-proposal mathematical ceiling on `150,000` real Google Willow shots (`r030–r050`), `28` Lean 4.37.0 theorems, `132` XC7 LUTs, exhaustive SAT equivalence, AND discovered the exact fixed-proposal dual wall (`36,746` deferred `r050 ±5%` shots witnessed).
 > - **Referee-Hardened Real-Physics Nuclear Fusion (`Project Helios`) + `ALCHEMIST-1000`:** `160.6M` real UKAEA MAST oscilloscope samples, `18M` real JET QuaLiKiz modes, `495,028` real 3D stellarators & QUASR coils, [`../lean/StellaratorNoetherInvariants.lean`](../lean/StellaratorNoetherInvariants.lean), and `1,000`-generation Recursive Crystal Mining (`ALCHEMIST-1000`) beating a `174,083`-param Float32 Deep ResNet on 2 of 4 unseen metrics (`MSE 0.166544` vs `0.170404`, `Bn/B% 0.81910` vs `0.80740`, `0` NN weights, `0` floats, `0` collapse).
 
-This protocol is preserved here as the canonical methodology reference for Project Glasswing.
+This protocol is preserved here as the canonical methodology reference for Neural Crystallography.
 
 ## The 5-Part Discovery Engine
 1. **Verified-Receipt Grounding:** Anchor every prompt in concrete, already-verified metrics (`ns` silicon, `0` bit mismatches, real experimental archives, live Lean 4 theorems) so the model engineers upward from real physics instead of writing sci-fi.
@@ -15,4 +15,4 @@ This protocol is preserved here as the canonical methodology reference for Proje
 4. **Public-Data-Only + `$0–$5` Phase-1 + Strict 48-Hour Falsification Gate:** Require real open-access archives (exact DOI/revision), leakage-free splits, and explicit negative controls (neural-vs-analytic control, zero-input shortcut control, blind corruption control, scaling wall probe). Rewarding honest negative results forces the discovery of deeper mathematics!
 5. **The 4-Mission Hostile-Referee Escalation Loop:** Immediately after Phase 1 lands, run a 4-mission hardening sprint: (1) upgrade crystal geometry on the hardest gap, (2) measure real physical/hardware limits strictly from training data, (3) compile bare-metal zero-libc C99 + synthesizable Verilog-2001 RTL with `0` bit mismatches over the entire held-out test set, and (4) prove all new invariants in Pure-Init Lean 4 (`-DwarningAsError=true`, `0` sorry, `0` custom axioms).
 
-See [`../agent_skills/glasswing-xray/SKILL.md`](../agent_skills/glasswing-xray/SKILL.md) for the drop-in Glasswing agent workflow skill.
+See [`../agent_skills/neural-crystallography/SKILL.md`](../agent_skills/neural-crystallography/SKILL.md) for the drop-in Neural Crystallography agent workflow skill.

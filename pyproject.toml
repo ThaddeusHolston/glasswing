@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "glasswing-crystallography"
-version = "6.2.0"
-description = "Project Glasswing v6.2.0: Neural Crystallography, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard"
+name = "neural-crystallography"
+version = "6.3.0"
+description = "Neural Crystallography v6.3.0: Non-Destructive (DelSHA == 0) Mechanistic Interpretability, Exact-Integer Crystals, Dual-Model (7B+8B) Active Immune Control, RLHF KL_Ign & Sanov Min-KL Guard"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
@@ -15,7 +15,6 @@ authors = [
 keywords = [
   "mechanistic-interpretability",
   "neural-crystallography",
-  "glasswing",
   "formal-verification",
   "lean4",
   "ai-safety",
@@ -63,9 +62,9 @@ ncm = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/thaddeusholston/glasswing"
-Repository = "https://github.com/thaddeusholston/glasswing"
-Issues = "https://github.com/thaddeusholston/glasswing/issues"
+Homepage = "https://github.com/ThaddeusHolston/neural-crystallography"
+Repository = "https://github.com/ThaddeusHolston/neural-crystallography"
+Issues = "https://github.com/ThaddeusHolston/neural-crystallography/issues"
 
 [tool.setuptools.packages.find]
-include = ["glasswing*"]
+include = ["neural_crystallography*"]
