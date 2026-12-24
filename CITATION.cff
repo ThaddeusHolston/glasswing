@@ -15,26 +15,25 @@ keywords:
   - "Formal Verification"
   - "Lean 4"
   - "AI Safety"
-  - "Self-Ossifying AI"
-  - "Fiber-Bundle Neural Networks"
   - "State-Space Models"
   - "Quantum Error Correction"
   - "Nuclear Fusion"
-  - "Recursive Crystal Mining"
+  - "Exact-Integer Distillation"
 abstract: >-
   Neural Crystallography v6.3.0 (formerly developed under the codename Project
-  Glasswing, v1.0-v6.2) provides a non-destructive (runtime DelSHA == 0
-  verified via pre/post parameter SHA-256 hashing), Lean-4-backed framework
-  combining runnable non-bio Neural Crystallography tracks (25.5M to 763B
-  parameters across Causal Transformers, Pure SSM, Hybrid, and Parallel NCM)
-  with archived external-run lab receipts (Quantum Silicon SU4-ATLAS /
-  CRYO-ANVIL / ODDGLASS / T-CRYSTAL, FREGE-CRYSTAL, Project Helios &
-  ALCHEMIST-1000, Crystal-Diffusion II, Self-Ossifying AI, Fiber-Prism I-III,
-  Project Chrysalis I-II, and Dual-Model 7B+8B Soft-Matter Semantic MRI /
-  Active Immune Control v41-v53). Includes 36 standalone Pure-Init Lean 4.37.0
-  modules (395 distinct theorem statements / 469 total declarations, 13 rfl
-  record specs), 35 exact-integer .gcry parameter containers with unkeyed
-  SHA-256 integrity checksums, 62 JSON files under results/ (including the
-  v6.2.0 exact scanned-pool hypergeometric errata receipt), deterministic audit
-  scripts, and drop-in Gemini/Claude/GPT agent skills. Track 04 biological /
-  protein-steering code is intentionally omitted from this public repository.
+  Glasswing, v1.0-v6.2) is a read-only mechanistic interpretability and
+  exact-integer circuit extraction framework verified empirically via pre/post
+  SHA-256 weight hashing (DelSHA == 0). It combines runnable cross-architecture
+  experiments (25.5M to 763B parameters across Causal Transformers, Mamba
+  state-space models, attention+Mamba hybrids, and parallel coarse-to-fine
+  networks) with archived external lab receipts covering quantum control and
+  error correction, fusion plasma and stellarator surrogates, 1,000-generation
+  residual distillation, online circuit extraction, and inference-time
+  context-vs-memory conflict detection and attention steering on 7B and 8B
+  language models. The repository includes 36 standalone Lean 4.37.0 proof
+  modules using only the standard Init library (395 distinct theorem statements
+  / 469 total declarations, 13 single-step rfl record specs), 35 zero-float
+  exact-integer .gcry parameter containers with unkeyed SHA-256 checksums, 62
+  JSON receipts and exact scanned-pool hypergeometric errata, offline audit
+  scripts, and drop-in AI agent skills. Track 04 biological / protein-steering
+  code is intentionally omitted from this public repository.

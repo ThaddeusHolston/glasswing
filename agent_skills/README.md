@@ -1,6 +1,6 @@
-# Teach Any AI Agent to Run Neural Crystallography on a Model
+# Drop-In AI Agent Skills for Neural Crystallography
 
-Drop one file into **Google Gemini**, **Anthropic Claude**, or **OpenAI ChatGPT / Codex**, and your AI agent will immediately know how to execute the **Neural Crystallography X-Ray Protocol** — automatically locking non-destructive weight integrity (`DelSHA == 0`), asking the right architectural diagnostic questions, scanning weight-space structure (`W_OV`, SSM decay, hybrid organ splits), hunting hidden geometric manifolds, running reversible causal controls, and (when appropriate) synthesizing exact-integer `.gcry` crystals.
+Drop one file into **Google Gemini**, **Anthropic Claude**, or **OpenAI ChatGPT / Codex** so your coding or research agent automatically executes the read-only **Neural Crystallography** workflow: locking zero weight modification (`DelSHA == 0` via pre/post SHA-256 weight hashing), scanning weight-space structure (`W_OV`, state-space decay spectra, hybrid layer splits), probing hidden geometric representations, running reversible causal controls, and optionally compiling exact-integer `.gcry` models.
 
 ---
 
@@ -17,18 +17,16 @@ Drop one file into **Google Gemini**, **Anthropic Claude**, or **OpenAI ChatGPT 
 
 ## Example Commands Once Installed
 
-Once loaded, simply talk to your agent naturally:
-
-- *"Run Neural Crystallography on `meta-llama/Llama-3.2-3B` — check its `W_OV` rank hourglass and see if it has an Earth globe or months clock."*
-- *"X-ray my trained checkpoint `./checkpoints/model.pt` on CPU without touching a single weight bit (`DelSHA == 0`)."*
-- *"Run Neural Crystallography on this model for prompted sandbagging vs. true ignorance, run 0-Label Autogenesis to find its Cognitive Dipole (`+Pole` / `-Pole` heads), and test Goldilocks Resonant Aikido (`γ = -0.25`) with `KL_Ign` / `Mem_H1` Novel-RAG preservation."*
-- *"Inspect this PyTorch surrogate model and see if we can crystallize its learned invariants into a zero-float `.gcry` integer crystal with an analytic baseline comparison."*
+- *"Run Neural Crystallography on `meta-llama/Llama-3.2-3B` — scan its `W_OV` effective rank across layers and test whether it represents a 3D Earth globe or cyclic months ring."*
+- *"Inspect my trained checkpoint `./checkpoints/model.pt` on CPU without modifying a single weight bit (verify pre/post SHA-256)."*
+- *"Test this model for prompted sandbagging vs. true ignorance, run unsupervised synthetic copy-pair scanning to locate its copy and copy-suppression attention heads, and test moderate negative-gain steering (`γ = -0.25`) while preserving novel-RAG context."*
+- *"Analyze this PyTorch scientific surrogate and test whether its learned scaling laws can be compiled into a zero-float `.gcry` exact-integer model that beats a clean analytic baseline."*
 
 ---
 
 ## What Your Agent Will Always Do Automatically
 
-1. **Ask 3–4 sharp intake questions first** (model/architecture, hardware budget, target hypothesis, and whether exact-integer crystallization is desired) instead of guessing blindly.
-2. **Lock `DelSHA == 0`** before running a single probe — hashing every raw weight byte before and after (`neural_crystallography/delsha.py`) so every inspection and hook is provably non-destructive.
-3. **Adapt to the architecture** (Transformers → `W_OV` spectral scan; Mamba/SSMs → temporal decay & `D`-skip valve; Hybrids → attention vs. SSM division of labor; Protein models → 3D fold manifolds; Scientific ML → Reverse-Noether invariants).
-4. **Enforce strict falsification controls** (random/shuffled controls, neighbor-retention checks, neural-vs-analytic baselines) and report failed hypotheses alongside hits.
+1. **Ask 3–4 targeted intake questions first** (model/architecture, compute budget, hypothesis, and falsification baseline) instead of guessing.
+2. **Verify zero weight modification (`DelSHA == 0`)** before and after every run by hashing every raw parameter byte with SHA-256 (`neural_crystallography/delsha.py`).
+3. **Adapt probes to the architecture** (Transformers → `W_OV` spectral scan; Mamba/SSMs → decay spectra & `D`-skip channels; Hybrids → attention vs. SSM ablations; MLPs/surrogates → SVD & Jacobian nullspace symmetries).
+4. **Enforce negative controls** (ablation, random/shuffled direction controls, neighbor retention, and analytic baselines) and report failed hypotheses alongside positive results.
