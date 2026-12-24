@@ -322,7 +322,10 @@ def main() -> int:
     gate_json_receipts()
     gate_lean(skip_lean=args.skip_lean)
     gate_manifest()
-    print("\nALL 5 NEURAL CRYSTALLOGRAPHY REPOSITORY VERIFICATION GATES PASSED (EXIT 0).")
+    if args.skip_lean:
+        print("\n4 / 5 NEURAL CRYSTALLOGRAPHY VERIFICATION GATES PASSED (GATE 4 LEAN SKIPPED VIA --skip-lean; EXIT 0).")
+    else:
+        print("\nALL 5 / 5 NEURAL CRYSTALLOGRAPHY VERIFICATION GATES PASSED (EXIT 0).")
     return 0
 
 
