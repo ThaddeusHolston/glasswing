@@ -5,7 +5,7 @@
     NEVER pushes to GitHub or creates remote repositories automatically!
 #>
 param(
-    [string]$TargetDir = "C:\neural-crystallography",
+    [string]$TargetDir = (Join-Path ([System.IO.Path]::GetTempPath()) "neural-crystallography"),
     [string]$RepoName = "neural-crystallography"
 )
 

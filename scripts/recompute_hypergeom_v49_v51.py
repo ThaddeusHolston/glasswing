@@ -95,7 +95,8 @@ def compute_errata() -> Dict[str, Any]:
     # --- v50 (GPT-2 top-2 negative-pole rediscovery of (L10H7, L11H10), final third N_scan = 48) ---
     g50 = d50["models"]["GPT-2-124M"]["cognitive_dipole_0label"]
     top2 = g50["neg_pole_top4"][:2]
-    assert top2 == [[10, 7], [11, 10]], f"Unexpected v50 GPT-2 top-2 negative pole: {top2}"
+    if top2 != [[10, 7], [11, 10]]:
+        raise ValueError(f"Unexpected v50 GPT-2 top-2 negative pole: {top2}")
     ord_arch = Fraction(1, 144 * 143)
     ord_true = Fraction(1, 48 * 47)
     unord_true = Fraction(1, math.comb(48, 2))
