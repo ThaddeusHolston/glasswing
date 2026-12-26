@@ -26,6 +26,18 @@ The runnable core of this repository centers on two reproducible tracks:
 
 ---
 
+## Companion Ecosystem: Jubilee AI & Jubilee Cert
+
+**Neural Crystallography** is the post-hoc white-box imaging companion to **[Jubilee AI (`ThaddeusHolston/jubilee-ai`)](https://github.com/ThaddeusHolston/jubilee-ai)** and **[Jubilee Cert](https://jubileecert.com)**:
+
+| Repository / Tool | What It Solves | When to Use It |
+|---|---|---|
+| **[`neural-crystallography`](https://github.com/ThaddeusHolston/neural-crystallography)** *(this repo)* | Read-only imaging of frozen weights (`DelSHA == 0`), sandbagging vs. ignorance probing, cross-architecture geometry (`25.5M → 763B`), and exact-integer circuit extraction. | When you want to **inspect inside an existing frozen model** or distill exact-integer models with Lean 4 arithmetic proofs. |
+| **[`jubilee-ai`](https://github.com/ThaddeusHolston/jubilee-ai)** (`pip install jubilee-ai`, Apache-2.0) | Frozen-backbone continual learning, bit-exact modular skill unlearning (`Hot == Cold`, `DelSHA == 0`), exact-integer memory (`ARGUS`/`CHORD`/`SPLICE`), and the `Jubilee Loom v1.0` pre-write conflict firewall. | When you want to **add, compose, conflict-check, or provably erase skills/knowledge** without modifying base weights or losing prior capabilities. |
+| **[Jubilee Cert (`jubileecert.com`)](https://jubileecert.com)** | Offline Ed25519 cryptographic provenance and deletion-receipt verification. | When you need **cryptographic training & deletion provenance** — closing the Goldwasser–Kim–Vaikuntanathan–Zamir (2022) gap where post-hoc white-box inspection alone cannot rule out cryptographic training-time backdoors. |
+
+---
+
 ## Evidence Map (What Is Runnable vs. Proved in Lean vs. Archived)
 
 To keep empirical claims, formal proofs, and archived external runs strictly separate:
@@ -135,7 +147,7 @@ Every failed hypothesis and methodological boundary in the runnable core is docu
 4. **Blind $S_4$ Extraction Exhibits Seed Sensitivity:** Two of three seeds reached `144/144` unseen accuracy (`0.59%`, `1.43%` residual); Seed 44 failed (`34/144` at step `3250`, `70/144` at step `5000`) despite a large spectral gap.
 5. **`Gemma-2-2B-IT` Breaks Several Qwen/DeepSeek Patterns:** Shows monotonic late `W_OV` rank growth (`109.8 → 176.3 → 217.8`), high residual-stream cosine anisotropy (`cos > 0.96`, causing raw `1D` `Peru → Tokyo` edits to perturb `29/47` neighboring capitals, leaving `18/47` intact), and resists raw-completion sandbagging (`97.9%` baseline accuracy; steering drops it `95.8% → 79.2%`). Receipt: [`gemma2_glasswing_gemma_2_2b_it_results.json`](results/02_frontier_transformers/gemma2_glasswing_gemma_2_2b_it_results.json).
 6. **`Peru → Tokyo` `47/47` Orthogonalization Caveat (`run_4_states_of_matter_32b_modal.py`):** The `1D` edit vector is explicitly dual-ridge orthogonalized against the activations of all `47` test capitals in `5,120D` (`N = 48` vectors in `D = 5,120`), enforcing `47/47` retention on those prompts by construction (generalization was probed separately on `3/3` unseen Peru paraphrases and `3/3` unseen control-country paraphrases).
-7. **Cryptographic Backdoor Limit & Lean Proof Scope:** Post-hoc white-box auditing cannot defeat Goldwasser–Kim–Vaikuntanathan–Zamir (2022) cryptographic trapdoors without provenance ([Jubilee Cert](https://jubileecert.com) / [`jubilee_ai`](https://github.com/jubileecert/jubilee-ai)). Across `36` standalone Lean modules, `469` declarations deduplicate to **`395` distinct theorem statements** (`74` cross-file standalone helper copies) and include **`13` single-step `rfl` record-projection specs**; runtime `DelSHA == 0` is verified empirically via SHA-256 hashing, not proved by `rfl` record lemmas. All `.gcry` SHA-256 digests are **unkeyed integrity checksums** (not signatures).
+7. **Cryptographic Backdoor Limit & Lean Proof Scope:** Post-hoc white-box auditing cannot defeat Goldwasser–Kim–Vaikuntanathan–Zamir (2022) cryptographic trapdoors without provenance ([Jubilee Cert](https://jubileecert.com) / [`jubilee-ai`](https://github.com/ThaddeusHolston/jubilee-ai)). Across `36` standalone Lean modules, `469` declarations deduplicate to **`395` distinct theorem statements** (`74` cross-file standalone helper copies) and include **`13` single-step `rfl` record-projection specs**; runtime `DelSHA == 0` is verified empirically via SHA-256 hashing, not proved by `rfl` record lemmas. All `.gcry` SHA-256 digests are **unkeyed integrity checksums** (not signatures).
 
 ---
 
@@ -156,6 +168,8 @@ Every failed hypothesis and methodological boundary in the runnable core is docu
 ├── docs/                      # Research & verification methodology reference
 ├── paper/                     # Public whitepaper synthesis (CC-BY-4.0) + v2.1 archive logs
 ├── scripts/                   # Deterministic audit verifiers: recompute_hypergeom_v49_v51.py & lean_census.py
+├── AGENTS.md                  # Autonomous coding/research agent operating contract & companion-repo pointers
+├── CLAUDE.md                  # Claude Code workflow rules (inherits AGENTS.md)
 ├── ARCHIVE.md                 # Full tables & falsification ledger for archived external-run benchmarks (06-14)
 ├── verify_repo.py             # 5-gate offline verifier + SHA-256 MANIFEST checker
 ├── MANIFEST.sha256            # Bit-exact SHA-256 manifest of every file in the repository
